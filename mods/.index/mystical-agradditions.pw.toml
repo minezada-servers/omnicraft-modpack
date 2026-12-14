@@ -1,0 +1,25 @@
+filename = 'MysticalAgradditions-1.21.1-8.0.16.jar'
+name = 'Mystical Agradditions'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'MysticalAgradditions-1.21.1-8.0.16.jar'
+
+[download]
+hash = '76793f7d086c45fe8860fa85fefa9561e941d4d0'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10129656
+project-id = 256247
+
+[[x-prismlauncher-dependencies]]
+addonId = '272335'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '246640'
+type = 'REQUIRED'

@@ -1,0 +1,21 @@
+filename = 'amendments-1.21-2.3.4-neoforge.jar'
+name = 'Amendments'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'amendments-1.21-2.3.4-neoforge'
+
+[download]
+hash = '480bc8b7bc3c4b2e05b244febaf396d66446beea'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9967262
+project-id = 896746
+
+[[x-prismlauncher-dependencies]]
+addonId = '499980'
+type = 'REQUIRED'

@@ -1,0 +1,18 @@
+filename = 'NeoMantle-1.21.1-1.21.0-v29.jar'
+name = 'Neo Mantle'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'NeoMantle-1.21.1-1.21.0-v29.jar'
+
+[download]
+hash = 'e27229420bce34fa1839cdbf152ef72afe712cec'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10124949
+project-id = 1809664

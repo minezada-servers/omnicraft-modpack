@@ -1,0 +1,21 @@
+filename = 'fullbrightnesstoggle-1.21.1-4.9.jar'
+name = 'Full Brightness Toggle'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.1-4.9-fabric+forge+neo'
+
+[download]
+hash = 'f5b553c03d0637328e54cf74377a7710a2d01279cc6f13232dd7499e5a5dc89cafc06ff85c91195d59bef876bc06ca0735f26395b9b9e2ac51ac64c2d7422ee1'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/aEK1KhsC/versions/AkppfeC1/fullbrightnesstoggle-1.21.1-4.9.jar'
+
+[update.modrinth]
+mod-id = 'aEK1KhsC'
+version = 'AkppfeC1'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'e0M1UDsY'
+type = 'REQUIRED'

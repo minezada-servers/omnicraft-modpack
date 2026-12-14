@@ -1,0 +1,33 @@
+filename = 'jade-botany-pot-progress-1.0-neoforge-1.21.1.jar'
+name = 'Jade: Botany Pot Progress | Botany Pots Growth Timer'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Jade: Botany Pot Progress 1.0 | NeoForge 1.21.1'
+
+[download]
+hash = '230b6a317af141b0a9689cfe6342eedd996abb72'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9599152
+project-id = 1803025
+
+[[x-prismlauncher-dependencies]]
+addonId = '353928'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1023259'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '324717'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '228525'
+type = 'REQUIRED'

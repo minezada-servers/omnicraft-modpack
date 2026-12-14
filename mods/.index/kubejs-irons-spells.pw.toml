@@ -1,0 +1,25 @@
+filename = 'irons_spells_js-7.2-3.16-r2.jar'
+name = "KubeJS Iron's Spells"
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = "KubeJS Iron's Spells 7.2-3.16-r2"
+
+[download]
+hash = '5d1c4dacf9bf0d3736060626f6bb8e1bc6b96753'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10044715
+project-id = 980834
+
+[[x-prismlauncher-dependencies]]
+addonId = '855414'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '238086'
+type = 'REQUIRED'

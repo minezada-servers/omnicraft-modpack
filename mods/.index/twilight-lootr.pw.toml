@@ -1,0 +1,25 @@
+filename = 'twilight_lootr-neoforge-1.21.1-0.0.0.1.jar'
+name = 'Twilight Lootr - Twilight Forest & Lootr Integration'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'twilight-lootr-neoforge-1.21.1-0.0.0.1'
+
+[download]
+hash = 'dac1e0ca2bd9bf75ea8ef276c094599dd4ce7e9f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8327180
+project-id = 1589409
+
+[[x-prismlauncher-dependencies]]
+addonId = '361276'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '227639'
+type = 'REQUIRED'
