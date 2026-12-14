@@ -1,0 +1,8 @@
+{
+  "nome": "OmniCraft",
+  "servidor": "",
+  "pastas": ["mods", "config", "defaultconfigs", "kubejs", "resourcepacks", "shaderpacks", "global_packs", "patchouli_books"],
+  "ignorar": ["*.pw.toml", "*.disabled", "*.log", ".DS_Store", "Thumbs.db", "*.bak"],
+  "somente_cliente": [],
+  "somente_servidor": []
+}

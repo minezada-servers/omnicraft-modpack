@@ -1,0 +1,47 @@
+# Sempre que o modpack mudar na branch main, gera a versão que o OmniCraft Launcher
+# baixa (formato packwiz) e publica na branch "pack". Não edite a branch "pack" à mão.
+name: Gerar pack para o launcher
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gerar-pack
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: modpack
+      - uses: actions/checkout@v4
+        with:
+          repository: minezada-servers/omnicraft-launcher
+          path: ferramentas
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.24'
+          cache-dependency-path: ferramentas/publicar/go.sum
+      - name: Gerar o pack
+        working-directory: ferramentas/publicar
+        run: |
+          go run . -sem-pausa \
+            -config "$GITHUB_WORKSPACE/modpack/publicar.json" \
+            -jogo "$GITHUB_WORKSPACE/modpack" \
+            -mensagem "${{ github.event.head_commit.message }}" \
+            -saida "$GITHUB_WORKSPACE/saida"
+      - name: Publicar na branch pack
+        working-directory: saida
+        run: |
+          git init -q -b pack
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Pack gerado de ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" pack
