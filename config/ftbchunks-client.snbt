@@ -138,31 +138,31 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:creeper": true
-			"minecraft:wolf": true
-			"minecraft:bat": true
-			"minecraft:glow_squid": true
-			"minecraft:drowned": true
-			"minecraft:axolotl": true
-			"minecraft:pig": true
-			"minecraft:sheep": true
 			"minecraft:spider": true
-			"minecraft:salmon": false
-			"minecraft:parrot": true
-			"minecraft:zombie": true
+			"minecraft:bee": true
+			"minecraft:creeper": true
 			"minecraft:zombie_villager": true
-			"minecraft:chicken": true
+			"minecraft:squid": true
+			"minecraft:tropical_fish": false
+			"minecraft:enderman": true
+			"minecraft:wolf": true
 			"minecraft:slime": true
 			"minecraft:horse": true
-			"minecraft:squid": true
-			"minecraft:skeleton": true
-			"minecraft:enderman": true
+			"minecraft:zombie": true
+			"minecraft:glow_squid": true
+			"minecraft:drowned": true
+			"minecraft:salmon": false
 			"minecraft:cow": true
-			"minecraft:bee": true
-			"minecraft:donkey": true
-			"minecraft:tropical_fish": false
+			"minecraft:bat": true
 			"minecraft:rabbit": true
+			"minecraft:sheep": true
+			"minecraft:pig": true
 			"minecraft:witch": true
+			"minecraft:parrot": true
+			"minecraft:chicken": true
+			"minecraft:skeleton": true
+			"minecraft:axolotl": true
+			"minecraft:donkey": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)
