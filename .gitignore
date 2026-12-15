@@ -1,0 +1,46 @@
+# Arquivos gerados pelo jogo ou pessoais, que não fazem parte do modpack.
+# A "/" no início limita a regra à raiz (ex.: /data/ não afeta kubejs/data/).
+
+# Mundos e dados do jogador
+/saves/
+/backups/
+/screenshots/
+/journeymap/
+/justzoom_instance_data/
+/command_history.txt
+/patchouli_data.json
+/TrashSlotSaveState.json
+/usercache.json
+/usernamecache.json
+
+# Logs e crashes
+/logs/
+/crash-reports/
+*.log
+
+# Caches e temporários
+/.mixin.out/
+/data/
+/downloads/
+/dynamic-data-pack-cache/
+/dynamic-resource-pack-cache/
+/local/
+/moddata/
+/scc/
+/server-resource-packs/
+
+# Controle local do OmniCraft Launcher
+/.omnicraft-pack.json
+
+# Caches e históricos dentro de config/
+/config/ars_nouveau/search_index/
+/config/enhancedcelestials2core/translations-cache/
+/config/enhancedcelestials2shaders/translations-cache/
+/config/jei/world/
+/config/scc/analysis.dat
+/config/scc/analysis-print.txt.gz
+*.bak
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
