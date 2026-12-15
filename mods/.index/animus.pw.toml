@@ -1,0 +1,61 @@
+filename = 'animusnv-1.21.1-5.2.26.jar'
+name = 'Animus'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.1-5.2.26'
+
+[download]
+hash = '68a54a0a9834531a5234fa083689dac0c0bd05974215c7dad1326700e1801685a8fa3c3e082a52de12fe2b691aa18d1d71bcc64d587c6e5daff43e808501030b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/tL9SPLdV/versions/bocZKvcF/animusnv-1.21.1-5.2.26.jar'
+
+[update.modrinth]
+mod-id = 'tL9SPLdV'
+version = 'bocZKvcF'
+
+[[x-prismlauncher-dependencies]]
+addonId = '8BmcQJ2H'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'vdjF5PL5'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'rvaW4C93'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'TKB6INcv'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '3ANq2btA'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'jgzwYsAN'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'yOy4oSzi'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '692GClaE'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'vvuO3ImH'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 's4OWxYQQ'
+type = 'OPTIONAL'
