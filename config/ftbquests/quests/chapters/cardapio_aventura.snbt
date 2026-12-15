@@ -1,0 +1,355 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cardapio_aventura"
+	group: ""
+	icon: { count: 1, id: "minecraft:cooked_cod" }
+	id: "D64F51084DC9CF9B"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["44FBE6DD65F3EF1D"]
+			id: "B16681E53F087B4F"
+			rewards: []
+			shape: "gear"
+			tasks: [{ id: "F7A4C02EB3098022", type: "checkmark" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "885452C43DF2C3E9"
+			rewards: [{ id: "7506F32DEDB11228", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "090186E605902FE6", item: { count: 1, id: "ad_astra:cheese" }, type: "item" }]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "F078A0ECD1D17189"
+			rewards: [{ id: "3333D1AC37E42F71", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "E98C0794A23065E5", item: { count: 1, id: "aether:blue_berry" }, type: "item" }]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			id: "7792463619797844"
+			rewards: [{ id: "C1E05E83927F2900", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "9F5B9E540B703877", item: { count: 1, id: "aether:blue_gummy_swet" }, type: "item" }]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			id: "36B0B91D31B89541"
+			rewards: [{ id: "DFEADCBF686A5DAF", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "1AB9ABDAF3B7A1F8", item: { count: 1, id: "aether:candy_cane" }, type: "item" }]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			id: "E68D23766AA6D94A"
+			rewards: [{ id: "AF25D47BAC590103", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "8312B06B9901C56B", item: { count: 1, id: "aether:enchanted_berry" }, type: "item" }]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "03AEC6C7A217D2DA"
+			rewards: [{ id: "3201EBE0AEEEF6ED", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "B83393FF69DD1D89", item: { count: 1, id: "aether:gingerbread_man" }, type: "item" }]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			id: "9A69632FFBE0FF51"
+			rewards: [{ id: "4B2F9BA211917FB8", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "6958E3FDB80CADA1", item: { count: 1, id: "aether:golden_gummy_swet" }, type: "item" }]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			id: "24B965751E4C15B4"
+			rewards: [{ id: "34B543B1877F1369", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "83C0DFBF02929B00", item: { count: 1, id: "aether:healing_stone" }, type: "item" }]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			id: "457B2E840A9FE7AF"
+			rewards: [{ id: "CE9FDD3BA7BE8A93", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "8467D0F479FA5533", item: { count: 1, id: "aether:white_apple" }, type: "item" }]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			id: "A4103355A5EF832A"
+			rewards: [{ id: "7BB98100AE377F56", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "69193DBA1641349B", item: { count: 1, id: "aquamirae:cooked_spinefish" }, type: "item" }]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			id: "69A9484238A1417C"
+			rewards: [{ id: "72C5B92F6D9921A2", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "7AD5FED13C2D6663", item: { count: 1, id: "aquamirae:esca" }, type: "item" }]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			id: "D2859457D689D05A"
+			rewards: [{ id: "3B8863A1CD958ED0", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "6232A4A249BE8735", item: { count: 1, id: "aquamirae:esca_skewer" }, type: "item" }]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			id: "57CE7A0979CFB16E"
+			rewards: [{ id: "3EC7C0AA5B6F5234", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "2EFA975E940BCC43", item: { count: 1, id: "aquamirae:fin" }, type: "item" }]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			id: "1953AD93C0BC3103"
+			rewards: [{ id: "47DA35242972EB6A", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "40C321CEA6B146AA", item: { count: 1, id: "aquamirae:jawbreaker" }, type: "item" }]
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			id: "70250DD613A1DAEB"
+			rewards: [{ id: "830FAF1597D4B367", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "C4052E00B7D931C8", item: { count: 1, id: "aquamirae:jellyfish_jelly" }, type: "item" }]
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			id: "867BCC7D7EFDD060"
+			rewards: [{ id: "2B9AF6A889BA9478", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "81EF6BB0190D637B", item: { count: 1, id: "aquamirae:poseidon_breakfast" }, type: "item" }]
+			x: 12.5d
+			y: 1.5d
+		}
+		{
+			id: "1456A51EA87334E1"
+			rewards: [{ id: "EE0F47B1E4E64F56", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "E917727A63AFE8B2", item: { count: 1, id: "aquamirae:sea_casserole" }, type: "item" }]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "C81B072537D72900"
+			rewards: [{ id: "8EBADF15D6D6FE3E", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "3D1D6BC344E5B70A", item: { count: 1, id: "aquamirae:sea_stew" }, type: "item" }]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			id: "A102EB96500F8BED"
+			rewards: [{ id: "F13ABBCF9777BF95", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "234B0295F9979275", item: { count: 1, id: "aquamirae:sharp_bones" }, type: "item" }]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			id: "351F0C889827F5CF"
+			rewards: [{ id: "F302EFDBF012B51A", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "D4270B5AF2A9A300", item: { count: 1, id: "aquamirae:spinefish" }, type: "item" }]
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			id: "C0B1AD7C4D84F4A2"
+			rewards: [{ id: "0F56C1681B0F87F1", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "EFFA867FCC39C17C", item: { count: 1, id: "aquamirae:void_squid" }, type: "item" }]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			id: "DA31807A754D16DB"
+			rewards: [{ id: "3A1874F9437D8AAE", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "0036218AEDC323AA", item: { count: 1, id: "cataclysm:amethyst_crab_meat" }, type: "item" }]
+			x: 9.5d
+			y: 3.0d
+		}
+		{
+			id: "9792D96140DED2D5"
+			rewards: [{ id: "39D149444279FEE4", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "2C6ED3C4F39D9113", item: { count: 1, id: "cataclysm:blessed_amethyst_crab_meat" }, type: "item" }]
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			id: "8924F0020DAADE93"
+			rewards: [{ id: "57D93FEC4B23A0A7", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "BB89D517C464BD96", item: { count: 1, id: "cataclysm:lionfish" }, type: "item" }]
+			x: 12.5d
+			y: 3.0d
+		}
+		{
+			id: "9F2D110F10328A42"
+			rewards: [{ id: "5664D00FB4E5F41D", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "29D00B143973CCB8", item: { count: 1, id: "crittersandcompanions:acorn" }, type: "item" }]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			id: "5C4C37B8D7F140CC"
+			rewards: [{ id: "C035B03CF24D3DF0", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "4AF50EF9D0EA54C5", item: { count: 1, id: "crittersandcompanions:koi_fish" }, type: "item" }]
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			id: "35F4BA45446B7D7E"
+			rewards: [{ id: "CD4FD5FAB64DDEBA", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "17A2DA565D0FD93F", item: { count: 1, id: "iceandfire:ambrosia" }, type: "item" }]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			id: "4B035AD166ED5EE7"
+			rewards: [{ id: "43D2E35633C81C8F", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "6EEA22895CBA2204", item: { count: 1, id: "iceandfire:cannoli" }, type: "item" }]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			id: "C3FFA3FC02D9D7EC"
+			rewards: [{ id: "B885A24886C5531B", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "E806503585840EF3", item: { count: 1, id: "iceandfire:cooked_rice_with_fire_dragon_meat" }, type: "item" }]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			id: "A365BDB50E4932CF"
+			rewards: [{ id: "6C77A9EE78989151", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "0042E672D22C31A0", item: { count: 1, id: "iceandfire:cooked_rice_with_ice_dragon_meat" }, type: "item" }]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			id: "2199680B46C2BC07"
+			rewards: [{ id: "E8EC3F69FF1BF250", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "4023317C94CBF804", item: { count: 1, id: "iceandfire:cooked_rice_with_lightning_dragon_meat" }, type: "item" }]
+			x: 11.0d
+			y: 4.5d
+		}
+		{
+			id: "F0187BE0CFE8DF40"
+			rewards: [{ id: "041FDA6CAE2FFFBC", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "44D5999993E18CCC", item: { count: 1, id: "iceandfire:fire_dragon_flesh" }, type: "item" }]
+			x: 12.5d
+			y: 4.5d
+		}
+		{
+			id: "ABEB6470DE16C0BB"
+			rewards: [{ id: "DECB84EDFA51BF18", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "C572A04810933E8B", item: { count: 1, id: "iceandfire:ghost_cream" }, type: "item" }]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			id: "F438978E8020D78F"
+			rewards: [{ id: "A221183950C545F0", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "428ADC37C7DECA0D", item: { count: 1, id: "iceandfire:ice_dragon_flesh" }, type: "item" }]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			id: "68195B2FB19F8D7E"
+			rewards: [{ id: "3A9316D426C92239", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "295CB41BC9AADD4F", item: { count: 1, id: "iceandfire:lightning_dragon_flesh" }, type: "item" }]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			id: "2976BA65D6CFBC4E"
+			rewards: [{ id: "2CB216BD3188D944", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "C2554C1649F469F2", item: { count: 1, id: "iceandfire:pixie_dust" }, type: "item" }]
+			x: 6.5d
+			y: 6.0d
+		}
+		{
+			id: "D44CA86760555E28"
+			rewards: [{ id: "384258EF15686B7B", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "A2063BBFFE791CC7", item: { count: 1, id: "iceandfire:pixie_dust_milky_tea" }, type: "item" }]
+			x: 8.0d
+			y: 6.0d
+		}
+	]
+}

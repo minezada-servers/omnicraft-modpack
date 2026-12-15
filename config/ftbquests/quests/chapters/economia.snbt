@@ -1,0 +1,72 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "economia"
+	group: ""
+	icon: { count: 1, id: "minebank:nota_100" }
+	id: "C5F69DA2EF42131A"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["F9D15B766FF98E40"]
+			id: "421F361882299BB9"
+			rewards: [{ id: "A00CFCC5207BC92F", item: { count: 1, id: "lightmanscurrency:wallet_leather" }, type: "item" }]
+			shape: "gear"
+			tasks: [{ id: "E290C809A780CC3A", type: "checkmark" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["421F361882299BB9"]
+			id: "5C0D6FE206C85CFB"
+			rewards: [{ id: "6D546D458342EE55", item: { count: 1, id: "minebank:nota_20" }, type: "item" }]
+			tasks: [{ count: 1L, id: "136A7FEBD3D13406", item: { count: 1, id: "lightmanscurrency:wallet_leather" }, type: "item" }]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C0D6FE206C85CFB"]
+			id: "773D1AFB9D66942A"
+			rewards: [{ id: "E31E6AF93E94418C", item: { count: 1, id: "minebank:nota_20" }, type: "item" } { id: "B4B809945A756A8C", item: { count: 1, id: "minebank:nota_10" }, type: "item" }]
+			tasks: [{ id: "2D0175009A9BE283", observe_type: 0, timer: 0L, to_observe: "lightmanscurrency:atm", type: "observation" }]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["773D1AFB9D66942A" "8AA71FD96BCE2F33"]
+			id: "462C02C3BAF5D21A"
+			rewards: [{ id: "0CEDCD70529705C1", item: { count: 1, id: "minebank:nota_20" }, type: "item" }]
+			tasks: [{ id: "92162B4042076A43", type: "checkmark" }]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["462C02C3BAF5D21A"]
+			id: "B9FE3E67739DC0EA"
+			rewards: [{ id: "E8D16FBA8B79116F", item: { count: 1, id: "minebank:nota_20" }, type: "item" } { id: "A9ADF6D7B66F9844", item: { count: 1, id: "minebank:nota_10" }, type: "item" }]
+			tasks: [{ id: "A069DCFAE2AFD256", type: "checkmark" }]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["773D1AFB9D66942A"]
+			id: "3A282FB2BE89DB25"
+			rewards: [{ id: "6FE068C668B61BEE", item: { count: 1, id: "minebank:nota_50" }, type: "item" }]
+			tasks: [{ count: 1L, id: "06FEDB18EE6FDD29", item: { count: 1, id: "minebank:cartao" }, type: "item" }]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["B9FE3E67739DC0EA" "3A282FB2BE89DB25"]
+			id: "C5A80CF90D202D69"
+			rewards: [{ id: "793E5776514CCC4C", item: { count: 1, id: "minebank:nota_50" }, type: "item" }]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{ id: "BA1676CF2035ED0A", type: "checkmark" }]
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+}

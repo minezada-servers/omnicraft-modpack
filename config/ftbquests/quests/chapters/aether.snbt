@@ -3,115 +3,47 @@
 	default_quest_shape: ""
 	filename: "aether"
 	group: ""
-	icon: {
-		id: "minecraft:glowstone"
-	}
-	id: "20626DB5807F76DA"
+	icon: { count: 1, id: "minecraft:glowstone" }
+	id: "89F27917D33CB898"
 	images: [ ]
-	order_index: 5
+	order_index: 10
 	quest_links: [ ]
 	quests: [
 		{
 			id: "3709299082C0FD6F"
+			rewards: []
 			shape: "gear"
-			tasks: [{
-				id: "46761433D7ACDDD9"
-				type: "checkmark"
-			}]
+			tasks: [{ id: "93B539FF56D00790", type: "checkmark" }]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["3709299082C0FD6F"]
-			id: "6CD6F5D19BE03C26"
-			rewards: [
-				{
-					id: "48DF835C4ADEE9D4"
-					item: {
-						count: 1
-						id: "minebank:nota_50"
-					}
-					type: "item"
-				}
-				{
-					id: "598EB2CC3E3053FF"
-					type: "xp"
-					xp: 250
-				}
-			]
+			id: "9444B9B739E3BFA0"
+			rewards: [{ id: "48DF835C4ADEE9D4", type: "xp", xp: 250 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "aether:slider"
-				id: "12EE179702C59727"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "aether:slider", id: "DD6C5B1C0644F00B", type: "kill", value: 1L }]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
+			dependencies: ["9444B9B739E3BFA0"]
 			id: "796A3622383C34A4"
-			rewards: [
-				{
-					id: "212F90F903E2F370"
-					item: {
-						count: 1
-						id: "minebank:nota_100"
-					}
-					type: "item"
-				}
-				{
-					id: "6C41A58FF7794DDA"
-					type: "xp"
-					xp: 500
-				}
-			]
+			rewards: [{ id: "BBEAA29F4748955A", type: "xp", xp: 500 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "aether:valkyrie_queen"
-				id: "0D18FCBDFECD62AC"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "aether:valkyrie_queen", id: "0D18FCBDFECD62AC", type: "kill", value: 1L }]
 			x: 4.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["796A3622383C34A4"]
-			id: "17E59A59337E0140"
-			rewards: [
-				{
-					id: "7E436D5459BFD923"
-					item: {
-						count: 1
-						id: "minebank:nota_100"
-					}
-					type: "item"
-				}
-				{
-					id: "000690E7FB007023"
-					item: {
-						count: 1
-						id: "minebank:nota_50"
-					}
-					type: "item"
-				}
-				{
-					id: "69042CCFFFEC1D54"
-					type: "xp"
-					xp: 750
-				}
-			]
+			id: "9F3948554EAE7543"
+			rewards: [{ id: "CDDDF2B19F3C5104", type: "xp", xp: 750 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "aether:sun_spirit"
-				id: "550B2E0FC799A8CA"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "aether:sun_spirit", id: "97237E1E26156232", type: "kill", value: 1L }]
 			x: 6.0d
 			y: 0.0d
 		}

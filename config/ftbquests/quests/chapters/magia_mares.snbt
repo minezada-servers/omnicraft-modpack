@@ -3,161 +3,67 @@
 	default_quest_shape: ""
 	filename: "magia_mares"
 	group: ""
-	icon: {
-		id: "minecraft:enchanted_book"
-	}
-	id: "2E6780F2A2F553A2"
+	icon: { count: 1, id: "minecraft:enchanted_book" }
+	id: "CDC0DE08C0C443C0"
 	images: [ ]
-	order_index: 7
+	order_index: 12
 	quest_links: [ ]
 	quests: [
 		{
-			id: "1AED8832DEF69051"
+			id: "83CCCA25D94E822D"
+			rewards: []
 			shape: "gear"
-			tasks: [{
-				id: "03B13DD35198A58A"
-				type: "checkmark"
-			}]
+			tasks: [{ id: "03B13DD35198A58A", type: "checkmark" }]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
+			dependencies: ["83CCCA25D94E822D"]
 			id: "50B210E786A39EE6"
-			rewards: [
-				{
-					id: "5044726D73FFD884"
-					item: {
-						count: 1
-						id: "minebank:nota_200"
-					}
-					type: "item"
-				}
-				{
-					id: "5C58AF5FF19F886B"
-					type: "xp"
-					xp: 1000
-				}
-			]
+			rewards: [{ id: "F545C4CC4270C7CE", type: "xp", xp: 1000 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "irons_spellbooks:dead_king"
-				id: "034BB66E6B7F7382"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "irons_spellbooks:dead_king", id: "B4E6C84154EEB5D2", type: "kill", value: 1L }]
 			x: 2.0d
 			y: -1.0d
 		}
 		{
+			dependencies: ["83CCCA25D94E822D"]
 			id: "45456093933FC589"
-			rewards: [
-				{
-					id: "0B21819AD73C0245"
-					item: {
-						count: 1
-						id: "minebank:nota_100"
-					}
-					type: "item"
-				}
-				{
-					id: "1978EAB164F936C4"
-					type: "xp"
-					xp: 500
-				}
-			]
+			rewards: [{ id: "0B21819AD73C0245", type: "xp", xp: 500 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "irons_spellbooks:citadel_keeper"
-				id: "25B60D9410A5DF56"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "irons_spellbooks:citadel_keeper", id: "25B60D9410A5DF56", type: "kill", value: 1L }]
 			x: 4.0d
 			y: -1.0d
 		}
 		{
+			dependencies: ["83CCCA25D94E822D"]
 			id: "7B1DB0918F2D88B2"
-			rewards: [
-				{
-					id: "2BE0ECA2B62BED6E"
-					item: {
-						count: 1
-						id: "minebank:nota_200"
-					}
-					type: "item"
-				}
-				{
-					id: "13E772D5CEF98B7F"
-					type: "xp"
-					xp: 1000
-				}
-			]
+			rewards: [{ id: "2BE0ECA2B62BED6E", type: "xp", xp: 1000 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "irons_spellbooks:fire_boss"
-				id: "61463DE147C9CBB5"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "irons_spellbooks:fire_boss", id: "61463DE147C9CBB5", type: "kill", value: 1L }]
 			x: 6.0d
 			y: -1.0d
 		}
 		{
+			dependencies: ["83CCCA25D94E822D"]
 			id: "4BBD7B1B79B8F578"
-			rewards: [
-				{
-					id: "451B2BFF3EE5002F"
-					item: {
-						count: 1
-						id: "minebank:nota_100"
-					}
-					type: "item"
-				}
-				{
-					id: "042A2F5180AE5C29"
-					type: "xp"
-					xp: 500
-				}
-			]
+			rewards: [{ id: "93FDE6F38B81F8F2", type: "xp", xp: 500 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "aquamirae:captain_cornelia"
-				id: "7426537DFC9FBAE4"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "aquamirae:captain_cornelia", id: "EB309ACDB9D305BE", type: "kill", value: 1L }]
 			x: 8.0d
 			y: -1.0d
 		}
 		{
+			dependencies: ["83CCCA25D94E822D"]
 			id: "3B9BF6B38A29BAF2"
-			rewards: [
-				{
-					id: "1E3B5782C9A1EC01"
-					item: {
-						count: 1
-						id: "minebank:nota_100"
-					}
-					type: "item"
-				}
-				{
-					id: "7E62B1C93B0D11D3"
-					type: "xp"
-					xp: 500
-				}
-			]
+			rewards: [{ id: "DB191DFC280D00AE", type: "xp", xp: 500 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "aquamirae:maze_mother"
-				id: "2CBF31BAC0C02CC0"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "aquamirae:maze_mother", id: "2CBF31BAC0C02CC0", type: "kill", value: 1L }]
 			x: 2.0d
 			y: 1.0d
 		}

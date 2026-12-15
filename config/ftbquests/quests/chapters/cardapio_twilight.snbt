@@ -1,0 +1,319 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cardapio_twilight"
+	group: ""
+	icon: { count: 1, id: "twilightforest:cooked_meef" }
+	id: "26452E6B64B266C9"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["44FBE6DD65F3EF1D"]
+			id: "1FB44F6A24CAA217"
+			rewards: []
+			shape: "gear"
+			tasks: [{ id: "FCA14C22E357BCAC", type: "checkmark" }]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "5989804F66C489D2"
+			rewards: [{ id: "2B91F957386C6316", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "50972ED17724A6FC", item: { count: 1, id: "twilightforest:beef_jerky" }, type: "item" }]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "794C2D70AE4E83F7"
+			rewards: [{ id: "4FEA44E97DB661D6", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "A26784FDBF8D5A46", item: { count: 1, id: "twilightforest:berry_medley" }, type: "item" }]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			id: "9613FF217B44B7A9"
+			rewards: [{ id: "6763422AD903ECF1", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "5EA7EAA4B0E0DC32", item: { count: 1, id: "twilightforest:blackberry" }, type: "item" }]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			id: "68D5D27AB6AA6F81"
+			rewards: [{ id: "B6A9824F5AFCFA2C", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "92746CA872729956", item: { count: 1, id: "twilightforest:blightberry" }, type: "item" }]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			id: "FC96C4B44DBE92F0"
+			rewards: [{ id: "F644448E765F66AD", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "CE27F033A8201D0A", item: { count: 1, id: "twilightforest:blueberry" }, type: "item" }]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "3A71626A3309B40E"
+			rewards: [{ id: "FA997F70341EC9EE", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "25234B724BE54404", item: { count: 1, id: "twilightforest:chicken_jerky" }, type: "item" }]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			id: "26406D21D4B7765F"
+			rewards: [{ id: "112432679DDED8DF", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "49C2F3C89277203B", item: { count: 1, id: "twilightforest:cod_jerky" }, type: "item" }]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			id: "A98199BA0DE6BED6"
+			rewards: [{ id: "E3BBFEDC2EDCC8AC", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "A3BC3B1C3DDBC601", item: { count: 1, id: "twilightforest:cooked_meef" }, type: "item" }]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			id: "4E9F246C7787EAB6"
+			rewards: [{ id: "11700E3B6F8CD78D", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "8EAC352295E23DF2", item: { count: 1, id: "twilightforest:cooked_venison" }, type: "item" }]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			id: "987C105629BEC4D5"
+			rewards: [{ id: "60087B8AC6F183D0", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "14F235AB4D8E8BB7", item: { count: 1, id: "twilightforest:duskberry" }, type: "item" }]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			id: "DAB310C02A52B43A"
+			rewards: [{ id: "B0792CBBE1B37480", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "0F9C464CFEAC83D4", item: { count: 1, id: "twilightforest:fugu_jerky" }, type: "item" }]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			id: "33FB3BD7DF8C455E"
+			rewards: [{ id: "27708F1DD241EFE7", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "637CB9FEF3038D76", item: { count: 1, id: "twilightforest:gelatinous_maze_slime_drop" }, type: "item" }]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			id: "FAC044FA08EAF6F6"
+			rewards: [{ id: "D594B614BBEF44CF", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "4D391C2F6240E38D", item: { count: 1, id: "twilightforest:gelatinous_slime_drop" }, type: "item" }]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			id: "3E9159A3C274E4A9"
+			rewards: [{ id: "987E299E1E399822", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "BF6E784ED4CA0E03", item: { count: 1, id: "twilightforest:hydra_chop" }, type: "item" }]
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			id: "9DA08877878B0056"
+			rewards: [{ id: "1A3267468BF06364", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "09EBF2E93F90E97E", item: { count: 1, id: "twilightforest:maloberry" }, type: "item" }]
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			id: "66E8B8BA314BCF66"
+			rewards: [{ id: "5DA25E0227562922", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "9D5D6BBB517F0026", item: { count: 1, id: "twilightforest:maze_wafer" }, type: "item" }]
+			x: 12.5d
+			y: 1.5d
+		}
+		{
+			id: "303047DC344DC723"
+			rewards: [{ id: "9BFB6666DDB8B1FA", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "C2DFFFA51336C713", item: { count: 1, id: "twilightforest:meef_jerky" }, type: "item" }]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "F6B28C0A83A90F0D"
+			rewards: [{ id: "49D3F33BEE49FA5E", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "8A06AC68CEAC46A2", item: { count: 1, id: "twilightforest:meef_stroganoff" }, type: "item" }]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			id: "9660EB688BD03F72"
+			rewards: [{ id: "9797BFA9C81CFC05", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "CD1EA1D8250A75D1", item: { count: 1, id: "twilightforest:monster_jerky" }, type: "item" }]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			id: "DB4AAD4F55E1DCDC"
+			rewards: [{ id: "E5D2C7DA2BFB46F5", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "90F3F7601265CDA8", item: { count: 1, id: "twilightforest:moss_soup" }, type: "item" }]
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			id: "9493DC2DA601EC5C"
+			rewards: [{ id: "371CC6DD1C35DF62", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "E59194605634B0A0", item: { count: 1, id: "twilightforest:mutton_jerky" }, type: "item" }]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			id: "AC4DA8A92FC9E059"
+			rewards: [{ id: "C95D1A54961715DB", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "EB1B373EB26D08BB", item: { count: 1, id: "twilightforest:pork_jerky" }, type: "item" }]
+			x: 9.5d
+			y: 3.0d
+		}
+		{
+			id: "4D28F87FAC302580"
+			rewards: [{ id: "5C4D06C6AD3EFEAC", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "31F8275C9A334DB9", item: { count: 1, id: "twilightforest:rabbit_jerky" }, type: "item" }]
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			id: "6A944CDA01D08611"
+			rewards: [{ id: "F5F09D48C57DD325", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "D016B97F0B7F3803", item: { count: 1, id: "twilightforest:raspberry" }, type: "item" }]
+			x: 12.5d
+			y: 3.0d
+		}
+		{
+			id: "09440B44D6FE3E3E"
+			rewards: [{ id: "E63FDB791DFD57BB", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "73561E1C275BF70A", item: { count: 1, id: "twilightforest:raw_meef" }, type: "item" }]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			id: "CB835E69EE33CC9E"
+			rewards: [{ id: "C1E07E7E7EFD4D33", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "B6BD05E828BB930A", item: { count: 1, id: "twilightforest:raw_venison" }, type: "item" }]
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			id: "E1468D6282F49D45"
+			rewards: [{ id: "D5EF05907292E38B", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "97B1E58FADF679F9", item: { count: 1, id: "twilightforest:salmon_jerky" }, type: "item" }]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			id: "63A19FCC6D222FAE"
+			rewards: [{ id: "4F8D6875CAAD2B35", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "19142CA30D229926", item: { count: 1, id: "twilightforest:shika_senbei" }, type: "item" }]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			id: "8FCD4D84CFB3CDF4"
+			rewards: [{ id: "1A3A804EA7692165", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "FB49C9505D8E6881", item: { count: 1, id: "twilightforest:skyberry" }, type: "item" }]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			id: "AC39ACF4C526620A"
+			rewards: [{ id: "8000A652FB82A38B", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "E805EA2B975B6C2E", item: { count: 1, id: "twilightforest:stingberry" }, type: "item" }]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			id: "0CDDEFD4676C9F0D"
+			rewards: [{ id: "60A203485CCFC560", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "D1226EBB87841AD3", item: { count: 1, id: "twilightforest:torchberries" }, type: "item" }]
+			x: 11.0d
+			y: 4.5d
+		}
+		{
+			id: "0C3CB63BA047E1F1"
+			rewards: [{ id: "E5143C733922F2B1", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "9BDB24B60A0B6B91", item: { count: 1, id: "twilightforest:tropical_fish_jerky" }, type: "item" }]
+			x: 12.5d
+			y: 4.5d
+		}
+		{
+			id: "D96D6BF75E01AEDF"
+			rewards: [{ id: "91393B5A3104E454", type: "xp", xp: 10 }]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{ count: 1L, id: "661799223CA74590", item: { count: 1, id: "twilightforest:venison_jerky" }, type: "item" }]
+			x: 2.0d
+			y: 6.0d
+		}
+	]
+}
