@@ -1,0 +1,16 @@
+#Mostra a fogueira no lugar do panorama do menu
+ativado = true
+#Coloca a skin de quem está jogando na roda
+mostrar_eu = true
+#Mostra o nick em cima de cada jogador
+mostrar_nomes = true
+#Som baixinho da fogueira estalando no menu
+som_fogueira = true
+#Quantos lugares na roda (os que sobrarem ficam com skins padrão)
+# Default: 6
+# Range: 2 ~ 10
+lugares = 6
+#Nicks dos amigos que aparecem sentados. A skin é buscada pelo nick (conta original).
+amigos = ["itz_Stallum"]
+#Botões e logo na coluna da esquerda, para a fogueira aparecer no meio/direita
+botoes_na_esquerda = true
