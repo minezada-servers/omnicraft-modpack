@@ -1,0 +1,440 @@
+{
+	chapter.02675C52B64ED48B.chapter_subtitle: [
+		"Dragões e criaturas míticas"
+	]
+	chapter.02675C52B64ED48B.title: "Ice and Fire"
+	chapter.07879FEA878CFC4F.chapter_subtitle: [
+		"Os chefes do Minecraft"
+	]
+	chapter.07879FEA878CFC4F.title: "Bosses clássicos"
+	chapter.0C16270373D592B2.chapter_subtitle: [
+		"Celular, banco e cidade"
+	]
+	chapter.0C16270373D592B2.title: "Bem-vindo ao OmniCraft"
+	chapter.1D5F90115CD356E0.chapter_subtitle: [
+		"Os bosses mais fortes do pack"
+	]
+	chapter.1D5F90115CD356E0.title: "L_Ender's Cataclysm"
+	chapter.23688E9E91CB7746.chapter_subtitle: [
+		"Comida variada dá vida extra"
+	]
+	chapter.23688E9E91CB7746.title: "Cardápio"
+	chapter.5776151EC5C9AA91.chapter_subtitle: [
+		"A floresta do crepúsculo"
+	]
+	chapter.5776151EC5C9AA91.title: "Twilight Forest"
+	chapter.89F27917D33CB898.chapter_subtitle: [
+		"O céu acima do céu"
+	]
+	chapter.89F27917D33CB898.title: "Aether"
+	chapter.CDC0DE08C0C443C0.chapter_subtitle: [
+		"Iron's Spellbooks e Aquamirae"
+	]
+	chapter.CDC0DE08C0C443C0.title: "Magia e mares"
+	quest.03D6B7F2D0E1AC6F.quest_desc: [
+		"Coma &e5&r comidas diferentes. Confira no Livro de Comidas."
+	]
+	quest.03D6B7F2D0E1AC6F.quest_subtitle: "Mais um coração!"
+	quest.03D6B7F2D0E1AC6F.title: "5 comidas diferentes"
+	quest.0524956340E653C0.quest_desc: [
+		"Os chefes do Minecraft puro. Cada boss derrotado paga uma recompensa em R$."
+		""
+		"Dica: a &eExplorer's Compass&r e a &eNature's Compass&r ajudam a achar estruturas e biomas."
+	]
+	quest.0524956340E653C0.quest_subtitle: "Os chefes do Minecraft"
+	quest.0524956340E653C0.title: "Bosses clássicos"
+	quest.0F48E7078F6C100A.quest_desc: [
+		"No app do &eBanco&r do MinePhone você vê o saldo, o extrato e manda &aPIX&r pelo nick de outro jogador."
+		""
+		"Mande um PIX de qualquer valor para um amigo."
+	]
+	quest.0F48E7078F6C100A.quest_subtitle: "Dinheiro na hora"
+	quest.0F48E7078F6C100A.title: "Faça um PIX"
+	quest.16FAC56B362B5177.quest_desc: [
+		"&6Bem-vindo ao servidor Minezada!&r"
+		""
+		"Este livro de quests vai te guiar pelo que o OmniCraft tem de especial: o &eMinePhone&r, o banco em &aReais (R$)&r, a comida que dá vida extra e os &cbosses&r de cada mod."
+		""
+		"&cO PvP é liberado em todo lugar&r, inclusive na cidade. Quem mata pode saquear o corpo. Leia as regras na cidade e jogue limpo."
+		""
+		"Marque a caixinha para começar."
+	]
+	quest.16FAC56B362B5177.quest_subtitle: "Comece por aqui"
+	quest.16FAC56B362B5177.title: "Bem-vindo ao OmniCraft!"
+	quest.1A1DE0ADECAA0714.quest_desc: [
+		"Espera na &eBurning Arena&r, no Nether."
+	]
+	quest.1A1DE0ADECAA0714.quest_subtitle: "Boss"
+	quest.1A1DE0ADECAA0714.title: "Ignis"
+	quest.20A92BE87FFAA4E9.quest_desc: [
+		"Dragões e monstros da mitologia. Os dragões vivem em &ecavernas&r ou &eninhos&r: os de fogo em terras quentes e campos, os de gelo em biomas gelados e os de raio em selvas e badlands."
+		""
+		"Atenção: dragões quebram blocos. Não leve briga de dragão para perto de base."
+	]
+	quest.20A92BE87FFAA4E9.quest_subtitle: "Dragões e criaturas míticas"
+	quest.20A92BE87FFAA4E9.title: "Ice and Fire"
+	quest.292413C2049A8731.quest_desc: [
+		"Aparece no &eMausoléu&r, nas terras geladas."
+	]
+	quest.292413C2049A8731.quest_subtitle: "Boss"
+	quest.292413C2049A8731.title: "Dread Lich"
+	quest.2F09B6AA17D8F482.quest_desc: [
+		"A &eCooking Table&r do Cooking for Blockheads mostra tudo que dá para cozinhar com o que está na sua cozinha (geladeira, forno, pia, armários)."
+		""
+		"Uma cozinha montada é o jeito mais rápido de variar a comida."
+	]
+	quest.2F09B6AA17D8F482.quest_subtitle: "Cozinhar fica mais fácil"
+	quest.2F09B6AA17D8F482.title: "Monte uma cozinha"
+	quest.3709299082C0FD6F.quest_desc: [
+		"Para ir ao &bAether&r, faça um portal com moldura de &epedra luminosa (glowstone)&r e acenda com um balde de água."
+		""
+		"Os três bosses ficam nas dungeons de bronze, prata e ouro, e cada um dá a chave da próxima."
+	]
+	quest.3709299082C0FD6F.quest_subtitle: "O céu acima do céu"
+	quest.3709299082C0FD6F.title: "Aether"
+	quest.38BC24A71437F1FE.quest_desc: [
+		"Vive na &eSunken City&r, no fundo do mar. Fora da água ele é invencível."
+	]
+	quest.38BC24A71437F1FE.quest_subtitle: "Boss"
+	quest.38BC24A71437F1FE.title: "The Leviathan"
+	quest.3A6F2906AC5606AF.quest_desc: [
+		"Fica no fundo do &eLabirinto&r, no Pântano Encantado."
+	]
+	quest.3A6F2906AC5606AF.quest_subtitle: "Boss"
+	quest.3A6F2906AC5606AF.title: "Minoshroom"
+	quest.3B9BF6B38A29BAF2.quest_desc: [
+		"A criatura que comanda o &eIce Maze&r, o labirinto no oceano congelado."
+	]
+	quest.3B9BF6B38A29BAF2.quest_subtitle: "Boss"
+	quest.3B9BF6B38A29BAF2.title: "Maze Mother"
+	quest.3E8D5C8567940E85.quest_desc: [
+		"Fica no &epátio da Naga&r, normalmente perto do portal. É o primeiro boss."
+	]
+	quest.3E8D5C8567940E85.quest_subtitle: "Boss"
+	quest.3E8D5C8567940E85.title: "Naga"
+	quest.3F8DC972AE8C0816.quest_desc: [
+		"Ninhos e cavernas em biomas quentes e campos abertos. Resistência ao fogo ajuda muito."
+	]
+	quest.3F8DC972AE8C0816.quest_subtitle: "Boss"
+	quest.3F8DC972AE8C0816.title: "Dragão de Fogo"
+	quest.4401BE4D254F6748.quest_desc: [
+		"Mora no topo da &eTorre do Lich&r. Primeiro quebre os escudos dele, depois ataque."
+	]
+	quest.4401BE4D254F6748.quest_subtitle: "Boss"
+	quest.4401BE4D254F6748.title: "Lich"
+	quest.44FBE6DD65F3EF1D.quest_desc: [
+		"No OmniCraft você começa com menos corações, e &cganha vida extra comendo comidas diferentes&r (mod Spice of Life: Carrot Edition)."
+		""
+		"Cada comida &enova&r que você come conta uma vez. Ao chegar em certos marcos, você ganha &cmais um coração&r para sempre. Comer a mesma comida de novo não conta."
+		""
+		"Dica: o &eLivro de Comidas&r (Food Book) mostra tudo que você já comeu e quanto falta para o próximo coração."
+	]
+	quest.44FBE6DD65F3EF1D.quest_subtitle: "Comida diferente = mais vida"
+	quest.44FBE6DD65F3EF1D.title: "Variar faz bem"
+	quest.45456093933FC589.quest_desc: [
+		"Guarda a &eCidadela&r do Iron's Spellbooks."
+	]
+	quest.45456093933FC589.quest_subtitle: "Boss"
+	quest.45456093933FC589.title: "Ancient Knight"
+	quest.456508474BB7E4E6.quest_desc: [
+		"Mora numa &ecaverna de ciclope&r perto do litoral, com ovelhas em volta."
+	]
+	quest.456508474BB7E4E6.quest_subtitle: "Boss"
+	quest.456508474BB7E4E6.title: "Cyclops"
+	quest.4AEAE8D2C5C8234F.quest_desc: [
+		"Fica na &eSoul Black Smith&r, no Nether."
+	]
+	quest.4AEAE8D2C5C8234F.quest_subtitle: "Boss"
+	quest.4AEAE8D2C5C8234F.title: "Netherite Monstrosity"
+	quest.4AECAAF397FBE0F6.quest_desc: [
+		"Coma &e25&r comidas diferentes. Confira no Livro de Comidas."
+	]
+	quest.4AECAAF397FBE0F6.quest_subtitle: "Mais um coração!"
+	quest.4AECAAF397FBE0F6.title: "25 comidas diferentes"
+	quest.4BBD7B1B79B8F578.quest_desc: [
+		"Assombra o &enavio pirata&r no Ice Maze."
+	]
+	quest.4BBD7B1B79B8F578.quest_subtitle: "Boss"
+	quest.4BBD7B1B79B8F578.title: "Ghost of Captain Cornelia"
+	quest.4D5CA554ADCEBCDB.quest_desc: [
+		"Fica no &etemplo da Gorgon&r. Não olhe para ela: use o reflexo ou ataque de costas."
+	]
+	quest.4D5CA554ADCEBCDB.quest_subtitle: "Boss"
+	quest.4D5CA554ADCEBCDB.title: "Gorgon"
+	quest.50B210E786A39EE6.quest_desc: [
+		"O rei morto do Iron's Spellbooks, nas &eCatacumbas&r."
+	]
+	quest.50B210E786A39EE6.quest_subtitle: "Boss"
+	quest.50B210E786A39EE6.title: "The Dead King"
+	quest.588A3A46EF8B5EBE.quest_desc: [
+		"Guarda a &eCursed Pyramid&r, no deserto."
+	]
+	quest.588A3A46EF8B5EBE.quest_subtitle: "Boss"
+	quest.588A3A46EF8B5EBE.title: "Ancient Remnant"
+	quest.5950C1CF65B3D864.quest_desc: [
+		"Ficam no fundo da &eFortaleza dos Goblins&r, na Floresta Sombria."
+	]
+	quest.5950C1CF65B3D864.quest_subtitle: "Boss"
+	quest.5950C1CF65B3D864.title: "Knight Phantom"
+	quest.5D778B769E7078D1.quest_desc: [
+		"Reina na &eAcropolis&r, no oceano."
+	]
+	quest.5D778B769E7078D1.quest_subtitle: "Boss"
+	quest.5D778B769E7078D1.title: "Scylla"
+	quest.5DE9E71696F97913.quest_desc: [
+		"Coma &e30&r comidas diferentes. Confira no Livro de Comidas."
+	]
+	quest.5DE9E71696F97913.quest_subtitle: "Mais um coração!"
+	quest.5DE9E71696F97913.title: "30 comidas diferentes"
+	quest.7560AE47E3E5C85E.quest_desc: [
+		"Ninhos e cavernas em biomas gelados."
+	]
+	quest.7560AE47E3E5C85E.quest_subtitle: "Boss"
+	quest.7560AE47E3E5C85E.title: "Dragão de Gelo"
+	quest.796A3622383C34A4.quest_desc: [
+		"A rainha da &edungeon de prata&r."
+	]
+	quest.796A3622383C34A4.quest_subtitle: "Boss"
+	quest.796A3622383C34A4.title: "Valkyrie Queen"
+	quest.7B1DB0918F2D88B2.quest_desc: [
+		"O primeiro portador da chama, um dos chefes mais fortes do Iron's Spellbooks."
+	]
+	quest.7B1DB0918F2D88B2.quest_subtitle: "Boss"
+	quest.7B1DB0918F2D88B2.title: "Echo of Tyros"
+	quest.83CCCA25D94E822D.quest_desc: [
+		"Chefes de magia do Iron's Spellbooks e do mar gelado do Aquamirae."
+		""
+		"Dica: para o Aquamirae, leve muita proteção contra o frio no bioma &bIce Maze&r."
+	]
+	quest.83CCCA25D94E822D.quest_subtitle: "Iron's Spellbooks e Aquamirae"
+	quest.83CCCA25D94E822D.title: "Magia e mares"
+	quest.8AA71FD96BCE2F33.quest_desc: [
+		"Este é o &eMinePhone&r, o celular do servidor. Com ele você faz ligações de voz, manda mensagens, tira fotos e posta no &dMineSocial&r."
+		""
+		"Pegue a recompensa desta quest para receber o seu. Depois coloque o celular no &eslot do Curios&r (o botão ao lado do inventário) e abra com a tecla &eK&r."
+	]
+	quest.8AA71FD96BCE2F33.quest_subtitle: "O celular do OmniCraft"
+	quest.8AA71FD96BCE2F33.title: "Seu MinePhone"
+	quest.8EBEC56D540092B0.quest_desc: [
+		"Protege a &eRuined Citadel&r, no End."
+	]
+	quest.8EBEC56D540092B0.quest_subtitle: "Boss"
+	quest.8EBEC56D540092B0.title: "Ender Guardian"
+	quest.8EED1E722A8E58A9.quest_desc: [
+		"O &dMineSocial&r é a rede social do OmniCraft. Faça um post com a sua foto, curta e comente os posts dos outros."
+	]
+	quest.8EED1E722A8E58A9.quest_subtitle: "A rede social do servidor"
+	quest.8EED1E722A8E58A9.title: "Poste no MineSocial"
+	quest.91050CD4477CCC59.quest_desc: [
+		"Dorme na &eAncient Factory&r, no Overworld."
+	]
+	quest.91050CD4477CCC59.quest_subtitle: "Boss"
+	quest.91050CD4477CCC59.title: "The Harbinger"
+	quest.91FA554C82452272.quest_desc: [
+		"Coma &e20&r comidas diferentes. Confira no Livro de Comidas."
+	]
+	quest.91FA554C82452272.quest_subtitle: "Mais um coração!"
+	quest.91FA554C82452272.title: "20 comidas diferentes"
+	quest.9444B9B739E3BFA0.quest_desc: [
+		"O bloco gigante da &edungeon de bronze&r. Só leva dano de picareta."
+	]
+	quest.9444B9B739E3BFA0.quest_subtitle: "Boss"
+	quest.9444B9B739E3BFA0.title: "Slider"
+	quest.953D7A204F312671.quest_desc: [
+		"Coma &e40&r comidas diferentes. Confira no Livro de Comidas."
+	]
+	quest.953D7A204F312671.quest_subtitle: "Mais um coração!"
+	quest.953D7A204F312671.title: "40 comidas diferentes"
+	quest.9946FD24FB82416B.quest_desc: [
+		"Está no topo da &eTorre Sombria&r. Destrua os carminite ghastguards para enfraquecer o chefe."
+	]
+	quest.9946FD24FB82416B.quest_subtitle: "Boss"
+	quest.9946FD24FB82416B.title: "Ur-Ghast"
+	quest.9C0865F714439539.quest_desc: [
+		"Ninhos e cavernas em selvas e badlands."
+	]
+	quest.9C0865F714439539.quest_subtitle: "Boss"
+	quest.9C0865F714439539.title: "Dragão de Raio"
+	quest.9F3948554EAE7543.quest_desc: [
+		"O espírito da &edungeon de ouro&r, a última do Aether."
+	]
+	quest.9F3948554EAE7543.quest_subtitle: "Boss"
+	quest.9F3948554EAE7543.title: "Sun Spirit"
+	quest.A0E110DB4797801B.quest_desc: [
+		"Com o &ecartão de débito&r do MineBank você paga nas máquinas e lojas do servidor direto da sua conta, sem precisar de dinheiro vivo."
+		""
+		"Fabrique um cartão. Ele fica ligado a você: só o dono consegue usar."
+	]
+	quest.A0E110DB4797801B.quest_subtitle: "Pague por aproximação"
+	quest.A0E110DB4797801B.title: "Cartão de débito"
+	quest.A6E6FD183DDDD4EE.quest_desc: [
+		"Ache uma &efortaleza&r com o Olho do Ender, ative o portal e destrua os cristais do End antes de atacar o dragão."
+	]
+	quest.A6E6FD183DDDD4EE.quest_subtitle: "Boss"
+	quest.A6E6FD183DDDD4EE.title: "Ender Dragon"
+	quest.A7FD426C25B1F91D.quest_desc: [
+		"Reina no &ePalácio da Aurora&r, no Glaciar. É o último boss deste capítulo."
+	]
+	quest.A7FD426C25B1F91D.quest_subtitle: "Boss"
+	quest.A7FD426C25B1F91D.title: "Snow Queen"
+	quest.A9866B787BE29F6F.quest_desc: [
+		"O dinheiro do OmniCraft é o &aReal (R$)&r: moedas de R$ 0,05 a R$ 1 e notas de R$ 2 a R$ 200."
+		""
+		"Use um &eATM&r da agência para sacar, depositar e trocar notas. Dica: dinheiro só conta quando está na &ecarteira&r (wallet) ou nos slots de moeda, não solto no inventário."
+		""
+		"Olhe para um ATM para concluir."
+	]
+	quest.A9866B787BE29F6F.quest_subtitle: "O dinheiro do servidor é o Real"
+	quest.A9866B787BE29F6F.title: "Seu primeiro saque"
+	quest.B22C8710233B8B6F.quest_desc: [
+		"Invoque com &e3 crânios de esqueleto wither&r sobre &e4 blocos de areia das almas&r em forma de T. Faça isso longe das bases: ele destrói tudo."
+	]
+	quest.B22C8710233B8B6F.quest_subtitle: "Boss"
+	quest.B22C8710233B8B6F.title: "Wither"
+	quest.B50ECC0D63067AD8.quest_desc: [
+		"Coma &e50&r comidas diferentes. Confira no Livro de Comidas."
+	]
+	quest.B50ECC0D63067AD8.quest_subtitle: "Mais um coração!"
+	quest.B50ECC0D63067AD8.title: "50 comidas diferentes"
+	quest.BAFBE5D9C9200A72.quest_desc: [
+		"Vive numa &ecaverna de Hydra&r em pântanos. Corte as cabeças com fogo para não crescerem de novo."
+	]
+	quest.BAFBE5D9C9200A72.quest_subtitle: "Boss"
+	quest.BAFBE5D9C9200A72.title: "Hydra"
+	quest.C35F28E2518D6FFC.quest_desc: [
+		"As ligações do MinePhone usam o &eSimple Voice Chat&r: a conversa vale de qualquer distância."
+		""
+		"Ligue para outro jogador pelo app de telefone."
+	]
+	quest.C35F28E2518D6FFC.quest_subtitle: "Ligue para um amigo"
+	quest.C35F28E2518D6FFC.title: "Alô?"
+	quest.CA1DB2C522D85A82.quest_desc: [
+		"Abra a câmera no MinePhone. &eClique esquerdo&r tira a foto, &eclique direito&r troca para a selfie, a rodinha do mouse dá zoom e &eK&r ou &eEsc&r fecham."
+		""
+		"Na selfie os outros jogadores veem você com o braço levantado segurando o celular."
+	]
+	quest.CA1DB2C522D85A82.quest_subtitle: "Diga xis!"
+	quest.CA1DB2C522D85A82.title: "Primeira foto"
+	quest.CF98EFA5D772D7B3.quest_desc: [
+		"Nada nos &eoceanos profundos&r."
+	]
+	quest.CF98EFA5D772D7B3.quest_subtitle: "Boss"
+	quest.CF98EFA5D772D7B3.title: "Serpente Marinha"
+	quest.D0204D77B0FB7E4B.quest_desc: [
+		"Os bosses do Cataclysm são os mais difíceis do OmniCraft. Vá equipado e, de preferência, em grupo."
+		""
+		"Dica: cada estrutura tem um &eOlho&r próprio (Eye of Flame, Eye of Abyss e outros) que aponta o caminho até ela."
+	]
+	quest.D0204D77B0FB7E4B.quest_subtitle: "Os bosses mais fortes do pack"
+	quest.D0204D77B0FB7E4B.title: "L_Ender's Cataclysm"
+	quest.D0CE82B5C013EF95.quest_desc: [
+		"Vive no &ecovil do Pântano de Fogo&r. Ataque as cabeças quando abrirem a boca."
+	]
+	quest.D0CE82B5C013EF95.quest_subtitle: "Boss"
+	quest.D0CE82B5C013EF95.title: "Hydra"
+	quest.D38D58B2269B751F.quest_desc: [
+		"Coma &e15&r comidas diferentes. Confira no Livro de Comidas."
+	]
+	quest.D38D58B2269B751F.quest_subtitle: "Mais um coração!"
+	quest.D38D58B2269B751F.title: "15 comidas diferentes"
+	quest.D72047ECE98E272A.quest_desc: [
+		"Preso na &eFrosted Prison&r, nas terras geladas."
+	]
+	quest.D72047ECE98E272A.quest_subtitle: "Boss"
+	quest.D72047ECE98E272A.title: "Maledictus"
+	quest.DE1B050BD16A7B0C.quest_desc: [
+		"Vive nos &emonumentos oceânicos&r. Leve poções de respiração na água e de visão noturna."
+	]
+	quest.DE1B050BD16A7B0C.quest_subtitle: "Boss"
+	quest.DE1B050BD16A7B0C.title: "Elder Guardian"
+	quest.E59FC11830528A8D.quest_desc: [
+		"Mora numa &ecaverna de gelo&r na Floresta Nevada."
+	]
+	quest.E59FC11830528A8D.quest_subtitle: "Boss"
+	quest.E59FC11830528A8D.title: "Alpha Yeti"
+	quest.EAE96172A06BC26A.quest_desc: [
+		"Aparece no &eDeep Dark&r quando os sculk shriekers são ativados. Ele é cego e se guia pelo som: ande agachado."
+	]
+	quest.EAE96172A06BC26A.quest_subtitle: "Boss"
+	quest.EAE96172A06BC26A.title: "Warden"
+	quest.F9D15B766FF98E40.quest_desc: [
+		"A cidade de spawn tem a agência do &eMineBank&r, a praça do comércio e a &bwaystone&r central."
+		""
+		"Olhe para uma waystone para concluir. Ative a da cidade clicando nela: assim você sempre consegue voltar para cá."
+	]
+	quest.F9D15B766FF98E40.quest_subtitle: "O spawn é o centro de tudo"
+	quest.F9D15B766FF98E40.title: "Chegue à cidade"
+	quest.FAE83D6172AE2265.quest_desc: [
+		"Para entrar na &2Twilight Forest&r, faça uma poça de água 2x2 cercada de flores e jogue um diamante nela."
+		""
+		"Os bosses seguem uma ordem: cada um libera a área do próximo. Por isso as quests também seguem essa ordem."
+	]
+	quest.FAE83D6172AE2265.quest_subtitle: "A floresta do crepúsculo"
+	quest.FAE83D6172AE2265.title: "Twilight Forest"
+	quest.FFEC438D1E4CE780.quest_desc: [
+		"Coma &e10&r comidas diferentes. Confira no Livro de Comidas."
+	]
+	quest.FFEC438D1E4CE780.quest_subtitle: "Mais um coração!"
+	quest.FFEC438D1E4CE780.title: "10 comidas diferentes"
+	task.03B13DD35198A58A.title: "Pronto para a luta"
+	task.07A9CAE3C5B7A2BE.title: "Ter uma Cooking Table"
+	task.0803239AA82FA4CD.title: "Derrotar Dragão de Gelo"
+	task.0D18FCBDFECD62AC.title: "Derrotar Valkyrie Queen"
+	task.16B30E0EA3B58D38.title: "Derrotar Ignis"
+	task.1777EF2D0C63E149.title: "Fiz uma ligação"
+	task.1CAF4AF4608EC316.title: "Derrotar Dragão de Raio"
+	task.2099952FAFFE8C47.title: "Derrotar Elder Guardian"
+	task.209DE7D42558105F.title: "Derrotar Ancient Remnant"
+	task.223E76269FE818A5.title: "Derrotar Ender Guardian"
+	task.238DB6BC9DBAF95E.title: "Derrotar Knight Phantom"
+	task.2442A8379B9B1A80.title: "Derrotar Hydra"
+	task.25B60D9410A5DF56.title: "Derrotar Ancient Knight"
+	task.28A9CFFEE288F8C8.title: "Entendi"
+	task.2ABDF48BB779BBED.title: "Derrotar Ender Dragon"
+	task.2CBF31BAC0C02CC0.title: "Derrotar Maze Mother"
+	task.3D6C589DB3EAFFD2.title: "Derrotar Dread Lich"
+	task.4DFF4E06ABBA5697.title: "Tirei uma selfie"
+	task.55D6E01B9EC345FF.title: "Comi 15 comidas diferentes"
+	task.57620B1873673C83.title: "Comi 20 comidas diferentes"
+	task.61463DE147C9CBB5.title: "Derrotar Echo of Tyros"
+	task.61952030782ECD29.title: "Comi 50 comidas diferentes"
+	task.6E546B2B6CC06E85.title: "Derrotar Netherite Monstrosity"
+	task.7520D56D7A559E50.title: "Olhar para uma waystone"
+	task.770E44A6F77EFD8E.title: "Ter um cartão"
+	task.7B6178523847F64D.title: "Derrotar Scylla"
+	task.7F9663CF5F75CDF4.title: "Derrotar Naga"
+	task.806728E9D002021E.title: "Derrotar Minoshroom"
+	task.87F64E9EB5FF9CF9.title: "Mandei um PIX"
+	task.8B818F7DFD6D37FA.title: "Derrotar Maledictus"
+	task.8C87046F8C926DB0.title: "Comi 30 comidas diferentes"
+	task.8EE1F4420053BC74.title: "Derrotar Gorgon"
+	task.9162EFE0FB986D09.title: "Derrotar Ur-Ghast"
+	task.93B539FF56D00790.title: "Pronto para a luta"
+	task.97237E1E26156232.title: "Derrotar Sun Spirit"
+	task.986FD5B3070AB859.title: "Derrotar Serpente Marinha"
+	task.A02742DFDEB23ACC.title: "Comi 40 comidas diferentes"
+	task.A16566A06CAE09BE.title: "Fiz meu primeiro post"
+	task.A939D1A31BDB7834.title: "Derrotar Warden"
+	task.A94552298BECCB4C.title: "Derrotar Wither"
+	task.AB7989FC4848899D.title: "Derrotar The Harbinger"
+	task.AC5391C33488F4B4.title: "Derrotar Cyclops"
+	task.B00E30A2539905EE.title: "Olhar para um ATM"
+	task.B4E6C84154EEB5D2.title: "Derrotar The Dead King"
+	task.B64EE6E03EAC7E0F.title: "Li e entendi"
+	task.B7A2CB61765C7799.title: "Quero meu celular"
+	task.B84E56672AE33D25.title: "Pronto para a luta"
+	task.C0ED6C7ED60498C1.title: "Derrotar Hydra"
+	task.C12D98D9D740E6BD.title: "Pronto para a luta"
+	task.C2A29D0DE6A85354.title: "Comi 5 comidas diferentes"
+	task.D40B46CDB3611894.title: "Pronto para a luta"
+	task.D478CAB09DE2A1AB.title: "Comi 10 comidas diferentes"
+	task.DC2EA8D5D226596C.title: "Comi 25 comidas diferentes"
+	task.DD6C5B1C0644F00B.title: "Derrotar Slider"
+	task.E21E3A097A4DCED9.title: "Derrotar Dragão de Fogo"
+	task.E2F3AE4F32E07A4F.title: "Derrotar Snow Queen"
+	task.EB309ACDB9D305BE.title: "Derrotar Ghost of Captain Cornelia"
+	task.F6E465560CCD3FC3.title: "Derrotar The Leviathan"
+	task.FAE588DBEBD01D91.title: "Derrotar Lich"
+	task.FCC1B415D8E7979D.title: "Pronto para a luta"
+	task.FEE210872F8B0E9C.title: "Derrotar Alpha Yeti"
+}

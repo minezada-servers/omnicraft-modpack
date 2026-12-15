@@ -1,0 +1,253 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "twilight"
+	group: ""
+	icon: {
+		id: "minecraft:oak_sapling"
+	}
+	id: "5776151EC5C9AA91"
+	images: [ ]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6F636664B22F79AB"
+			shape: "gear"
+			tasks: [{
+				id: "0A57540DA0A57C3D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "3E8D5C8567940E85"
+			rewards: [
+				{
+					id: "79FE190B7A93A467"
+					item: {
+						count: 1
+						id: "minebank:nota_20"
+					}
+					type: "item"
+				}
+				{
+					id: "2C34CA9B40F345E8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:naga"
+				id: "7F9663CF5F75CDF4"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E8D5C8567940E85"]
+			id: "4401BE4D254F6748"
+			rewards: [
+				{
+					id: "4FD7A652EFD31450"
+					item: {
+						count: 1
+						id: "minebank:nota_50"
+					}
+					type: "item"
+				}
+				{
+					id: "2C18F9B93EDE26F1"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:lich"
+				id: "15C73CCB031DB647"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4401BE4D254F6748"]
+			id: "3A6F2906AC5606AF"
+			rewards: [
+				{
+					id: "7D94E906121CEB28"
+					item: {
+						count: 1
+						id: "minebank:nota_50"
+					}
+					type: "item"
+				}
+				{
+					id: "1EF3E1CA5F2B039B"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:minoshroom"
+				id: "5C140FF994B64220"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A6F2906AC5606AF"]
+			id: "6E9F419855FAC2B6"
+			rewards: [
+				{
+					id: "08273F3954E30073"
+					item: {
+						count: 1
+						id: "minebank:nota_100"
+					}
+					type: "item"
+				}
+				{
+					id: "75E42F26D194E738"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:hydra"
+				id: "24911ECFFD798228"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "5950C1CF65B3D864"
+			rewards: [
+				{
+					id: "2EDA6829E15E4C31"
+					item: {
+						count: 1
+						id: "minebank:nota_100"
+					}
+					type: "item"
+				}
+				{
+					id: "6648E0C04DD1A751"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:knight_phantom"
+				id: "238DB6BC9DBAF95E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5950C1CF65B3D864"]
+			id: "401DE582E900C17F"
+			rewards: [
+				{
+					id: "22E602A77D8E8E09"
+					item: {
+						count: 1
+						id: "minebank:nota_100"
+					}
+					type: "item"
+				}
+				{
+					id: "7011CD5C51C21DAF"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:ur_ghast"
+				id: "1EDB6A08E0550A68"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			id: "41E281CA0A6F08DA"
+			rewards: [
+				{
+					id: "2FD0249D634448B1"
+					item: {
+						count: 1
+						id: "minebank:nota_100"
+					}
+					type: "item"
+				}
+				{
+					id: "4B45564ADCE34A08"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:alpha_yeti"
+				id: "2DFF3BC2A3DA4964"
+				type: "kill"
+				value: 1L
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			id: "765CFCD81C8271FE"
+			rewards: [
+				{
+					id: "4B0158FF2289DB83"
+					item: {
+						count: 1
+						id: "minebank:nota_200"
+					}
+					type: "item"
+				}
+				{
+					id: "3B76ED6A0DD11B38"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:snow_queen"
+				id: "6615F6C53DCF4A0D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+	]
+}

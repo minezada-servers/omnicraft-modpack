@@ -1,0 +1,244 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cardapio"
+	group: ""
+	icon: {
+		id: "minecraft:cake"
+	}
+	id: "23688E9E91CB7746"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "44FBE6DD65F3EF1D"
+			rewards: [{
+				count: 8
+				id: "16C6F93320196676"
+				item: {
+					count: 1
+					id: "minecraft:bread"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "28A9CFFEE288F8C8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["44FBE6DD65F3EF1D"]
+			id: "03D6B7F2D0E1AC6F"
+			rewards: [{
+				id: "57EC678C39E860A8"
+				item: {
+					count: 1
+					id: "minebank:nota_10"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "552CEDC0374699A8"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["03D6B7F2D0E1AC6F"]
+			id: "508663E9116A7744"
+			rewards: [{
+				id: "49A36B6C7EFE0286"
+				item: {
+					count: 1
+					id: "minebank:nota_20"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5BB477D404CA3179"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "4BD45EB6D465C33D"
+			rewards: [
+				{
+					id: "55982113FCAB2223"
+					item: {
+						count: 1
+						id: "minebank:nota_20"
+					}
+					type: "item"
+				}
+				{
+					id: "676BE5422D1BB39E"
+					item: {
+						count: 1
+						id: "minebank:nota_10"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "55D6E01B9EC345FF"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			id: "679A8CBB4056CBF2"
+			rewards: [{
+				count: 2
+				id: "21989AFCBA57C26D"
+				item: {
+					count: 1
+					id: "minebank:nota_20"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "57620B1873673C83"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "4AECAAF397FBE0F6"
+			rewards: [{
+				id: "66973DBC427F803B"
+				item: {
+					count: 1
+					id: "minebank:nota_50"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4CCA5E632158754A"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4AECAAF397FBE0F6"]
+			id: "5DE9E71696F97913"
+			rewards: [
+				{
+					id: "4B074381DCCC1BD0"
+					item: {
+						count: 1
+						id: "minebank:nota_50"
+					}
+					type: "item"
+				}
+				{
+					id: "420490957794D0C7"
+					item: {
+						count: 1
+						id: "minebank:nota_10"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "442A8BB171D31D34"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5DE9E71696F97913"]
+			id: "55C5F6FBF8B28075"
+			rewards: [
+				{
+					id: "26A7C4643BE2E176"
+					item: {
+						count: 1
+						id: "minebank:nota_50"
+					}
+					type: "item"
+				}
+				{
+					id: "2E8548C2AACA2A9A"
+					item: {
+						count: 1
+						id: "minebank:nota_20"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2C4AFA90B5A640EA"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			id: "113FD03730DF5F02"
+			rewards: [
+				{
+					id: "232F2294C12A85E8"
+					item: {
+						count: 1
+						id: "minebank:nota_50"
+					}
+					type: "item"
+				}
+				{
+					id: "38F50795238F22C7"
+					item: {
+						count: 1
+						id: "minebank:nota_20"
+					}
+					type: "item"
+				}
+				{
+					id: "20FF21EAA5181EA3"
+					item: {
+						count: 1
+						id: "minebank:nota_10"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "61952030782ECD29"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["44FBE6DD65F3EF1D"]
+			id: "2F09B6AA17D8F482"
+			rewards: [{
+				id: "4375F3673BAD27ED"
+				item: {
+					count: 1
+					id: "minebank:nota_20"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "07A9CAE3C5B7A2BE"
+				item: { components: { "ftbquests:missing_item": "cookingforblockheads:cooking_table" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+}

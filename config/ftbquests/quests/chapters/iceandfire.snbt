@@ -1,0 +1,257 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "iceandfire"
+	group: ""
+	icon: {
+		id: "minecraft:dragon_egg"
+	}
+	id: "02675C52B64ED48B"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "20A92BE87FFAA4E9"
+			shape: "gear"
+			tasks: [{
+				id: "727767F949E93954"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "3F8DC972AE8C0816"
+			rewards: [
+				{
+					id: "02C1129CABC25F18"
+					item: {
+						count: 1
+						id: "minebank:nota_100"
+					}
+					type: "item"
+				}
+				{
+					id: "2FC02F85869A7B8A"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:fire_dragon"
+				id: "1BA0B1BF3FB444A0"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "7560AE47E3E5C85E"
+			rewards: [
+				{
+					id: "35EDB1E65CC97B86"
+					item: {
+						count: 1
+						id: "minebank:nota_100"
+					}
+					type: "item"
+				}
+				{
+					id: "5CD067539A5C078C"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:ice_dragon"
+				id: "0803239AA82FA4CD"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "2AC538FDFA370236"
+			rewards: [
+				{
+					id: "1707C356295E89A2"
+					item: {
+						count: 1
+						id: "minebank:nota_100"
+					}
+					type: "item"
+				}
+				{
+					id: "1946EC627D5C3EEC"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:lightning_dragon"
+				id: "1CAF4AF4608EC316"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "456508474BB7E4E6"
+			rewards: [
+				{
+					id: "1CB341A03993E276"
+					item: {
+						count: 1
+						id: "minebank:nota_50"
+					}
+					type: "item"
+				}
+				{
+					id: "4B35CC2B84D0C631"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:cyclops"
+				id: "3092990C47C12FB8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "4D5CA554ADCEBCDB"
+			rewards: [
+				{
+					id: "336BC5B622597E19"
+					item: {
+						count: 1
+						id: "minebank:nota_50"
+					}
+					type: "item"
+				}
+				{
+					id: "0313D2431FFA4F45"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:gorgon"
+				id: "2D4D4299E552B9C4"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "605D3059767F63BA"
+			rewards: [
+				{
+					id: "25D53922625D6DDA"
+					item: {
+						count: 1
+						id: "minebank:nota_100"
+					}
+					type: "item"
+				}
+				{
+					id: "3B9167DEAB2A74C5"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:hydra"
+				id: "2442A8379B9B1A80"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "45782B1630558B43"
+			rewards: [
+				{
+					id: "3A6C613EEACC29A0"
+					item: {
+						count: 1
+						id: "minebank:nota_100"
+					}
+					type: "item"
+				}
+				{
+					id: "5A86314E3574C60A"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:sea_serpent"
+				id: "189CF2FE15A503A5"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "292413C2049A8731"
+			rewards: [
+				{
+					id: "77D3DD187E4EBDC9"
+					item: {
+						count: 1
+						id: "minebank:nota_50"
+					}
+					type: "item"
+				}
+				{
+					id: "4D2E5B8BB12AE80F"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:dread_lich"
+				id: "3D6C589DB3EAFFD2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+	]
+}
