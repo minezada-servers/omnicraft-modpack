@@ -29,10 +29,10 @@
 // ---------------------- CONFIGURAÇÃO (pode mexer) ----------------------
 
 // Quando o Nether abre (horário de Recife)
-const NETHER_ABRE = '2026-12-21 19:00'
+const NETHER_ABRE = '2026-12-23 19:00'
 
 // Quando o End abre (horário de Recife)
-const END_ABRE = '2026-12-25 19:00'
+const END_ABRE = '2026-12-30 19:00'
 
 // Fuso horário das datas acima, em horas. Recife = -3
 const FUSO_HORAS = -3
