@@ -19,23 +19,38 @@
 		"Comida variada dá vida extra"
 	]
 	chapter.23688E9E91CB7746.title: "Cardápio"
+	chapter.26452E6B64B266C9.chapter_subtitle: [
+		"Comidas da floresta do crepúsculo"
+	]
+	chapter.26452E6B64B266C9.title: "Cardápio: Twilight Forest"
+	chapter.3B8891371B295CB5.chapter_subtitle: [
+		"Comidas de cozinha e de fábrica"
+	]
+	chapter.3B8891371B295CB5.title: "Cardápio: cozinha e máquinas"
 	chapter.5776151EC5C9AA91.chapter_subtitle: [
 		"A floresta do crepúsculo"
 	]
 	chapter.5776151EC5C9AA91.title: "Twilight Forest"
+	chapter.5FA15D5C3CC83BE5.chapter_subtitle: [
+		"Comidas mágicas"
+	]
+	chapter.5FA15D5C3CC83BE5.title: "Cardápio: magia"
 	chapter.89F27917D33CB898.chapter_subtitle: [
 		"O céu acima do céu"
 	]
 	chapter.89F27917D33CB898.title: "Aether"
+	chapter.C5F69DA2EF42131A.chapter_subtitle: [
+		"O único lugar onde nasce dinheiro"
+	]
+	chapter.C5F69DA2EF42131A.title: "Economia"
 	chapter.CDC0DE08C0C443C0.chapter_subtitle: [
 		"Iron's Spellbooks e Aquamirae"
 	]
 	chapter.CDC0DE08C0C443C0.title: "Magia e mares"
-	quest.03D6B7F2D0E1AC6F.quest_desc: [
-		"Coma &e5&r comidas diferentes. Confira no Livro de Comidas."
+	chapter.D64F51084DC9CF9B.chapter_subtitle: [
+		"Comidas de aventura"
 	]
-	quest.03D6B7F2D0E1AC6F.quest_subtitle: "Mais um coração!"
-	quest.03D6B7F2D0E1AC6F.title: "5 comidas diferentes"
+	chapter.D64F51084DC9CF9B.title: "Cardápio: mares, dragões e céu"
 	quest.0524956340E653C0.quest_desc: [
 		"Os chefes do Minecraft puro. Cada boss derrotado paga uma recompensa em R$."
 		""
@@ -43,13 +58,6 @@
 	]
 	quest.0524956340E653C0.quest_subtitle: "Os chefes do Minecraft"
 	quest.0524956340E653C0.title: "Bosses clássicos"
-	quest.0F48E7078F6C100A.quest_desc: [
-		"No app do &eBanco&r do MinePhone você vê o saldo, o extrato e manda &aPIX&r pelo nick de outro jogador."
-		""
-		"Mande um PIX de qualquer valor para um amigo."
-	]
-	quest.0F48E7078F6C100A.quest_subtitle: "Dinheiro na hora"
-	quest.0F48E7078F6C100A.title: "Faça um PIX"
 	quest.16FAC56B362B5177.quest_desc: [
 		"&6Bem-vindo ao servidor Minezada!&r"
 		""
@@ -66,6 +74,11 @@
 	]
 	quest.1A1DE0ADECAA0714.quest_subtitle: "Boss"
 	quest.1A1DE0ADECAA0714.title: "Ignis"
+	quest.1FB44F6A24CAA217.quest_desc: [
+		"Mais comidas para o seu Livro de Comidas. Cada quest se completa quando a comida entra no seu inventário."
+	]
+	quest.1FB44F6A24CAA217.quest_subtitle: "Comidas da floresta do crepúsculo"
+	quest.1FB44F6A24CAA217.title: "Cardápio: Twilight Forest"
 	quest.20A92BE87FFAA4E9.quest_desc: [
 		"Dragões e monstros da mitologia. Os dragões vivem em &ecavernas&r ou &eninhos&r: os de fogo em terras quentes e campos, os de gelo em biomas gelados e os de raio em selvas e badlands."
 		""
@@ -80,8 +93,6 @@
 	quest.292413C2049A8731.title: "Dread Lich"
 	quest.2F09B6AA17D8F482.quest_desc: [
 		"A &eCooking Table&r do Cooking for Blockheads mostra tudo que dá para cozinhar com o que está na sua cozinha (geladeira, forno, pia, armários)."
-		""
-		"Uma cozinha montada é o jeito mais rápido de variar a comida."
 	]
 	quest.2F09B6AA17D8F482.quest_subtitle: "Cozinhar fica mais fácil"
 	quest.2F09B6AA17D8F482.title: "Monte uma cozinha"
@@ -97,6 +108,13 @@
 	]
 	quest.38BC24A71437F1FE.quest_subtitle: "Boss"
 	quest.38BC24A71437F1FE.title: "The Leviathan"
+	quest.3A282FB2BE89DB25.quest_desc: [
+		"Com o &ecartão de débito&r você paga nas lojas direto da sua conta, sem dinheiro vivo. Primeiro a carteira é usada, depois o saldo do cartão."
+		""
+		"Fabrique um cartão. Ele fica ligado a você: só o dono consegue usar."
+	]
+	quest.3A282FB2BE89DB25.quest_subtitle: "Pague por aproximação"
+	quest.3A282FB2BE89DB25.title: "Cartão de débito"
 	quest.3A6F2906AC5606AF.quest_desc: [
 		"Fica no fundo do &eLabirinto&r, no Pântano Encantado."
 	]
@@ -117,17 +135,30 @@
 	]
 	quest.3F8DC972AE8C0816.quest_subtitle: "Boss"
 	quest.3F8DC972AE8C0816.title: "Dragão de Fogo"
+	quest.421F361882299BB9.quest_desc: [
+		"O dinheiro do OmniCraft é o &aReal (R$)&r: moedas de R$ 0,05 a R$ 1 e notas de R$ 2 a R$ 200."
+		""
+		"&cNenhum mob ou baú dropa dinheiro, e não dá para fabricar moeda ou nota.&r O dinheiro que entra no servidor vem &esó deste capítulo&r. Depois disso, ele só muda de mão entre jogadores: vendendo, comprando e prestando serviço."
+		""
+		"Guarde bem o que ganhar aqui. Pegue a recompensa para receber sua carteira."
+	]
+	quest.421F361882299BB9.quest_subtitle: "Leia antes de gastar"
+	quest.421F361882299BB9.title: "Como funciona o dinheiro"
 	quest.4401BE4D254F6748.quest_desc: [
 		"Mora no topo da &eTorre do Lich&r. Primeiro quebre os escudos dele, depois ataque."
 	]
 	quest.4401BE4D254F6748.quest_subtitle: "Boss"
 	quest.4401BE4D254F6748.title: "Lich"
 	quest.44FBE6DD65F3EF1D.quest_desc: [
-		"No OmniCraft você começa com menos corações, e &cganha vida extra comendo comidas diferentes&r (mod Spice of Life: Carrot Edition)."
+		"No OmniCraft você &cganha vida extra comendo comidas diferentes&r (mod Spice of Life: Carrot Edition)."
 		""
-		"Cada comida &enova&r que você come conta uma vez. Ao chegar em certos marcos, você ganha &cmais um coração&r para sempre. Comer a mesma comida de novo não conta."
+		"Cada comida &enova&r que você come conta uma vez, e a cada marco você ganha &cmais um coração&r para sempre. Comer a mesma comida de novo não conta."
 		""
-		"Dica: o &eLivro de Comidas&r (Food Book) mostra tudo que você já comeu e quanto falta para o próximo coração."
+		"O &eLivro de Comidas&r (Food Book) mostra o que você já comeu e quanto falta para o próximo coração."
+		""
+		"Os capítulos de Cardápio têm uma quest para cada comida do pack: ela se completa sozinha quando a comida entra no seu inventário. Use como lista do que ainda falta provar."
+		""
+		"Para começar, pegue um pão."
 	]
 	quest.44FBE6DD65F3EF1D.quest_subtitle: "Comida diferente = mais vida"
 	quest.44FBE6DD65F3EF1D.title: "Variar faz bem"
@@ -141,16 +172,16 @@
 	]
 	quest.456508474BB7E4E6.quest_subtitle: "Boss"
 	quest.456508474BB7E4E6.title: "Cyclops"
+	quest.462C02C3BAF5D21A.quest_desc: [
+		"No MinePhone, o app &eBanco&r mostra o seu saldo e o extrato com tudo que entrou e saiu da conta."
+	]
+	quest.462C02C3BAF5D21A.quest_subtitle: "O app do banco"
+	quest.462C02C3BAF5D21A.title: "Saldo no celular"
 	quest.4AEAE8D2C5C8234F.quest_desc: [
 		"Fica na &eSoul Black Smith&r, no Nether."
 	]
 	quest.4AEAE8D2C5C8234F.quest_subtitle: "Boss"
 	quest.4AEAE8D2C5C8234F.title: "Netherite Monstrosity"
-	quest.4AECAAF397FBE0F6.quest_desc: [
-		"Coma &e25&r comidas diferentes. Confira no Livro de Comidas."
-	]
-	quest.4AECAAF397FBE0F6.quest_subtitle: "Mais um coração!"
-	quest.4AECAAF397FBE0F6.title: "25 comidas diferentes"
 	quest.4BBD7B1B79B8F578.quest_desc: [
 		"Assombra o &enavio pirata&r no Ice Maze."
 	]
@@ -176,21 +207,34 @@
 	]
 	quest.5950C1CF65B3D864.quest_subtitle: "Boss"
 	quest.5950C1CF65B3D864.title: "Knight Phantom"
+	quest.5C0D6FE206C85CFB.quest_desc: [
+		"Dinheiro só conta quando está na &ecarteira&r (ou nos slots de moeda). Solto no inventário, as lojas e os ATMs não enxergam."
+		""
+		"Coloque a carteira no slot dela, ao lado do inventário. Ela já junta as moedas sozinha quando você pega."
+	]
+	quest.5C0D6FE206C85CFB.quest_subtitle: "Onde o dinheiro vale"
+	quest.5C0D6FE206C85CFB.title: "A carteira"
 	quest.5D778B769E7078D1.quest_desc: [
 		"Reina na &eAcropolis&r, no oceano."
 	]
 	quest.5D778B769E7078D1.quest_subtitle: "Boss"
 	quest.5D778B769E7078D1.title: "Scylla"
-	quest.5DE9E71696F97913.quest_desc: [
-		"Coma &e30&r comidas diferentes. Confira no Livro de Comidas."
-	]
-	quest.5DE9E71696F97913.quest_subtitle: "Mais um coração!"
-	quest.5DE9E71696F97913.title: "30 comidas diferentes"
 	quest.7560AE47E3E5C85E.quest_desc: [
 		"Ninhos e cavernas em biomas gelados."
 	]
 	quest.7560AE47E3E5C85E.quest_subtitle: "Boss"
 	quest.7560AE47E3E5C85E.title: "Dragão de Gelo"
+	quest.773D1AFB9D66942A.quest_desc: [
+		"O &eATM&r da agência do MineBank é a ponte entre a carteira e a sua &econta no banco&r."
+		""
+		"&e- Depositar:&r tira da carteira e guarda na conta. Dinheiro na conta não se perde se você morrer."
+		"&e- Sacar:&r tira da conta e põe na carteira."
+		"&e- Trocar:&r troca notas grandes por menores e junta moedas em notas."
+		""
+		"Olhe para um ATM para concluir."
+	]
+	quest.773D1AFB9D66942A.quest_subtitle: "Saque, depósito e troco"
+	quest.773D1AFB9D66942A.title: "O ATM"
 	quest.796A3622383C34A4.quest_desc: [
 		"A rainha da &edungeon de prata&r."
 	]
@@ -230,21 +274,11 @@
 	]
 	quest.91050CD4477CCC59.quest_subtitle: "Boss"
 	quest.91050CD4477CCC59.title: "The Harbinger"
-	quest.91FA554C82452272.quest_desc: [
-		"Coma &e20&r comidas diferentes. Confira no Livro de Comidas."
-	]
-	quest.91FA554C82452272.quest_subtitle: "Mais um coração!"
-	quest.91FA554C82452272.title: "20 comidas diferentes"
 	quest.9444B9B739E3BFA0.quest_desc: [
 		"O bloco gigante da &edungeon de bronze&r. Só leva dano de picareta."
 	]
 	quest.9444B9B739E3BFA0.quest_subtitle: "Boss"
 	quest.9444B9B739E3BFA0.title: "Slider"
-	quest.953D7A204F312671.quest_desc: [
-		"Coma &e40&r comidas diferentes. Confira no Livro de Comidas."
-	]
-	quest.953D7A204F312671.quest_subtitle: "Mais um coração!"
-	quest.953D7A204F312671.title: "40 comidas diferentes"
 	quest.9946FD24FB82416B.quest_desc: [
 		"Está no topo da &eTorre Sombria&r. Destrua os carminite ghastguards para enfraquecer o chefe."
 	]
@@ -260,13 +294,11 @@
 	]
 	quest.9F3948554EAE7543.quest_subtitle: "Boss"
 	quest.9F3948554EAE7543.title: "Sun Spirit"
-	quest.A0E110DB4797801B.quest_desc: [
-		"Com o &ecartão de débito&r do MineBank você paga nas máquinas e lojas do servidor direto da sua conta, sem precisar de dinheiro vivo."
-		""
-		"Fabrique um cartão. Ele fica ligado a você: só o dono consegue usar."
+	quest.A5E45F73CFA0FA29.quest_desc: [
+		"Mais comidas para o seu Livro de Comidas. Cada quest se completa quando a comida entra no seu inventário."
 	]
-	quest.A0E110DB4797801B.quest_subtitle: "Pague por aproximação"
-	quest.A0E110DB4797801B.title: "Cartão de débito"
+	quest.A5E45F73CFA0FA29.quest_subtitle: "Comidas mágicas"
+	quest.A5E45F73CFA0FA29.title: "Cardápio: magia"
 	quest.A6E6FD183DDDD4EE.quest_desc: [
 		"Ache uma &efortaleza&r com o Olho do Ender, ative o portal e destrua os cristais do End antes de atacar o dragão."
 	]
@@ -277,25 +309,28 @@
 	]
 	quest.A7FD426C25B1F91D.quest_subtitle: "Boss"
 	quest.A7FD426C25B1F91D.title: "Snow Queen"
-	quest.A9866B787BE29F6F.quest_desc: [
-		"O dinheiro do OmniCraft é o &aReal (R$)&r: moedas de R$ 0,05 a R$ 1 e notas de R$ 2 a R$ 200."
-		""
-		"Use um &eATM&r da agência para sacar, depositar e trocar notas. Dica: dinheiro só conta quando está na &ecarteira&r (wallet) ou nos slots de moeda, não solto no inventário."
-		""
-		"Olhe para um ATM para concluir."
+	quest.B16681E53F087B4F.quest_desc: [
+		"Mais comidas para o seu Livro de Comidas. Cada quest se completa quando a comida entra no seu inventário."
 	]
-	quest.A9866B787BE29F6F.quest_subtitle: "O dinheiro do servidor é o Real"
-	quest.A9866B787BE29F6F.title: "Seu primeiro saque"
+	quest.B16681E53F087B4F.quest_subtitle: "Comidas de aventura"
+	quest.B16681E53F087B4F.title: "Cardápio: mares, dragões e céu"
 	quest.B22C8710233B8B6F.quest_desc: [
 		"Invoque com &e3 crânios de esqueleto wither&r sobre &e4 blocos de areia das almas&r em forma de T. Faça isso longe das bases: ele destrói tudo."
 	]
 	quest.B22C8710233B8B6F.quest_subtitle: "Boss"
 	quest.B22C8710233B8B6F.title: "Wither"
-	quest.B50ECC0D63067AD8.quest_desc: [
-		"Coma &e50&r comidas diferentes. Confira no Livro de Comidas."
+	quest.B4730D3820CCB3AD.quest_desc: [
+		"Mais comidas para o seu Livro de Comidas. Cada quest se completa quando a comida entra no seu inventário."
 	]
-	quest.B50ECC0D63067AD8.quest_subtitle: "Mais um coração!"
-	quest.B50ECC0D63067AD8.title: "50 comidas diferentes"
+	quest.B4730D3820CCB3AD.quest_subtitle: "Comidas de cozinha e de fábrica"
+	quest.B4730D3820CCB3AD.title: "Cardápio: cozinha e máquinas"
+	quest.B9FE3E67739DC0EA.quest_desc: [
+		"No app do Banco, toque em &aPIX&r e digite o nick de outro jogador. O dinheiro sai da sua conta e cai na conta dele na hora, de qualquer distância."
+		""
+		"Mande um PIX de qualquer valor para um amigo."
+	]
+	quest.B9FE3E67739DC0EA.quest_subtitle: "Dinheiro na hora"
+	quest.B9FE3E67739DC0EA.title: "PIX"
 	quest.BAFBE5D9C9200A72.quest_desc: [
 		"Vive numa &ecaverna de Hydra&r em pântanos. Corte as cabeças com fogo para não crescerem de novo."
 	]
@@ -308,6 +343,15 @@
 	]
 	quest.C35F28E2518D6FFC.quest_subtitle: "Ligue para um amigo"
 	quest.C35F28E2518D6FFC.title: "Alô?"
+	quest.C5A80CF90D202D69.quest_desc: [
+		"As &elojas&r do Lightman's Currency deixam qualquer jogador vender itens com preço em R$, mesmo offline. Monte a sua na praça do comércio ou na sua base."
+		""
+		"Como dinheiro novo não aparece, &ecada real que você ganhar daqui em diante vem de outro jogador&r. Venda o que sobra, cobre por serviços e faça bons negócios."
+		""
+		"Compre alguma coisa na loja de outro jogador."
+	]
+	quest.C5A80CF90D202D69.quest_subtitle: "É assim que o dinheiro circula"
+	quest.C5A80CF90D202D69.title: "Comércio entre jogadores"
 	quest.CA1DB2C522D85A82.quest_desc: [
 		"Abra a câmera no MinePhone. &eClique esquerdo&r tira a foto, &eclique direito&r troca para a selfie, a rodinha do mouse dá zoom e &eK&r ou &eEsc&r fecham."
 		""
@@ -332,11 +376,6 @@
 	]
 	quest.D0CE82B5C013EF95.quest_subtitle: "Boss"
 	quest.D0CE82B5C013EF95.title: "Hydra"
-	quest.D38D58B2269B751F.quest_desc: [
-		"Coma &e15&r comidas diferentes. Confira no Livro de Comidas."
-	]
-	quest.D38D58B2269B751F.quest_subtitle: "Mais um coração!"
-	quest.D38D58B2269B751F.title: "15 comidas diferentes"
 	quest.D72047ECE98E272A.quest_desc: [
 		"Preso na &eFrosted Prison&r, nas terras geladas."
 	]
@@ -371,15 +410,12 @@
 	]
 	quest.FAE83D6172AE2265.quest_subtitle: "A floresta do crepúsculo"
 	quest.FAE83D6172AE2265.title: "Twilight Forest"
-	quest.FFEC438D1E4CE780.quest_desc: [
-		"Coma &e10&r comidas diferentes. Confira no Livro de Comidas."
-	]
-	quest.FFEC438D1E4CE780.quest_subtitle: "Mais um coração!"
-	quest.FFEC438D1E4CE780.title: "10 comidas diferentes"
 	task.03B13DD35198A58A.title: "Pronto para a luta"
-	task.07A9CAE3C5B7A2BE.title: "Ter uma Cooking Table"
+	task.06FEDB18EE6FDD29.title: "Ter um cartão"
 	task.0803239AA82FA4CD.title: "Derrotar Dragão de Gelo"
 	task.0D18FCBDFECD62AC.title: "Derrotar Valkyrie Queen"
+	task.136A7FEBD3D13406.title: "Ter uma carteira"
+	task.1407C28B820468AF.title: "Bora comer"
 	task.16B30E0EA3B58D38.title: "Derrotar Ignis"
 	task.1777EF2D0C63E149.title: "Fiz uma ligação"
 	task.1CAF4AF4608EC316.title: "Derrotar Dragão de Raio"
@@ -389,52 +425,48 @@
 	task.238DB6BC9DBAF95E.title: "Derrotar Knight Phantom"
 	task.2442A8379B9B1A80.title: "Derrotar Hydra"
 	task.25B60D9410A5DF56.title: "Derrotar Ancient Knight"
-	task.28A9CFFEE288F8C8.title: "Entendi"
 	task.2ABDF48BB779BBED.title: "Derrotar Ender Dragon"
 	task.2CBF31BAC0C02CC0.title: "Derrotar Maze Mother"
+	task.2D0175009A9BE283.title: "Olhar para um ATM"
 	task.3D6C589DB3EAFFD2.title: "Derrotar Dread Lich"
 	task.4DFF4E06ABBA5697.title: "Tirei uma selfie"
-	task.55D6E01B9EC345FF.title: "Comi 15 comidas diferentes"
-	task.57620B1873673C83.title: "Comi 20 comidas diferentes"
 	task.61463DE147C9CBB5.title: "Derrotar Echo of Tyros"
-	task.61952030782ECD29.title: "Comi 50 comidas diferentes"
+	task.64443AAD3BA891F7.title: "Bora comer"
 	task.6E546B2B6CC06E85.title: "Derrotar Netherite Monstrosity"
 	task.7520D56D7A559E50.title: "Olhar para uma waystone"
-	task.770E44A6F77EFD8E.title: "Ter um cartão"
 	task.7B6178523847F64D.title: "Derrotar Scylla"
 	task.7F9663CF5F75CDF4.title: "Derrotar Naga"
 	task.806728E9D002021E.title: "Derrotar Minoshroom"
-	task.87F64E9EB5FF9CF9.title: "Mandei um PIX"
 	task.8B818F7DFD6D37FA.title: "Derrotar Maledictus"
-	task.8C87046F8C926DB0.title: "Comi 30 comidas diferentes"
 	task.8EE1F4420053BC74.title: "Derrotar Gorgon"
 	task.9162EFE0FB986D09.title: "Derrotar Ur-Ghast"
+	task.92162B4042076A43.title: "Vi meu saldo no celular"
 	task.93B539FF56D00790.title: "Pronto para a luta"
 	task.97237E1E26156232.title: "Derrotar Sun Spirit"
 	task.986FD5B3070AB859.title: "Derrotar Serpente Marinha"
-	task.A02742DFDEB23ACC.title: "Comi 40 comidas diferentes"
+	task.A069DCFAE2AFD256.title: "Mandei um PIX"
 	task.A16566A06CAE09BE.title: "Fiz meu primeiro post"
 	task.A939D1A31BDB7834.title: "Derrotar Warden"
 	task.A94552298BECCB4C.title: "Derrotar Wither"
 	task.AB7989FC4848899D.title: "Derrotar The Harbinger"
 	task.AC5391C33488F4B4.title: "Derrotar Cyclops"
-	task.B00E30A2539905EE.title: "Olhar para um ATM"
 	task.B4E6C84154EEB5D2.title: "Derrotar The Dead King"
 	task.B64EE6E03EAC7E0F.title: "Li e entendi"
 	task.B7A2CB61765C7799.title: "Quero meu celular"
 	task.B84E56672AE33D25.title: "Pronto para a luta"
+	task.BA1676CF2035ED0A.title: "Comprei de outro jogador"
 	task.C0ED6C7ED60498C1.title: "Derrotar Hydra"
 	task.C12D98D9D740E6BD.title: "Pronto para a luta"
-	task.C2A29D0DE6A85354.title: "Comi 5 comidas diferentes"
 	task.D40B46CDB3611894.title: "Pronto para a luta"
-	task.D478CAB09DE2A1AB.title: "Comi 10 comidas diferentes"
-	task.DC2EA8D5D226596C.title: "Comi 25 comidas diferentes"
 	task.DD6C5B1C0644F00B.title: "Derrotar Slider"
 	task.E21E3A097A4DCED9.title: "Derrotar Dragão de Fogo"
+	task.E290C809A780CC3A.title: "Entendi"
 	task.E2F3AE4F32E07A4F.title: "Derrotar Snow Queen"
 	task.EB309ACDB9D305BE.title: "Derrotar Ghost of Captain Cornelia"
 	task.F6E465560CCD3FC3.title: "Derrotar The Leviathan"
+	task.F7A4C02EB3098022.title: "Bora comer"
 	task.FAE588DBEBD01D91.title: "Derrotar Lich"
+	task.FCA14C22E357BCAC.title: "Bora comer"
 	task.FCC1B415D8E7979D.title: "Pronto para a luta"
 	task.FEE210872F8B0E9C.title: "Derrotar Alpha Yeti"
 }

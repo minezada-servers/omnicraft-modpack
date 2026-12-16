@@ -3,137 +3,57 @@
 	default_quest_shape: ""
 	filename: "classicos"
 	group: ""
-	icon: {
-		id: "minecraft:dragon_head"
-	}
+	icon: { count: 1, id: "minecraft:dragon_head" }
 	id: "07879FEA878CFC4F"
 	images: [ ]
-	order_index: 2
+	order_index: 7
 	quest_links: [ ]
 	quests: [
 		{
 			id: "0524956340E653C0"
+			rewards: []
 			shape: "gear"
-			tasks: [{
-				id: "79C16B82C45911DC"
-				type: "checkmark"
-			}]
+			tasks: [{ id: "D40B46CDB3611894", type: "checkmark" }]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["0524956340E653C0"]
-			id: "23FE930676471230"
-			rewards: [
-				{
-					id: "722B93E24C732B12"
-					item: {
-						count: 1
-						id: "minebank:nota_50"
-					}
-					type: "item"
-				}
-				{
-					id: "6EA77F1064DCE432"
-					type: "xp"
-					xp: 250
-				}
-			]
+			id: "DE1B050BD16A7B0C"
+			rewards: [{ id: "855F179C8DB15FC1", type: "xp", xp: 250 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "minecraft:elder_guardian"
-				id: "2099952FAFFE8C47"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "minecraft:elder_guardian", id: "2099952FAFFE8C47", type: "kill", value: 1L }]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["0524956340E653C0"]
-			id: "2447E018ACD2A7CE"
-			rewards: [
-				{
-					id: "0C7C2EF6CC48B320"
-					item: {
-						count: 1
-						id: "minebank:nota_100"
-					}
-					type: "item"
-				}
-				{
-					id: "71D8C4147A4F4868"
-					type: "xp"
-					xp: 500
-				}
-			]
+			id: "B22C8710233B8B6F"
+			rewards: [{ id: "B3366AEBD706092A", type: "xp", xp: 500 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "minecraft:wither"
-				id: "6FF3B8E912076493"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "minecraft:wither", id: "A94552298BECCB4C", type: "kill", value: 1L }]
 			x: 4.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["0524956340E653C0"]
-			id: "54B3788579A33EBC"
-			rewards: [
-				{
-					id: "261B2503F995DEBD"
-					item: {
-						count: 1
-						id: "minebank:nota_100"
-					}
-					type: "item"
-				}
-				{
-					id: "365EC7D4F2E8B0D9"
-					type: "xp"
-					xp: 500
-				}
-			]
+			id: "EAE96172A06BC26A"
+			rewards: [{ id: "261B2503F995DEBD", type: "xp", xp: 500 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "minecraft:warden"
-				id: "6490DEF446CCC24D"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "minecraft:warden", id: "A939D1A31BDB7834", type: "kill", value: 1L }]
 			x: 6.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["0524956340E653C0"]
-			id: "3EA6F45FD0E037A0"
-			rewards: [
-				{
-					id: "2448678371A1A4F5"
-					item: {
-						count: 1
-						id: "minebank:nota_200"
-					}
-					type: "item"
-				}
-				{
-					id: "70D25AEEA91DBB8B"
-					type: "xp"
-					xp: 1000
-				}
-			]
+			id: "A6E6FD183DDDD4EE"
+			rewards: [{ id: "2448678371A1A4F5", type: "xp", xp: 1000 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "minecraft:ender_dragon"
-				id: "2ABDF48BB779BBED"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "minecraft:ender_dragon", id: "2ABDF48BB779BBED", type: "kill", value: 1L }]
 			x: 8.0d
 			y: 0.0d
 		}

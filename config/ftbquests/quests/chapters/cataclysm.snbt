@@ -3,245 +3,97 @@
 	default_quest_shape: ""
 	filename: "cataclysm"
 	group: ""
-	icon: {
-		id: "minecraft:nether_star"
-	}
+	icon: { count: 1, id: "minecraft:nether_star" }
 	id: "1D5F90115CD356E0"
 	images: [ ]
-	order_index: 4
+	order_index: 9
 	quest_links: [ ]
 	quests: [
 		{
-			id: "41DC890CAA02CD7C"
+			id: "D0204D77B0FB7E4B"
+			rewards: []
 			shape: "gear"
-			tasks: [{
-				id: "2B7A844DE0BD11B4"
-				type: "checkmark"
-			}]
+			tasks: [{ id: "FCC1B415D8E7979D", type: "checkmark" }]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
+			dependencies: ["D0204D77B0FB7E4B"]
 			id: "4AEAE8D2C5C8234F"
-			rewards: [
-				{
-					id: "0BFFF49313D2A3D5"
-					item: {
-						count: 1
-						id: "minebank:nota_200"
-					}
-					type: "item"
-				}
-				{
-					id: "6BB92A9E7F78D439"
-					type: "xp"
-					xp: 1000
-				}
-			]
+			rewards: [{ id: "0BFFF49313D2A3D5", type: "xp", xp: 1000 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "cataclysm:netherite_monstrosity"
-				id: "6E546B2B6CC06E85"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "cataclysm:netherite_monstrosity", id: "6E546B2B6CC06E85", type: "kill", value: 1L }]
 			x: 2.0d
 			y: -1.0d
 		}
 		{
+			dependencies: ["D0204D77B0FB7E4B"]
 			id: "1A1DE0ADECAA0714"
-			rewards: [
-				{
-					id: "3F72F01D44883DE8"
-					item: {
-						count: 1
-						id: "minebank:nota_200"
-					}
-					type: "item"
-				}
-				{
-					id: "4BB1274EEA3CA6D6"
-					type: "xp"
-					xp: 1000
-				}
-			]
+			rewards: [{ id: "A44D937E2422EA0D", type: "xp", xp: 1000 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "cataclysm:ignis"
-				id: "16B30E0EA3B58D38"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "cataclysm:ignis", id: "16B30E0EA3B58D38", type: "kill", value: 1L }]
 			x: 4.0d
 			y: -1.0d
 		}
 		{
-			id: "0E782C80132B4F2F"
-			rewards: [
-				{
-					id: "44C2EEF30EE033E9"
-					item: {
-						count: 1
-						id: "minebank:nota_200"
-					}
-					type: "item"
-				}
-				{
-					id: "637F2697EDD10E08"
-					type: "xp"
-					xp: 1000
-				}
-			]
+			dependencies: ["D0204D77B0FB7E4B"]
+			id: "8EBEC56D540092B0"
+			rewards: [{ id: "44C2EEF30EE033E9", type: "xp", xp: 1000 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "cataclysm:ender_guardian"
-				id: "223E76269FE818A5"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "cataclysm:ender_guardian", id: "223E76269FE818A5", type: "kill", value: 1L }]
 			x: 6.0d
 			y: -1.0d
 		}
 		{
-			id: "757F8488320FF008"
-			rewards: [
-				{
-					id: "1137945D29619AE2"
-					item: {
-						count: 1
-						id: "minebank:nota_200"
-					}
-					type: "item"
-				}
-				{
-					id: "0379672C48375B47"
-					type: "xp"
-					xp: 1000
-				}
-			]
+			dependencies: ["D0204D77B0FB7E4B"]
+			id: "91050CD4477CCC59"
+			rewards: [{ id: "E5DC414C039D549F", type: "xp", xp: 1000 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "cataclysm:the_harbinger"
-				id: "4E865A5AFB0E30CD"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "cataclysm:the_harbinger", id: "AB7989FC4848899D", type: "kill", value: 1L }]
 			x: 8.0d
 			y: -1.0d
 		}
 		{
+			dependencies: ["D0204D77B0FB7E4B"]
 			id: "38BC24A71437F1FE"
-			rewards: [
-				{
-					id: "241C5FD44E387D65"
-					item: {
-						count: 1
-						id: "minebank:nota_200"
-					}
-					type: "item"
-				}
-				{
-					id: "16031F1AFC9D9947"
-					type: "xp"
-					xp: 1000
-				}
-			]
+			rewards: [{ id: "D70B2FD66D7B08CE", type: "xp", xp: 1000 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "cataclysm:the_leviathan"
-				id: "6D655012A89320ED"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "cataclysm:the_leviathan", id: "F6E465560CCD3FC3", type: "kill", value: 1L }]
 			x: 2.0d
 			y: 1.0d
 		}
 		{
+			dependencies: ["D0204D77B0FB7E4B"]
 			id: "588A3A46EF8B5EBE"
-			rewards: [
-				{
-					id: "2DC7E96709EB628C"
-					item: {
-						count: 1
-						id: "minebank:nota_200"
-					}
-					type: "item"
-				}
-				{
-					id: "66CE2DA0360FCE5B"
-					type: "xp"
-					xp: 1000
-				}
-			]
+			rewards: [{ id: "D61B094A97F40AA3", type: "xp", xp: 1000 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "cataclysm:ancient_remnant"
-				id: "209DE7D42558105F"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "cataclysm:ancient_remnant", id: "209DE7D42558105F", type: "kill", value: 1L }]
 			x: 4.0d
 			y: 1.0d
 		}
 		{
-			id: "3E90CABF9E0C0D14"
-			rewards: [
-				{
-					id: "2E282DB56E9CC7BD"
-					item: {
-						count: 1
-						id: "minebank:nota_200"
-					}
-					type: "item"
-				}
-				{
-					id: "28D1E85D2A6C5DBF"
-					type: "xp"
-					xp: 1000
-				}
-			]
+			dependencies: ["D0204D77B0FB7E4B"]
+			id: "D72047ECE98E272A"
+			rewards: [{ id: "2E282DB56E9CC7BD", type: "xp", xp: 1000 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "cataclysm:maledictus"
-				id: "284C64D46C899F3A"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "cataclysm:maledictus", id: "8B818F7DFD6D37FA", type: "kill", value: 1L }]
 			x: 6.0d
 			y: 1.0d
 		}
 		{
+			dependencies: ["D0204D77B0FB7E4B"]
 			id: "5D778B769E7078D1"
-			rewards: [
-				{
-					id: "724433FB58797AEC"
-					item: {
-						count: 1
-						id: "minebank:nota_200"
-					}
-					type: "item"
-				}
-				{
-					id: "685C2CAE0105FDB4"
-					type: "xp"
-					xp: 1000
-				}
-			]
+			rewards: [{ id: "E4A01B339EDD4B9D", type: "xp", xp: 1000 }]
 			shape: "hexagon"
 			size: 1.5d
-			tasks: [{
-				entity: "cataclysm:scylla"
-				id: "7B6178523847F64D"
-				type: "kill"
-				value: 1L
-			}]
+			tasks: [{ entity: "cataclysm:scylla", id: "7B6178523847F64D", type: "kill", value: 1L }]
 			x: 8.0d
 			y: 1.0d
 		}
