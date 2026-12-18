@@ -1,0 +1,2 @@
+Main-Class: br.minezada.updater.Atualizador
+Premain-Class: br.minezada.updater.Atualizador
