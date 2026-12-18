@@ -46,6 +46,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["6CB12ECE4495D07A"]
 			id: "4BDC1AB744FA0D5C"
 			rewards: [{
 				id: "71D35DABA8C90F54"
@@ -65,6 +66,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["4BDC1AB744FA0D5C"]
 			id: "5B71379281A32AF1"
 			rewards: [{
 				id: "260FD4EA51FC0A39"
@@ -79,6 +81,7 @@
 			y: -1.0d
 		}
 		{
+			dependencies: ["5B71379281A32AF1"]
 			id: "258B56187A869EE4"
 			rewards: [{
 				id: "73550477DDF2A6EF"
@@ -93,6 +96,7 @@
 			y: -1.0d
 		}
 		{
+			dependencies: ["4BDC1AB744FA0D5C"]
 			id: "0BD520DD87F9F0E4"
 			rewards: [{
 				id: "5B5FCDD491695AF6"
