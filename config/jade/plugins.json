@@ -88,6 +88,10 @@
     "block_properties": false,
     "mod_name": true
   },
+  "occultism": {
+    "foliot": true,
+    "sacrificial": true
+  },
   "iceandfire": {
     "dragon_egg_entity": true,
     "multipart": true,
