@@ -40,6 +40,7 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
+    environment: lurahost
     timeout-minutes: 60
     env:
       LURA_PAINEL_URL: ${{ secrets.LURA_PAINEL_URL }}
