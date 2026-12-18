@@ -35,7 +35,7 @@ import zipfile
 
 PASTAS_CONFIG = ["config", "kubejs", "defaultconfigs"]
 IGNORAR = ["*.bak", "*.log", ".DS_Store", "Thumbs.db", "*.pw.toml"]
-MANIFESTO = "/.omnicraft-sync.json"
+MANIFESTO = "/omnicraft-sync.json"
 ZIP_CONFIG = "omnicraft-config.zip"
 
 
@@ -69,6 +69,10 @@ class Painel:
                     return r.status, r.read()
             except urllib.error.HTTPError as e:
                 texto = e.read()
+                if e.code == 403 and b"cloudflare" in texto.lower():
+                    ray = e.headers.get("CF-RAY", "?")
+                    texto = (f"bloqueado pelo firewall (Cloudflare) da LuraHost antes de chegar ao painel. "
+                             f"Ray ID: {ray}. URL: {metodo} {url.split('?')[0]}").encode()
                 if e.code in (429, 500, 502, 503, 504) and n < tentativas - 1:
                     time.sleep(3 * (n + 1))
                     continue
@@ -225,6 +229,7 @@ def main():
                          " (GitHub > Settings > Secrets and variables > Actions).")
     painel = Painel(os.environ["LURA_PAINEL_URL"], os.environ["LURA_API_KEY"], os.environ["LURA_SERVIDOR_ID"])
 
+    log(f"Painel respondeu. Estado do servidor: {painel.estado()}.")
     locais = mods_locais(a.pack)
     zcfg, hash_cfg, n_cfg = zip_config(a.pack)
     log(f"Pack: {len(locais)} mods para o servidor, {n_cfg} arquivos de config/kubejs/defaultconfigs.")
