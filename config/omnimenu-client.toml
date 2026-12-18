@@ -14,3 +14,15 @@ lugares = 6
 amigos = ["itz_Stallum"]
 #Botões e logo na coluna da esquerda, para a fogueira aparecer no meio/direita
 botoes_na_esquerda = true
+
+[servidor]
+	#Entra sozinho no servidor quando o menu abre (uma vez por abertura do jogo), a partir do horário abaixo
+	conectar_automaticamente = true
+	#Endereço do servidor (IP:porta ou domínio). Vazio desliga a entrada automática
+	endereco = "103.88.233.67:38030"
+	#Nome do servidor na lista de Multijogador
+	nome = "OmniCraft"
+	#A partir de quando entrar sozinho (data e hora com fuso, ex.: 2026-12-18T18:30:00-03:00)
+	conectar_a_partir_de = "2026-12-18T18:30:00-03:00"
+	#Horário de abertura do servidor, só para o texto da contagem regressiva no menu
+	abertura = "2026-12-18T19:00:00-03:00"
