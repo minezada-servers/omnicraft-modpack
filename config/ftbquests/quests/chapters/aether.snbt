@@ -8,7 +8,7 @@
 	}
 	id: "2AD59F5DF4AAAD95"
 	images: [ ]
-	order_index: 10
+	order_index: 11
 	quest_links: [ ]
 	quests: [
 		{
@@ -41,6 +41,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["5197747BE89F18E9"]
 			id: "796A3622383C34A4"
 			rewards: [{
 				id: "6703A6CBD3F531CC"

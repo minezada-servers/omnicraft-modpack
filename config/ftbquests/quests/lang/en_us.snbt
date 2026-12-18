@@ -11,6 +11,10 @@
 		"Celular, banco e cidade"
 	]
 	chapter.0C16270373D592B2.title: "Bem-vindo ao OmniCraft"
+	chapter.0D07208B916D5007.chapter_subtitle: [
+		"Iron's Spellbooks e Aquamirae"
+	]
+	chapter.0D07208B916D5007.title: "Magia e mares"
 	chapter.1D5F90115CD356E0.chapter_subtitle: [
 		"Os bosses mais fortes do pack"
 	]
@@ -19,10 +23,22 @@
 		"Comida variada dá vida extra"
 	]
 	chapter.23688E9E91CB7746.title: "Cardápio"
+	chapter.24DD232AE4B4074A.chapter_subtitle: [
+		"Pratos de panela, fogão e tábua de corte"
+	]
+	chapter.24DD232AE4B4074A.title: "Cardápio: Farmer's Delight"
+	chapter.25C20E14696D2692.chapter_subtitle: [
+		"Comidas de aventura"
+	]
+	chapter.25C20E14696D2692.title: "Cardápio: mares, dragões e céu"
 	chapter.26452E6B64B266C9.chapter_subtitle: [
 		"Comidas da floresta do crepúsculo"
 	]
 	chapter.26452E6B64B266C9.title: "Cardápio: Twilight Forest"
+	chapter.2AD59F5DF4AAAD95.chapter_subtitle: [
+		"O céu acima do céu"
+	]
+	chapter.2AD59F5DF4AAAD95.title: "Aether"
 	chapter.3B8891371B295CB5.chapter_subtitle: [
 		"Comidas de cozinha e de fábrica"
 	]
@@ -31,26 +47,19 @@
 		"A floresta do crepúsculo"
 	]
 	chapter.5776151EC5C9AA91.title: "Twilight Forest"
+	chapter.57CCAE41853C6BE8.chapter_subtitle: [
+		"O único lugar onde nasce dinheiro"
+	]
+	chapter.57CCAE41853C6BE8.title: "Economia"
 	chapter.5FA15D5C3CC83BE5.chapter_subtitle: [
 		"Comidas mágicas"
 	]
 	chapter.5FA15D5C3CC83BE5.title: "Cardápio: magia"
-	chapter.89F27917D33CB898.chapter_subtitle: [
-		"O céu acima do céu"
+	quest.0311C10BFE90683B.quest_desc: [
+		"Invoque com &e3 crânios de esqueleto wither&r sobre &e4 blocos de areia das almas&r em forma de T. Faça isso longe das bases: ele destrói tudo."
 	]
-	chapter.89F27917D33CB898.title: "Aether"
-	chapter.C5F69DA2EF42131A.chapter_subtitle: [
-		"O único lugar onde nasce dinheiro"
-	]
-	chapter.C5F69DA2EF42131A.title: "Economia"
-	chapter.CDC0DE08C0C443C0.chapter_subtitle: [
-		"Iron's Spellbooks e Aquamirae"
-	]
-	chapter.CDC0DE08C0C443C0.title: "Magia e mares"
-	chapter.D64F51084DC9CF9B.chapter_subtitle: [
-		"Comidas de aventura"
-	]
-	chapter.D64F51084DC9CF9B.title: "Cardápio: mares, dragões e céu"
+	quest.0311C10BFE90683B.quest_subtitle: "Boss"
+	quest.0311C10BFE90683B.title: "Wither"
 	quest.0524956340E653C0.quest_desc: [
 		"Os chefes do Minecraft puro. Cada boss derrotado paga uma recompensa em R$."
 		""
@@ -58,6 +67,32 @@
 	]
 	quest.0524956340E653C0.quest_subtitle: "Os chefes do Minecraft"
 	quest.0524956340E653C0.title: "Bosses clássicos"
+	quest.0A8276FC9D7DB101.quest_desc: [
+		"As &elojas&r do Lightman's Currency deixam qualquer jogador vender itens com preço em R$, mesmo offline. Monte a sua na praça do comércio ou na sua base."
+		""
+		"Como dinheiro novo não aparece, &ecada real que você ganhar daqui em diante vem de outro jogador&r. Venda o que sobra, cobre por serviços e faça bons negócios."
+		""
+		"Compre alguma coisa na loja de outro jogador."
+	]
+	quest.0A8276FC9D7DB101.quest_subtitle: "É assim que o dinheiro circula"
+	quest.0A8276FC9D7DB101.title: "Comércio entre jogadores"
+	quest.0BD520DD87F9F0E4.quest_desc: [
+		"As ligações do MinePhone usam o &eSimple Voice Chat&r: a conversa vale de qualquer distância."
+		""
+		"Ligue para outro jogador pelo app de telefone."
+	]
+	quest.0BD520DD87F9F0E4.quest_subtitle: "Ligue para um amigo"
+	quest.0BD520DD87F9F0E4.title: "Alô?"
+	quest.10677297DA6617A1.quest_desc: [
+		"Vive numa &ecaverna de Hydra&r em pântanos. Corte as cabeças com fogo para não crescerem de novo."
+	]
+	quest.10677297DA6617A1.quest_subtitle: "Boss"
+	quest.10677297DA6617A1.title: "Hydra"
+	quest.1361BEAAC7103A0E.quest_desc: [
+		"O espírito da &edungeon de ouro&r, a última do Aether."
+	]
+	quest.1361BEAAC7103A0E.quest_subtitle: "Boss"
+	quest.1361BEAAC7103A0E.title: "Sun Spirit"
 	quest.16FAC56B362B5177.quest_desc: [
 		"&6Bem-vindo ao servidor Minezada!&r"
 		""
@@ -69,6 +104,13 @@
 	]
 	quest.16FAC56B362B5177.quest_subtitle: "Comece por aqui"
 	quest.16FAC56B362B5177.title: "Bem-vindo ao OmniCraft!"
+	quest.1932ADBF1B254963.quest_desc: [
+		"Os bosses do Cataclysm são os mais difíceis do OmniCraft. Vá equipado e, de preferência, em grupo."
+		""
+		"Dica: cada estrutura tem um &eOlho&r próprio (Eye of Flame, Eye of Abyss e outros) que aponta o caminho até ela."
+	]
+	quest.1932ADBF1B254963.quest_subtitle: "Os bosses mais fortes do pack"
+	quest.1932ADBF1B254963.title: "L_Ender's Cataclysm"
 	quest.1A1DE0ADECAA0714.quest_desc: [
 		"Espera na &eBurning Arena&r, no Nether."
 	]
@@ -86,16 +128,46 @@
 	]
 	quest.20A92BE87FFAA4E9.quest_subtitle: "Dragões e criaturas míticas"
 	quest.20A92BE87FFAA4E9.title: "Ice and Fire"
+	quest.21C76E451416FE66.quest_desc: [
+		"Está no topo da &eTorre Sombria&r. Destrua os carminite ghastguards para enfraquecer o chefe."
+	]
+	quest.21C76E451416FE66.quest_subtitle: "Boss"
+	quest.21C76E451416FE66.title: "Ur-Ghast"
+	quest.258B56187A869EE4.quest_desc: [
+		"O &dMineSocial&r é a rede social do OmniCraft. Faça um post com a sua foto, curta e comente os posts dos outros."
+	]
+	quest.258B56187A869EE4.quest_subtitle: "A rede social do servidor"
+	quest.258B56187A869EE4.title: "Poste no MineSocial"
 	quest.292413C2049A8731.quest_desc: [
 		"Aparece no &eMausoléu&r, nas terras geladas."
 	]
 	quest.292413C2049A8731.quest_subtitle: "Boss"
 	quest.292413C2049A8731.title: "Dread Lich"
+	quest.2A88CEA677FB8F71.quest_desc: [
+		"Reina no &ePalácio da Aurora&r, no Glaciar. É o último boss deste capítulo."
+	]
+	quest.2A88CEA677FB8F71.quest_subtitle: "Boss"
+	quest.2A88CEA677FB8F71.title: "Snow Queen"
 	quest.2F09B6AA17D8F482.quest_desc: [
 		"A &eCooking Table&r do Cooking for Blockheads mostra tudo que dá para cozinhar com o que está na sua cozinha (geladeira, forno, pia, armários)."
 	]
 	quest.2F09B6AA17D8F482.quest_subtitle: "Cozinhar fica mais fácil"
 	quest.2F09B6AA17D8F482.title: "Monte uma cozinha"
+	quest.30C26B3EEDD6F3BE.quest_desc: [
+		"Aparece no &eDeep Dark&r quando os sculk shriekers são ativados. Ele é cego e se guia pelo som: ande agachado."
+	]
+	quest.30C26B3EEDD6F3BE.quest_subtitle: "Boss"
+	quest.30C26B3EEDD6F3BE.title: "Warden"
+	quest.3330239599C41AA5.quest_desc: [
+		"Nada nos &eoceanos profundos&r."
+	]
+	quest.3330239599C41AA5.quest_subtitle: "Boss"
+	quest.3330239599C41AA5.title: "Serpente Marinha"
+	quest.34F522E5D533E8F8.quest_desc: [
+		"Protege a &eRuined Citadel&r, no End."
+	]
+	quest.34F522E5D533E8F8.quest_subtitle: "Boss"
+	quest.34F522E5D533E8F8.title: "Ender Guardian"
 	quest.3709299082C0FD6F.quest_desc: [
 		"Para ir ao &bAether&r, faça um portal com moldura de &epedra luminosa (glowstone)&r e acenda com um balde de água."
 		""
@@ -135,6 +207,20 @@
 	]
 	quest.3F8DC972AE8C0816.quest_subtitle: "Boss"
 	quest.3F8DC972AE8C0816.title: "Dragão de Fogo"
+	quest.3FCADDFD38864C3A.quest_desc: [
+		"Chefes de magia do Iron's Spellbooks e do mar gelado do Aquamirae."
+		""
+		"Dica: para o Aquamirae, leve muita proteção contra o frio no bioma &bIce Maze&r."
+	]
+	quest.3FCADDFD38864C3A.quest_subtitle: "Iron's Spellbooks e Aquamirae"
+	quest.3FCADDFD38864C3A.title: "Magia e mares"
+	quest.4219D3368C19B09D.quest_desc: [
+		"No app do Banco, toque em &aPIX&r e digite o nick de outro jogador. O dinheiro sai da sua conta e cai na conta dele na hora, de qualquer distância."
+		""
+		"Mande um PIX de qualquer valor para um amigo."
+	]
+	quest.4219D3368C19B09D.quest_subtitle: "Dinheiro na hora"
+	quest.4219D3368C19B09D.title: "PIX"
 	quest.421F361882299BB9.quest_desc: [
 		"O dinheiro do OmniCraft é o &aReal (R$)&r: moedas de R$ 0,05 a R$ 1 e notas de R$ 2 a R$ 200."
 		""
@@ -187,16 +273,50 @@
 	]
 	quest.4BBD7B1B79B8F578.quest_subtitle: "Boss"
 	quest.4BBD7B1B79B8F578.title: "Ghost of Captain Cornelia"
+	quest.4BD7509391E3A855.quest_desc: [
+		"Preso na &eFrosted Prison&r, nas terras geladas."
+	]
+	quest.4BD7509391E3A855.quest_subtitle: "Boss"
+	quest.4BD7509391E3A855.title: "Maledictus"
+	quest.4BDC1AB744FA0D5C.quest_desc: [
+		"Este é o &eMinePhone&r, o celular do servidor. Com ele você faz ligações de voz, manda mensagens, tira fotos e posta no &dMineSocial&r."
+		""
+		"Pegue a recompensa desta quest para receber o seu. Depois coloque o celular no &eslot do Curios&r (o botão ao lado do inventário) e abra com a tecla &eK&r."
+	]
+	quest.4BDC1AB744FA0D5C.quest_subtitle: "O celular do OmniCraft"
+	quest.4BDC1AB744FA0D5C.title: "Seu MinePhone"
+	quest.4BEF510833889AB8.quest_desc: [
+		"Para entrar na &2Twilight Forest&r, faça uma poça de água 2x2 cercada de flores e jogue um diamante nela."
+		""
+		"Os bosses seguem uma ordem: cada um libera a área do próximo. Por isso as quests também seguem essa ordem."
+	]
+	quest.4BEF510833889AB8.quest_subtitle: "A floresta do crepúsculo"
+	quest.4BEF510833889AB8.title: "Twilight Forest"
 	quest.4D5CA554ADCEBCDB.quest_desc: [
 		"Fica no &etemplo da Gorgon&r. Não olhe para ela: use o reflexo ou ataque de costas."
 	]
 	quest.4D5CA554ADCEBCDB.quest_subtitle: "Boss"
 	quest.4D5CA554ADCEBCDB.title: "Gorgon"
+	quest.4E20B214CEE740B4.quest_desc: [
+		"Dorme na &eAncient Factory&r, no Overworld."
+	]
+	quest.4E20B214CEE740B4.quest_subtitle: "Boss"
+	quest.4E20B214CEE740B4.title: "The Harbinger"
 	quest.50B210E786A39EE6.quest_desc: [
 		"O rei morto do Iron's Spellbooks, nas &eCatacumbas&r."
 	]
 	quest.50B210E786A39EE6.quest_subtitle: "Boss"
 	quest.50B210E786A39EE6.title: "The Dead King"
+	quest.5125C93ADA88BEDD.quest_desc: [
+		"Vive nos &emonumentos oceânicos&r. Leve poções de respiração na água e de visão noturna."
+	]
+	quest.5125C93ADA88BEDD.quest_subtitle: "Boss"
+	quest.5125C93ADA88BEDD.title: "Elder Guardian"
+	quest.5197747BE89F18E9.quest_desc: [
+		"O bloco gigante da &edungeon de bronze&r. Só leva dano de picareta."
+	]
+	quest.5197747BE89F18E9.quest_subtitle: "Boss"
+	quest.5197747BE89F18E9.title: "Slider"
 	quest.588A3A46EF8B5EBE.quest_desc: [
 		"Guarda a &eCursed Pyramid&r, no deserto."
 	]
@@ -207,6 +327,13 @@
 	]
 	quest.5950C1CF65B3D864.quest_subtitle: "Boss"
 	quest.5950C1CF65B3D864.title: "Knight Phantom"
+	quest.5B71379281A32AF1.quest_desc: [
+		"Abra a câmera no MinePhone. &eClique esquerdo&r tira a foto, &eclique direito&r troca para a selfie, a rodinha do mouse dá zoom e &eK&r ou &eEsc&r fecham."
+		""
+		"Na selfie os outros jogadores veem você com o braço levantado segurando o celular."
+	]
+	quest.5B71379281A32AF1.quest_subtitle: "Diga xis!"
+	quest.5B71379281A32AF1.title: "Primeira foto"
 	quest.5C0D6FE206C85CFB.quest_desc: [
 		"Dinheiro só conta quando está na &ecarteira&r (ou nos slots de moeda). Solto no inventário, as lojas e os ATMs não enxergam."
 		""
@@ -214,16 +341,57 @@
 	]
 	quest.5C0D6FE206C85CFB.quest_subtitle: "Onde o dinheiro vale"
 	quest.5C0D6FE206C85CFB.title: "A carteira"
+	quest.5C3B917903CAE859.quest_desc: [
+		"Mora numa &ecaverna de gelo&r na Floresta Nevada."
+	]
+	quest.5C3B917903CAE859.quest_subtitle: "Boss"
+	quest.5C3B917903CAE859.title: "Alpha Yeti"
 	quest.5D778B769E7078D1.quest_desc: [
 		"Reina na &eAcropolis&r, no oceano."
 	]
 	quest.5D778B769E7078D1.quest_subtitle: "Boss"
 	quest.5D778B769E7078D1.title: "Scylla"
+	quest.64B55A291BEC28E8.quest_desc: [
+		"Mais comidas para o seu Livro de Comidas. Cada quest se completa quando a comida entra no seu inventário."
+	]
+	quest.64B55A291BEC28E8.quest_subtitle: "Comidas de cozinha e de fábrica"
+	quest.64B55A291BEC28E8.title: "Cardápio: cozinha e máquinas"
+	quest.692FE1739235A0DA.quest_desc: [
+		"Mais comidas para o seu Livro de Comidas. Cada quest se completa quando a comida entra no seu inventário."
+		""
+		"As comidas do &eFarmer's Delight&r e do &eMore Delight&r são feitas na &ePanela&r (Cooking Pot), no &eFogão&r (Stove), na &eFrigideira&r (Skillet) e na &eTábua de Corte&r (Cutting Board) com uma faca. Veja as receitas no JEI."
+		""
+		"As primeiras linhas são do Farmer's Delight; as últimas, separadas, são do More Delight."
+	]
+	quest.692FE1739235A0DA.quest_subtitle: "Pratos de panela, fogão e tábua de corte"
+	quest.692FE1739235A0DA.title: "Cardápio: Farmer's Delight"
+	quest.6A66C132CB04E52A.quest_desc: [
+		"Vive no &ecovil do Pântano de Fogo&r. Ataque as cabeças quando abrirem a boca."
+	]
+	quest.6A66C132CB04E52A.quest_subtitle: "Boss"
+	quest.6A66C132CB04E52A.title: "Hydra"
+	quest.6CB12ECE4495D07A.quest_desc: [
+		"A cidade de spawn tem a agência do &eMineBank&r, a praça do comércio e a &bwaystone&r central."
+		""
+		"Olhe para uma waystone para concluir. Ative a da cidade clicando nela: assim você sempre consegue voltar para cá."
+	]
+	quest.6CB12ECE4495D07A.quest_subtitle: "O spawn é o centro de tudo"
+	quest.6CB12ECE4495D07A.title: "Chegue à cidade"
+	quest.71046CE20C792548.quest_desc: [
+		"Mais comidas para o seu Livro de Comidas. Cada quest se completa quando a comida entra no seu inventário."
+	]
+	quest.71046CE20C792548.quest_subtitle: "Comidas de aventura"
+	quest.71046CE20C792548.title: "Cardápio: mares, dragões e céu"
 	quest.7560AE47E3E5C85E.quest_desc: [
 		"Ninhos e cavernas em biomas gelados."
 	]
 	quest.7560AE47E3E5C85E.quest_subtitle: "Boss"
 	quest.7560AE47E3E5C85E.title: "Dragão de Gelo"
+	quest.756A684D1A2838F8.quest_desc: [
+		"Mais comidas para o seu Livro de Comidas. Cada quest se completa quando a comida entra no seu inventário."
+	]
+	quest.756A684D1A2838F8.quest_subtitle: "Comidas mágicas"
+	quest.756A684D1A2838F8.title: "Cardápio: magia"
 	quest.773D1AFB9D66942A.quest_desc: [
 		"O &eATM&r da agência do MineBank é a ponte entre a carteira e a sua &econta no banco&r."
 		""
@@ -235,6 +403,11 @@
 	]
 	quest.773D1AFB9D66942A.quest_subtitle: "Saque, depósito e troco"
 	quest.773D1AFB9D66942A.title: "O ATM"
+	quest.77CAAEAE891B76C7.quest_desc: [
+		"Ache uma &efortaleza&r com o Olho do Ender, ative o portal e destrua os cristais do End antes de atacar o dragão."
+	]
+	quest.77CAAEAE891B76C7.quest_subtitle: "Boss"
+	quest.77CAAEAE891B76C7.title: "Ender Dragon"
 	quest.796A3622383C34A4.quest_desc: [
 		"A rainha da &edungeon de prata&r."
 	]
@@ -245,228 +418,69 @@
 	]
 	quest.7B1DB0918F2D88B2.quest_subtitle: "Boss"
 	quest.7B1DB0918F2D88B2.title: "Echo of Tyros"
-	quest.83CCCA25D94E822D.quest_desc: [
-		"Chefes de magia do Iron's Spellbooks e do mar gelado do Aquamirae."
-		""
-		"Dica: para o Aquamirae, leve muita proteção contra o frio no bioma &bIce Maze&r."
-	]
-	quest.83CCCA25D94E822D.quest_subtitle: "Iron's Spellbooks e Aquamirae"
-	quest.83CCCA25D94E822D.title: "Magia e mares"
-	quest.8AA71FD96BCE2F33.quest_desc: [
-		"Este é o &eMinePhone&r, o celular do servidor. Com ele você faz ligações de voz, manda mensagens, tira fotos e posta no &dMineSocial&r."
-		""
-		"Pegue a recompensa desta quest para receber o seu. Depois coloque o celular no &eslot do Curios&r (o botão ao lado do inventário) e abra com a tecla &eK&r."
-	]
-	quest.8AA71FD96BCE2F33.quest_subtitle: "O celular do OmniCraft"
-	quest.8AA71FD96BCE2F33.title: "Seu MinePhone"
-	quest.8EBEC56D540092B0.quest_desc: [
-		"Protege a &eRuined Citadel&r, no End."
-	]
-	quest.8EBEC56D540092B0.quest_subtitle: "Boss"
-	quest.8EBEC56D540092B0.title: "Ender Guardian"
-	quest.8EED1E722A8E58A9.quest_desc: [
-		"O &dMineSocial&r é a rede social do OmniCraft. Faça um post com a sua foto, curta e comente os posts dos outros."
-	]
-	quest.8EED1E722A8E58A9.quest_subtitle: "A rede social do servidor"
-	quest.8EED1E722A8E58A9.title: "Poste no MineSocial"
-	quest.91050CD4477CCC59.quest_desc: [
-		"Dorme na &eAncient Factory&r, no Overworld."
-	]
-	quest.91050CD4477CCC59.quest_subtitle: "Boss"
-	quest.91050CD4477CCC59.title: "The Harbinger"
-	quest.9444B9B739E3BFA0.quest_desc: [
-		"O bloco gigante da &edungeon de bronze&r. Só leva dano de picareta."
-	]
-	quest.9444B9B739E3BFA0.quest_subtitle: "Boss"
-	quest.9444B9B739E3BFA0.title: "Slider"
-	quest.9946FD24FB82416B.quest_desc: [
-		"Está no topo da &eTorre Sombria&r. Destrua os carminite ghastguards para enfraquecer o chefe."
-	]
-	quest.9946FD24FB82416B.quest_subtitle: "Boss"
-	quest.9946FD24FB82416B.title: "Ur-Ghast"
-	quest.9C0865F714439539.quest_desc: [
+	quest.7B5AB43263E6B5CA.quest_desc: [
 		"Ninhos e cavernas em selvas e badlands."
 	]
-	quest.9C0865F714439539.quest_subtitle: "Boss"
-	quest.9C0865F714439539.title: "Dragão de Raio"
-	quest.9F3948554EAE7543.quest_desc: [
-		"O espírito da &edungeon de ouro&r, a última do Aether."
-	]
-	quest.9F3948554EAE7543.quest_subtitle: "Boss"
-	quest.9F3948554EAE7543.title: "Sun Spirit"
-	quest.A5E45F73CFA0FA29.quest_desc: [
-		"Mais comidas para o seu Livro de Comidas. Cada quest se completa quando a comida entra no seu inventário."
-	]
-	quest.A5E45F73CFA0FA29.quest_subtitle: "Comidas mágicas"
-	quest.A5E45F73CFA0FA29.title: "Cardápio: magia"
-	quest.A6E6FD183DDDD4EE.quest_desc: [
-		"Ache uma &efortaleza&r com o Olho do Ender, ative o portal e destrua os cristais do End antes de atacar o dragão."
-	]
-	quest.A6E6FD183DDDD4EE.quest_subtitle: "Boss"
-	quest.A6E6FD183DDDD4EE.title: "Ender Dragon"
-	quest.A7FD426C25B1F91D.quest_desc: [
-		"Reina no &ePalácio da Aurora&r, no Glaciar. É o último boss deste capítulo."
-	]
-	quest.A7FD426C25B1F91D.quest_subtitle: "Boss"
-	quest.A7FD426C25B1F91D.title: "Snow Queen"
-	quest.B16681E53F087B4F.quest_desc: [
-		"Mais comidas para o seu Livro de Comidas. Cada quest se completa quando a comida entra no seu inventário."
-	]
-	quest.B16681E53F087B4F.quest_subtitle: "Comidas de aventura"
-	quest.B16681E53F087B4F.title: "Cardápio: mares, dragões e céu"
-	quest.B22C8710233B8B6F.quest_desc: [
-		"Invoque com &e3 crânios de esqueleto wither&r sobre &e4 blocos de areia das almas&r em forma de T. Faça isso longe das bases: ele destrói tudo."
-	]
-	quest.B22C8710233B8B6F.quest_subtitle: "Boss"
-	quest.B22C8710233B8B6F.title: "Wither"
-	quest.B4730D3820CCB3AD.quest_desc: [
-		"Mais comidas para o seu Livro de Comidas. Cada quest se completa quando a comida entra no seu inventário."
-	]
-	quest.B4730D3820CCB3AD.quest_subtitle: "Comidas de cozinha e de fábrica"
-	quest.B4730D3820CCB3AD.title: "Cardápio: cozinha e máquinas"
-	quest.B9FE3E67739DC0EA.quest_desc: [
-		"No app do Banco, toque em &aPIX&r e digite o nick de outro jogador. O dinheiro sai da sua conta e cai na conta dele na hora, de qualquer distância."
-		""
-		"Mande um PIX de qualquer valor para um amigo."
-	]
-	quest.B9FE3E67739DC0EA.quest_subtitle: "Dinheiro na hora"
-	quest.B9FE3E67739DC0EA.title: "PIX"
-	quest.BAFBE5D9C9200A72.quest_desc: [
-		"Vive numa &ecaverna de Hydra&r em pântanos. Corte as cabeças com fogo para não crescerem de novo."
-	]
-	quest.BAFBE5D9C9200A72.quest_subtitle: "Boss"
-	quest.BAFBE5D9C9200A72.title: "Hydra"
-	quest.C35F28E2518D6FFC.quest_desc: [
-		"As ligações do MinePhone usam o &eSimple Voice Chat&r: a conversa vale de qualquer distância."
-		""
-		"Ligue para outro jogador pelo app de telefone."
-	]
-	quest.C35F28E2518D6FFC.quest_subtitle: "Ligue para um amigo"
-	quest.C35F28E2518D6FFC.title: "Alô?"
-	quest.C5A80CF90D202D69.quest_desc: [
-		"As &elojas&r do Lightman's Currency deixam qualquer jogador vender itens com preço em R$, mesmo offline. Monte a sua na praça do comércio ou na sua base."
-		""
-		"Como dinheiro novo não aparece, &ecada real que você ganhar daqui em diante vem de outro jogador&r. Venda o que sobra, cobre por serviços e faça bons negócios."
-		""
-		"Compre alguma coisa na loja de outro jogador."
-	]
-	quest.C5A80CF90D202D69.quest_subtitle: "É assim que o dinheiro circula"
-	quest.C5A80CF90D202D69.title: "Comércio entre jogadores"
-	quest.CA1DB2C522D85A82.quest_desc: [
-		"Abra a câmera no MinePhone. &eClique esquerdo&r tira a foto, &eclique direito&r troca para a selfie, a rodinha do mouse dá zoom e &eK&r ou &eEsc&r fecham."
-		""
-		"Na selfie os outros jogadores veem você com o braço levantado segurando o celular."
-	]
-	quest.CA1DB2C522D85A82.quest_subtitle: "Diga xis!"
-	quest.CA1DB2C522D85A82.title: "Primeira foto"
-	quest.CF98EFA5D772D7B3.quest_desc: [
-		"Nada nos &eoceanos profundos&r."
-	]
-	quest.CF98EFA5D772D7B3.quest_subtitle: "Boss"
-	quest.CF98EFA5D772D7B3.title: "Serpente Marinha"
-	quest.D0204D77B0FB7E4B.quest_desc: [
-		"Os bosses do Cataclysm são os mais difíceis do OmniCraft. Vá equipado e, de preferência, em grupo."
-		""
-		"Dica: cada estrutura tem um &eOlho&r próprio (Eye of Flame, Eye of Abyss e outros) que aponta o caminho até ela."
-	]
-	quest.D0204D77B0FB7E4B.quest_subtitle: "Os bosses mais fortes do pack"
-	quest.D0204D77B0FB7E4B.title: "L_Ender's Cataclysm"
-	quest.D0CE82B5C013EF95.quest_desc: [
-		"Vive no &ecovil do Pântano de Fogo&r. Ataque as cabeças quando abrirem a boca."
-	]
-	quest.D0CE82B5C013EF95.quest_subtitle: "Boss"
-	quest.D0CE82B5C013EF95.title: "Hydra"
-	quest.D72047ECE98E272A.quest_desc: [
-		"Preso na &eFrosted Prison&r, nas terras geladas."
-	]
-	quest.D72047ECE98E272A.quest_subtitle: "Boss"
-	quest.D72047ECE98E272A.title: "Maledictus"
-	quest.DE1B050BD16A7B0C.quest_desc: [
-		"Vive nos &emonumentos oceânicos&r. Leve poções de respiração na água e de visão noturna."
-	]
-	quest.DE1B050BD16A7B0C.quest_subtitle: "Boss"
-	quest.DE1B050BD16A7B0C.title: "Elder Guardian"
-	quest.E59FC11830528A8D.quest_desc: [
-		"Mora numa &ecaverna de gelo&r na Floresta Nevada."
-	]
-	quest.E59FC11830528A8D.quest_subtitle: "Boss"
-	quest.E59FC11830528A8D.title: "Alpha Yeti"
-	quest.EAE96172A06BC26A.quest_desc: [
-		"Aparece no &eDeep Dark&r quando os sculk shriekers são ativados. Ele é cego e se guia pelo som: ande agachado."
-	]
-	quest.EAE96172A06BC26A.quest_subtitle: "Boss"
-	quest.EAE96172A06BC26A.title: "Warden"
-	quest.F9D15B766FF98E40.quest_desc: [
-		"A cidade de spawn tem a agência do &eMineBank&r, a praça do comércio e a &bwaystone&r central."
-		""
-		"Olhe para uma waystone para concluir. Ative a da cidade clicando nela: assim você sempre consegue voltar para cá."
-	]
-	quest.F9D15B766FF98E40.quest_subtitle: "O spawn é o centro de tudo"
-	quest.F9D15B766FF98E40.title: "Chegue à cidade"
-	quest.FAE83D6172AE2265.quest_desc: [
-		"Para entrar na &2Twilight Forest&r, faça uma poça de água 2x2 cercada de flores e jogue um diamante nela."
-		""
-		"Os bosses seguem uma ordem: cada um libera a área do próximo. Por isso as quests também seguem essa ordem."
-	]
-	quest.FAE83D6172AE2265.quest_subtitle: "A floresta do crepúsculo"
-	quest.FAE83D6172AE2265.title: "Twilight Forest"
+	quest.7B5AB43263E6B5CA.quest_subtitle: "Boss"
+	quest.7B5AB43263E6B5CA.title: "Dragão de Raio"
+	task.01ACC71D1DF84487.title: "Pronto para a luta"
 	task.03B13DD35198A58A.title: "Pronto para a luta"
+	task.05CDADA10B584C21.title: "Quero meu celular"
+	task.06F2A369CCEB7397.title: "Bora comer"
 	task.06FEDB18EE6FDD29.title: "Ter um cartão"
+	task.07940838FD835921.title: "Derrotar Wither"
 	task.0803239AA82FA4CD.title: "Derrotar Dragão de Gelo"
+	task.0D02A4F6B23A76C0.title: "Derrotar The Harbinger"
 	task.0D18FCBDFECD62AC.title: "Derrotar Valkyrie Queen"
+	task.0D83415E144ACEF6.title: "Derrotar Ghost of Captain Cornelia"
+	task.0F34327598D93790.title: "Derrotar Serpente Marinha"
+	task.104856B3543D3CD3.title: "Comprei de outro jogador"
+	task.133E388EA7A65A79.title: "Derrotar Warden"
 	task.136A7FEBD3D13406.title: "Ter uma carteira"
 	task.1407C28B820468AF.title: "Bora comer"
+	task.14B21126736C9A79.title: "Derrotar Ur-Ghast"
 	task.16B30E0EA3B58D38.title: "Derrotar Ignis"
 	task.1777EF2D0C63E149.title: "Fiz uma ligação"
+	task.19B7FB3631B3FF3C.title: "Pronto para a luta"
 	task.1CAF4AF4608EC316.title: "Derrotar Dragão de Raio"
+	task.1CD560BB37586524.title: "Fiz meu primeiro post"
 	task.2099952FAFFE8C47.title: "Derrotar Elder Guardian"
 	task.209DE7D42558105F.title: "Derrotar Ancient Remnant"
 	task.223E76269FE818A5.title: "Derrotar Ender Guardian"
+	task.2299CAAC72813D6A.title: "Derrotar Sun Spirit"
 	task.238DB6BC9DBAF95E.title: "Derrotar Knight Phantom"
+	task.242EC0C8600F05A3.title: "Pronto para a luta"
 	task.2442A8379B9B1A80.title: "Derrotar Hydra"
 	task.25B60D9410A5DF56.title: "Derrotar Ancient Knight"
+	task.25C7535446BD8A94.title: "Pronto para a luta"
+	task.2619D4199C20CC86.title: "Pronto para a luta"
 	task.2ABDF48BB779BBED.title: "Derrotar Ender Dragon"
+	task.2B5920F77365D5F1.title: "Derrotar Alpha Yeti"
 	task.2CBF31BAC0C02CC0.title: "Derrotar Maze Mother"
 	task.2D0175009A9BE283.title: "Olhar para um ATM"
+	task.2FE2CE762E495C5B.title: "Bora comer"
+	task.312411E984AA70EC.title: "Bora comer"
+	task.31D704A20E0C1824.title: "Vi meu saldo no celular"
+	task.34B9DB24D0A51907.title: "Derrotar The Dead King"
 	task.3D6C589DB3EAFFD2.title: "Derrotar Dread Lich"
+	task.3DA5044C6C3B5D0B.title: "Derrotar Hydra"
+	task.3DB79006C40ED18B.title: "Derrotar The Leviathan"
+	task.42B4266825B2F8B6.title: "Derrotar Maledictus"
+	task.4769559D78ADE1C3.title: "Derrotar Slider"
 	task.4DFF4E06ABBA5697.title: "Tirei uma selfie"
+	task.5791E81EBEABB5AB.title: "Derrotar Cyclops"
+	task.585C694F469A0CFB.title: "Mandei um PIX"
+	task.59F76BEA8C2B5706.title: "Li e entendi"
 	task.61463DE147C9CBB5.title: "Derrotar Echo of Tyros"
+	task.61D3B1B88F9C2783.title: "Entendi"
 	task.64443AAD3BA891F7.title: "Bora comer"
 	task.6E546B2B6CC06E85.title: "Derrotar Netherite Monstrosity"
+	task.6FEECF72D5AA1773.title: "Derrotar Lich"
+	task.74950BBA4AEDB6A9.title: "Derrotar Dragão de Fogo"
 	task.7520D56D7A559E50.title: "Olhar para uma waystone"
+	task.77666393EC5D02E7.title: "Derrotar Gorgon"
+	task.7785C58CDE896351.title: "Derrotar Minoshroom"
 	task.7B6178523847F64D.title: "Derrotar Scylla"
 	task.7F9663CF5F75CDF4.title: "Derrotar Naga"
-	task.806728E9D002021E.title: "Derrotar Minoshroom"
-	task.8B818F7DFD6D37FA.title: "Derrotar Maledictus"
-	task.8EE1F4420053BC74.title: "Derrotar Gorgon"
-	task.9162EFE0FB986D09.title: "Derrotar Ur-Ghast"
-	task.92162B4042076A43.title: "Vi meu saldo no celular"
-	task.93B539FF56D00790.title: "Pronto para a luta"
-	task.97237E1E26156232.title: "Derrotar Sun Spirit"
-	task.986FD5B3070AB859.title: "Derrotar Serpente Marinha"
-	task.A069DCFAE2AFD256.title: "Mandei um PIX"
-	task.A16566A06CAE09BE.title: "Fiz meu primeiro post"
-	task.A939D1A31BDB7834.title: "Derrotar Warden"
-	task.A94552298BECCB4C.title: "Derrotar Wither"
-	task.AB7989FC4848899D.title: "Derrotar The Harbinger"
-	task.AC5391C33488F4B4.title: "Derrotar Cyclops"
-	task.B4E6C84154EEB5D2.title: "Derrotar The Dead King"
-	task.B64EE6E03EAC7E0F.title: "Li e entendi"
-	task.B7A2CB61765C7799.title: "Quero meu celular"
-	task.B84E56672AE33D25.title: "Pronto para a luta"
-	task.BA1676CF2035ED0A.title: "Comprei de outro jogador"
-	task.C0ED6C7ED60498C1.title: "Derrotar Hydra"
-	task.C12D98D9D740E6BD.title: "Pronto para a luta"
-	task.D40B46CDB3611894.title: "Pronto para a luta"
-	task.DD6C5B1C0644F00B.title: "Derrotar Slider"
-	task.E21E3A097A4DCED9.title: "Derrotar Dragão de Fogo"
-	task.E290C809A780CC3A.title: "Entendi"
-	task.E2F3AE4F32E07A4F.title: "Derrotar Snow Queen"
-	task.EB309ACDB9D305BE.title: "Derrotar Ghost of Captain Cornelia"
-	task.F6E465560CCD3FC3.title: "Derrotar The Leviathan"
-	task.F7A4C02EB3098022.title: "Bora comer"
-	task.FAE588DBEBD01D91.title: "Derrotar Lich"
-	task.FCA14C22E357BCAC.title: "Bora comer"
-	task.FCC1B415D8E7979D.title: "Pronto para a luta"
-	task.FEE210872F8B0E9C.title: "Derrotar Alpha Yeti"
+	task.7FB1BA3C44A67632.title: "Derrotar Snow Queen"
 }

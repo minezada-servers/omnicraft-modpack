@@ -8,7 +8,7 @@
 	}
 	id: "0D07208B916D5007"
 	images: [ ]
-	order_index: 12
+	order_index: 13
 	quest_links: [ ]
 	quests: [
 		{
@@ -22,6 +22,7 @@
 			y: 0.0d
 		}
 		{
+			dependencies: ["3FCADDFD38864C3A"]
 			id: "50B210E786A39EE6"
 			rewards: [{
 				id: "39BFC28AF9E65763"
@@ -40,6 +41,7 @@
 			y: -1.0d
 		}
 		{
+			dependencies: ["3FCADDFD38864C3A"]
 			id: "45456093933FC589"
 			rewards: [{
 				id: "0B21819AD73C0245"
@@ -58,6 +60,7 @@
 			y: -1.0d
 		}
 		{
+			dependencies: ["3FCADDFD38864C3A"]
 			id: "7B1DB0918F2D88B2"
 			rewards: [{
 				id: "2BE0ECA2B62BED6E"
@@ -76,6 +79,7 @@
 			y: -1.0d
 		}
 		{
+			dependencies: ["3FCADDFD38864C3A"]
 			id: "4BBD7B1B79B8F578"
 			rewards: [{
 				id: "24BE112F766B7588"
@@ -94,6 +98,7 @@
 			y: -1.0d
 		}
 		{
+			dependencies: ["3FCADDFD38864C3A"]
 			id: "3B9BF6B38A29BAF2"
 			rewards: [{
 				id: "32F683CEAE5DAFC3"
