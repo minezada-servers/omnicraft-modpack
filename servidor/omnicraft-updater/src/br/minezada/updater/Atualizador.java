@@ -31,11 +31,24 @@ public final class Atualizador {
 
     public static void main(String[] args) throws Exception {
         Path raiz = Paths.get("").toAbsolutePath();
+        instalarNeoForge(raiz);
         rodar(raiz);
         if (args.length > 0 && args[0].equals("--so-sincronizar")) return;
         List<String> cmd = new ArrayList<>();
         cmd.add(Paths.get(System.getProperty("java.home"), "bin", "java").toString());
-        if (Files.exists(raiz.resolve("user_jvm_args.txt"))) cmd.add("@user_jvm_args.txt");
+        boolean temXmx = false;
+        if (Files.exists(raiz.resolve("user_jvm_args.txt"))) {
+            cmd.add("@user_jvm_args.txt");
+            for (String l : Files.readAllLines(raiz.resolve("user_jvm_args.txt")))
+                if (l.strip().startsWith("-Xmx")) temXmx = true;
+        }
+        if (!temXmx) {
+            // o painel deu -Xmx para este processo; o servidor fica com quase tudo
+            long mb = Runtime.getRuntime().maxMemory() / 1024 / 1024;
+            long filho = Math.max(1024, mb - Math.max(256, mb / 10));
+            cmd.add("-Xmx" + filho + "M");
+            cmd.add("-Xms" + Math.min(filho, 4096) + "M");
+        }
         String argsFile = Files.exists(raiz.resolve("unix_args.txt")) ? "unix_args.txt"
                 : "libraries/net/neoforged/neoforge/" + versaoNeo(raiz) + "/unix_args.txt";
         cmd.add("@" + argsFile);
@@ -45,6 +58,27 @@ public final class Atualizador {
         Process p = new ProcessBuilder(cmd).directory(raiz.toFile()).inheritIO().start();
         Runtime.getRuntime().addShutdownHook(new Thread(() -> { if (p.isAlive()) { p.destroy(); try { p.waitFor(); } catch (InterruptedException ignored) {} } }));
         System.exit(p.waitFor());
+    }
+
+    /** Na primeira vez (sem a pasta libraries do NeoForge), baixa e roda o instalador oficial. */
+    static void instalarNeoForge(Path raiz) throws Exception {
+        Properties cfg = new Properties();
+        Path arq = raiz.resolve("omnicraft-updater.properties");
+        if (Files.exists(arq)) try (Reader r = Files.newBufferedReader(arq, StandardCharsets.UTF_8)) { cfg.load(r); }
+        String v = cfg.getProperty("neoforge", "21.1.268").strip();
+        if (Files.exists(raiz.resolve("libraries/net/neoforged/neoforge/" + v + "/unix_args.txt"))) return;
+        log("NeoForge " + v + " não está instalado. Baixando o instalador oficial (só na primeira vez)...");
+        String url = "https://maven.neoforged.net/releases/net/neoforged/neoforge/" + v + "/neoforge-" + v + "-installer.jar";
+        Path inst = raiz.resolve("neoforge-" + v + "-installer.jar");
+        Files.write(inst, pedir(url, "*/*"));
+        Process p = new ProcessBuilder(Paths.get(System.getProperty("java.home"), "bin", "java").toString(),
+                "-jar", inst.getFileName().toString(), "--installServer", ".").directory(raiz.toFile()).inheritIO().start();
+        int fim = p.waitFor();
+        Files.deleteIfExists(inst);
+        Files.deleteIfExists(raiz.resolve(inst.getFileName() + ".log"));
+        if (fim != 0 || !Files.exists(raiz.resolve("libraries/net/neoforged/neoforge/" + v + "/unix_args.txt")))
+            throw new IOException("a instalação do NeoForge falhou (código " + fim + ")");
+        log("NeoForge " + v + " instalado.");
     }
 
     static String versaoNeo(Path raiz) throws IOException {
