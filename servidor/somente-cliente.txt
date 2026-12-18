@@ -1,0 +1,23 @@
+# Mods que NÃO vão para o servidor da LuraHost (só rodam no PC do jogador).
+# Um padrão por linha, no estilo do Windows: * vale qualquer coisa. Maiúsculas não importam.
+# Quando colocar um mod novo que é só visual/som/menu, acrescente aqui.
+sodium-*
+iris-*
+ImmediatelyFast-*
+entityculling-*
+omnicraft-menu-*
+Controlling-*
+MouseTweaks-*
+entity_model_features-*
+entity_texture_features-*
+fullbrightnesstoggle-*
+justzoom*
+skinmanager-*
+skins3d-*
+AmbientSounds*
+sound-physics-*
+e4mc-*
+better-advanced-tooltips-*
+Searchables-*
+# versão antiga duplicada (a 21.0.68 já está no pack)
+balm-neoforge-1.21.1-21.0.67.jar
