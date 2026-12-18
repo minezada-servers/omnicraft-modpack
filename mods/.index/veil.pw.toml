@@ -1,0 +1,33 @@
+filename = 'veil-neoforge-1.21.1-4.5.3.jar'
+name = 'Veil'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '4.5.3'
+
+[download]
+hash = '3298da94ce019994421c61fabe07444f5c370b2788b95513e976cd671e995b47f454a8c23b1a179eff20ff27fb88dc767c2c128fb7fb9e31034025d3a0a9905b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/3KUWeVhG/versions/aYgt0hMt/veil-neoforge-1.21.1-4.5.3.jar'
+
+[update.modrinth]
+mod-id = '3KUWeVhG'
+version = 'aYgt0hMt'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'qy8EtCnG'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'AANobbMI'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '4ZqxOvjD'
+type = 'INCOMPATIBLE'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'sk9rgfiA'
+type = 'INCOMPATIBLE'

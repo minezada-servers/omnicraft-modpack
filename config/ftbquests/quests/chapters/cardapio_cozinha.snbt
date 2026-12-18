@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "cardapio_cozinha"
 	group: ""
-	icon: { count: 1, id: "minecraft:bread" }
+	icon: {
+		id: "minecraft:bread"
+	}
 	id: "3B8891371B295CB5"
 	images: [ ]
 	order_index: 6
@@ -11,262 +13,488 @@
 	quests: [
 		{
 			dependencies: ["44FBE6DD65F3EF1D"]
-			id: "B4730D3820CCB3AD"
-			rewards: []
+			id: "64B55A291BEC28E8"
 			shape: "gear"
-			tasks: [{ id: "64443AAD3BA891F7", type: "checkmark" }]
+			tasks: [{
+				id: "64443AAD3BA891F7"
+				type: "checkmark"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			id: "37F160419EAE3B1D"
-			rewards: [{ id: "357DC021168EBC1F", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "357DC021168EBC1F"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "72BE6B0F2AB71280", item: { count: 1, id: "create:bar_of_chocolate" }, type: "item" }]
+			tasks: [{
+				id: "72BE6B0F2AB71280"
+				item: { count: 1, id: "create:bar_of_chocolate" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
-			id: "E76008193C0CC6E3"
-			rewards: [{ id: "4CB2B97D392F3D11", type: "xp", xp: 10 }]
+			id: "08D7FC7787FFFC68"
+			rewards: [{
+				id: "4CB2B97D392F3D11"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "73A83908B7BF064E", item: { count: 1, id: "create:builders_tea" }, type: "item" }]
+			tasks: [{
+				id: "73A83908B7BF064E"
+				item: { count: 1, id: "create:builders_tea" }
+				type: "item"
+			}]
 			x: 3.5d
 			y: 0.0d
 		}
 		{
 			id: "5C73968E2D04533F"
-			rewards: [{ id: "0F58CFB5665FDF8E", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "0F58CFB5665FDF8E"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "6203C6D4C9D2385E", item: { count: 1, id: "create:chocolate_glazed_berries" }, type: "item" }]
+			tasks: [{
+				id: "6203C6D4C9D2385E"
+				item: { count: 1, id: "create:chocolate_glazed_berries" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 0.0d
 		}
 		{
 			id: "76F5C4CF1544AAF5"
-			rewards: [{ id: "FE7C6CF77C0A13EE", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "635C0F9B3205E9B2"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "EE0088D141611B8E", item: { count: 1, id: "create:honeyed_apple" }, type: "item" }]
+			tasks: [{
+				id: "68A239BE6794FA3D"
+				item: { count: 1, id: "create:honeyed_apple" }
+				type: "item"
+			}]
 			x: 6.5d
 			y: 0.0d
 		}
 		{
 			id: "1FB8EC22593829F4"
-			rewards: [{ id: "ED127D6B4C80CD97", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "3EC94C88C40D9D73"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "D2F86D05E73AC502", item: { count: 1, id: "create:sweet_roll" }, type: "item" }]
+			tasks: [{
+				id: "41A0A22C5320B4A8"
+				item: { count: 1, id: "create:sweet_roll" }
+				type: "item"
+			}]
 			x: 8.0d
 			y: 0.0d
 		}
 		{
 			id: "32EF791E25C86D4F"
-			rewards: [{ id: "C1C7EB81E598190C", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "1883B7A2112FBE8C"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "871E6A8429A50B24", item: { count: 1, id: "inventorypets:candy_cane" }, type: "item" }]
+			tasks: [{
+				id: "750C6A126CD1630B"
+				item: { count: 1, id: "inventorypets:candy_cane" }
+				type: "item"
+			}]
 			x: 9.5d
 			y: 0.0d
 		}
 		{
-			id: "E247E7221FD7BED1"
-			rewards: [{ id: "E4820523B7DDF380", type: "xp", xp: 10 }]
+			id: "72482D62D625DDA3"
+			rewards: [{
+				id: "5F6F931C875E795D"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "C06C62112AFAE51B", item: { count: 1, id: "inventorypets:egg_nog" }, type: "item" }]
+			tasks: [{
+				id: "43236F95DE451909"
+				item: { count: 1, id: "inventorypets:egg_nog" }
+				type: "item"
+			}]
 			x: 11.0d
 			y: 0.0d
 		}
 		{
-			id: "9E3A7BD2A4F0D4F1"
-			rewards: [{ id: "1BDF1B52BD0BE987", type: "xp", xp: 10 }]
+			id: "147AB968F42EB7D3"
+			rewards: [{
+				id: "1BDF1B52BD0BE987"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "D0F0B8E7835A99D6", item: { count: 1, id: "inventorypets:holiday_cookie" }, type: "item" }]
+			tasks: [{
+				id: "1E8BA1B1F268E86D"
+				item: { count: 1, id: "inventorypets:holiday_cookie" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 0.0d
 		}
 		{
-			id: "97FA35A350588A8D"
-			rewards: [{ id: "7D2E99FE8585C372", type: "xp", xp: 10 }]
+			id: "5E073A5239CB9AC0"
+			rewards: [{
+				id: "7D2E99FE8585C372"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "3A44A2331526BDE3", item: { count: 1, id: "inventorypets:rock_candy" }, type: "item" }]
+			tasks: [{
+				id: "3A44A2331526BDE3"
+				item: { count: 1, id: "inventorypets:rock_candy" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: 1.5d
 		}
 		{
-			id: "B6CE098F057C6371"
-			rewards: [{ id: "AA84C497F06CA3C1", type: "xp", xp: 10 }]
+			id: "618AC928F1354683"
+			rewards: [{
+				id: "211D40677B4CC46D"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "2776CC9216D23A02", item: { count: 1, id: "refurbished_furniture:bread_slice" }, type: "item" }]
+			tasks: [{
+				id: "2776CC9216D23A02"
+				item: { count: 1, id: "refurbished_furniture:bread_slice" }
+				type: "item"
+			}]
 			x: 3.5d
 			y: 1.5d
 		}
 		{
-			id: "E46FB5167BFFE6D5"
-			rewards: [{ id: "90860E1244315B28", type: "xp", xp: 10 }]
+			id: "484E458D5A47A919"
+			rewards: [{
+				id: "3DC019F6FAB1EC24"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "B29D47B699F539E7", item: { count: 1, id: "refurbished_furniture:cheese" }, type: "item" }]
+			tasks: [{
+				id: "1270BEE53258B392"
+				item: { count: 1, id: "refurbished_furniture:cheese" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 1.5d
 		}
 		{
-			id: "EC52463141FB9DB2"
-			rewards: [{ id: "2BE131C23D4B0615", type: "xp", xp: 10 }]
+			id: "18F6DD079EFD91AE"
+			rewards: [{
+				id: "2BE131C23D4B0615"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "1032897C7A9B687E", item: { count: 1, id: "refurbished_furniture:cheese_sandwich" }, type: "item" }]
+			tasks: [{
+				id: "1032897C7A9B687E"
+				item: { count: 1, id: "refurbished_furniture:cheese_sandwich" }
+				type: "item"
+			}]
 			x: 6.5d
 			y: 1.5d
 		}
 		{
 			id: "37D4898E49473AED"
-			rewards: [{ id: "CE5CEB828D104AE3", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "7128C6DA1179F342"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "35CCE2A5860E8965", item: { count: 1, id: "refurbished_furniture:cheese_toastie" }, type: "item" }]
+			tasks: [{
+				id: "35CCE2A5860E8965"
+				item: { count: 1, id: "refurbished_furniture:cheese_toastie" }
+				type: "item"
+			}]
 			x: 8.0d
 			y: 1.5d
 		}
 		{
-			id: "88E7E29F1330CF22"
-			rewards: [{ id: "686C3AEB7FDB1B9E", type: "xp", xp: 10 }]
+			id: "3B3190C29ACA47F4"
+			rewards: [{
+				id: "686C3AEB7FDB1B9E"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "6FF11124CF33788A", item: { count: 1, id: "refurbished_furniture:glow_berry_jam_toast" }, type: "item" }]
+			tasks: [{
+				id: "6FF11124CF33788A"
+				item: { count: 1, id: "refurbished_furniture:glow_berry_jam_toast" }
+				type: "item"
+			}]
 			x: 9.5d
 			y: 1.5d
 		}
 		{
 			id: "7B4EB890866916DE"
-			rewards: [{ id: "D4045E124399DC6D", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "00D0F4F7A5E2BC7E"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "65626ADF1B89381E", item: { count: 1, id: "refurbished_furniture:meatlovers_pizza_slice" }, type: "item" }]
+			tasks: [{
+				id: "65626ADF1B89381E"
+				item: { count: 1, id: "refurbished_furniture:meatlovers_pizza_slice" }
+				type: "item"
+			}]
 			x: 11.0d
 			y: 1.5d
 		}
 		{
-			id: "9CE4090285A076B1"
-			rewards: [{ id: "5F9CB74645B0BE91", type: "xp", xp: 10 }]
+			id: "5DEADADC87FFA911"
+			rewards: [{
+				id: "5F9CB74645B0BE91"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "C4ACE0A664D18DA5", item: { count: 1, id: "refurbished_furniture:sweet_berry_jam_toast" }, type: "item" }]
+			tasks: [{
+				id: "1EE4F492142659FA"
+				item: { count: 1, id: "refurbished_furniture:sweet_berry_jam_toast" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 1.5d
 		}
 		{
-			id: "D7E4599A2D50336D"
-			rewards: [{ id: "A697B41695794FB9", type: "xp", xp: 10 }]
+			id: "56760AEA8BFCC81B"
+			rewards: [{
+				id: "307FA898962512AD"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "065DE011BB6E0499", item: { count: 1, id: "refurbished_furniture:toast" }, type: "item" }]
+			tasks: [{
+				id: "065DE011BB6E0499"
+				item: { count: 1, id: "refurbished_furniture:toast" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: 3.0d
 		}
 		{
 			id: "3AD8BA64EB6BCC02"
-			rewards: [{ id: "E3298E74E5FFCBDA", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "7F410DB89B0FF04C"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "108F162C8888839A", item: { count: 1, id: "refurbished_furniture:vegetable_pizza_slice" }, type: "item" }]
+			tasks: [{
+				id: "108F162C8888839A"
+				item: { count: 1, id: "refurbished_furniture:vegetable_pizza_slice" }
+				type: "item"
+			}]
 			x: 3.5d
 			y: 3.0d
 		}
 		{
-			id: "AD7B283688951C07"
-			rewards: [{ id: "B44C3FBB3E8726E3", type: "xp", xp: 10 }]
+			id: "73A362D550DC6F66"
+			rewards: [{
+				id: "75B6825D03813E44"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "D4C6B8B0EB34C8B7", item: { count: 1, id: "tconstruct:bacon" }, type: "item" }]
+			tasks: [{
+				id: "0CACE8A543358303"
+				item: { count: 1, id: "tconstruct:bacon" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 3.0d
 		}
 		{
 			id: "000ABEAF41BFA849"
-			rewards: [{ id: "C7985033686193C9", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "75B3F0C4AB8D78A0"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "E2A73BA4BB7D3F5F", item: { count: 1, id: "tconstruct:cheese_block" }, type: "item" }]
+			tasks: [{
+				id: "02275A6ABF0C49C9"
+				item: { count: 1, id: "tconstruct:cheese_block" }
+				type: "item"
+			}]
 			x: 6.5d
 			y: 3.0d
 		}
 		{
-			id: "C7B94C32CEB27C2F"
-			rewards: [{ id: "097BA82D0EADDE5C", type: "xp", xp: 10 }]
+			id: "5C82C47C18F4628A"
+			rewards: [{
+				id: "097BA82D0EADDE5C"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "1CB7E82954CBB423", item: { count: 1, id: "tconstruct:cheese_ingot" }, type: "item" }]
+			tasks: [{
+				id: "1CB7E82954CBB423"
+				item: { count: 1, id: "tconstruct:cheese_ingot" }
+				type: "item"
+			}]
 			x: 8.0d
 			y: 3.0d
 		}
 		{
 			id: "778B2865DB7CDC7B"
-			rewards: [{ id: "A2584B25E14DB128", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "3E5E6EF3DFAE0F34"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "403F7C577E23F938", item: { count: 1, id: "tconstruct:earth_slime_bottle" }, type: "item" }]
+			tasks: [{
+				id: "403F7C577E23F938"
+				item: { count: 1, id: "tconstruct:earth_slime_bottle" }
+				type: "item"
+			}]
 			x: 9.5d
 			y: 3.0d
 		}
 		{
 			id: "6898698203CD9408"
-			rewards: [{ id: "413D9956CAE68E2F", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "413D9956CAE68E2F"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "027AD6625FEC72DE", item: { count: 1, id: "tconstruct:ender_slime_bottle" }, type: "item" }]
+			tasks: [{
+				id: "027AD6625FEC72DE"
+				item: { count: 1, id: "tconstruct:ender_slime_bottle" }
+				type: "item"
+			}]
 			x: 11.0d
 			y: 3.0d
 		}
 		{
-			id: "BEC05C7FAC763AA5"
-			rewards: [{ id: "B0F266966F5C5751", type: "xp", xp: 10 }]
+			id: "0A83795C4F89221D"
+			rewards: [{
+				id: "0FCA55271629C441"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "7CFAF7216AC937F8", item: { count: 1, id: "tconstruct:ichor_slime_bottle" }, type: "item" }]
+			tasks: [{
+				id: "7CFAF7216AC937F8"
+				item: { count: 1, id: "tconstruct:ichor_slime_bottle" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 3.0d
 		}
 		{
-			id: "B74C86F9C64172B3"
-			rewards: [{ id: "409762EF04E2EE39", type: "xp", xp: 10 }]
+			id: "3DD48823E12918FA"
+			rewards: [{
+				id: "409762EF04E2EE39"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "A6653F5E2FE9155B", item: { count: 1, id: "tconstruct:jeweled_apple" }, type: "item" }]
+			tasks: [{
+				id: "57C4093042AB0842"
+				item: { count: 1, id: "tconstruct:jeweled_apple" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: 4.5d
 		}
 		{
-			id: "EBB5A54B38A4E390"
-			rewards: [{ id: "2738B5CD2E94BB94", type: "xp", xp: 10 }]
+			id: "03347AA04521E125"
+			rewards: [{
+				id: "2738B5CD2E94BB94"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "2FCA38F2492A0A11", item: { count: 1, id: "tconstruct:meat_soup" }, type: "item" }]
+			tasks: [{
+				id: "2FCA38F2492A0A11"
+				item: { count: 1, id: "tconstruct:meat_soup" }
+				type: "item"
+			}]
 			x: 3.5d
 			y: 4.5d
 		}
 		{
-			id: "E575121D0F01EA6B"
-			rewards: [{ id: "E7EBF3C1E78D75A4", type: "xp", xp: 10 }]
+			id: "01E6F1DB04335521"
+			rewards: [{
+				id: "25BE2EAE70FE6189"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "431EEB669B328D89", item: { count: 1, id: "tconstruct:sky_slime_bottle" }, type: "item" }]
+			tasks: [{
+				id: "431EEB669B328D89"
+				item: { count: 1, id: "tconstruct:sky_slime_bottle" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 4.5d
 		}
 		{
 			id: "020A369459FA1390"
-			rewards: [{ id: "AE3A2623789D3338", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "0CA4B3D33605B963"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "99B4FE494241C2A6", item: { count: 1, id: "tconstruct:venom_bottle" }, type: "item" }]
+			tasks: [{
+				id: "6AA5B998D6DF2997"
+				item: { count: 1, id: "tconstruct:venom_bottle" }
+				type: "item"
+			}]
 			x: 6.5d
 			y: 4.5d
 		}

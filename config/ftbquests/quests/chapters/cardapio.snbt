@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "cardapio"
 	group: ""
-	icon: { count: 1, id: "minecraft:cake" }
+	icon: {
+		id: "minecraft:cake"
+	}
 	id: "23688E9E91CB7746"
 	images: [ ]
 	order_index: 2
@@ -11,368 +13,696 @@
 	quests: [
 		{
 			id: "44FBE6DD65F3EF1D"
-			rewards: [{ id: "16C6F93320196676", type: "xp", xp: 20 }]
+			rewards: [{
+				id: "16C6F93320196676"
+				type: "xp"
+				xp: 20
+			}]
 			shape: "gear"
-			tasks: [{ count: 1L, id: "28A9CFFEE288F8C8", item: { count: 1, id: "minecraft:bread" }, type: "item" }]
+			tasks: [{
+				id: "28A9CFFEE288F8C8"
+				item: { count: 1, id: "minecraft:bread" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["44FBE6DD65F3EF1D"]
 			id: "2F09B6AA17D8F482"
-			rewards: [{ id: "928FB9AB9670EA92", type: "xp", xp: 50 }]
-			tasks: [{ count: 1L, id: "07A9CAE3C5B7A2BE", item: { count: 1, id: "cookingforblockheads:cooking_table" }, type: "item" }]
+			rewards: [{
+				id: "754448700174B1EC"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "07A9CAE3C5B7A2BE"
+				item: { count: 1, id: "cookingforblockheads:cooking_table" }
+				type: "item"
+			}]
 			x: 0.0d
 			y: 2.0d
 		}
 		{
 			id: "0B309D4B5564B74A"
-			rewards: [{ id: "DE13B7A077E73A18", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "6456800BB85E2824"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "9BBB46DDB6831BC2", item: { count: 1, id: "minecraft:apple" }, type: "item" }]
+			tasks: [{
+				id: "04CF7D8D06F2B790"
+				item: { count: 1, id: "minecraft:apple" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
-			id: "EE62F527244B0A19"
-			rewards: [{ id: "AC2DF2FC9BFB981E", type: "xp", xp: 10 }]
+			id: "7C8538663FE490F6"
+			rewards: [{
+				id: "1E3E29CAF1258323"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "6C69EDD6F0E67E0A", item: { count: 1, id: "minecraft:baked_potato" }, type: "item" }]
+			tasks: [{
+				id: "6C69EDD6F0E67E0A"
+				item: { count: 1, id: "minecraft:baked_potato" }
+				type: "item"
+			}]
 			x: 3.5d
 			y: 0.0d
 		}
 		{
-			id: "D534B1F6C58A47F8"
-			rewards: [{ id: "86E5768929880017", type: "xp", xp: 10 }]
+			id: "6579A1AF8632F990"
+			rewards: [{
+				id: "2BF11CEF104B41EF"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "AB79E33A594AF262", item: { count: 1, id: "minecraft:beef" }, type: "item" }]
+			tasks: [{
+				id: "5C8EE0939706E301"
+				item: { count: 1, id: "minecraft:beef" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 0.0d
 		}
 		{
 			id: "659044E2FE129831"
-			rewards: [{ id: "DDED01220725230B", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "438E85C1A3825823"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "16DF8257D24F2FF7", item: { count: 1, id: "minecraft:beetroot" }, type: "item" }]
+			tasks: [{
+				id: "16DF8257D24F2FF7"
+				item: { count: 1, id: "minecraft:beetroot" }
+				type: "item"
+			}]
 			x: 6.5d
 			y: 0.0d
 		}
 		{
 			id: "744DB6DE499ED7FE"
-			rewards: [{ id: "3BE6F26B0A0070CE", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "3BE6F26B0A0070CE"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "0BE343956F8D0472", item: { count: 1, id: "minecraft:beetroot_soup" }, type: "item" }]
+			tasks: [{
+				id: "0BE343956F8D0472"
+				item: { count: 1, id: "minecraft:beetroot_soup" }
+				type: "item"
+			}]
 			x: 8.0d
 			y: 0.0d
 		}
 		{
 			id: "519E9E494DDB62FD"
-			rewards: [{ id: "2D1762D0AF292EC0", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "2D1762D0AF292EC0"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "7445E08F5E601126", item: { count: 1, id: "minecraft:carrot" }, type: "item" }]
+			tasks: [{
+				id: "7445E08F5E601126"
+				item: { count: 1, id: "minecraft:carrot" }
+				type: "item"
+			}]
 			x: 9.5d
 			y: 0.0d
 		}
 		{
-			id: "EA964EF8DE7E0C8C"
-			rewards: [{ id: "45CB2C721FE1A23A", type: "xp", xp: 10 }]
+			id: "0B981F92336BCCB4"
+			rewards: [{
+				id: "45CB2C721FE1A23A"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "6FF400BDB60070D0", item: { count: 1, id: "minecraft:chicken" }, type: "item" }]
+			tasks: [{
+				id: "6FF400BDB60070D0"
+				item: { count: 1, id: "minecraft:chicken" }
+				type: "item"
+			}]
 			x: 11.0d
 			y: 0.0d
 		}
 		{
 			id: "5FDE4ABBD4808F5B"
-			rewards: [{ id: "007AD2E31448038C", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "007AD2E31448038C"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "033AED5362B5084C", item: { count: 1, id: "minecraft:chorus_fruit" }, type: "item" }]
+			tasks: [{
+				id: "033AED5362B5084C"
+				item: { count: 1, id: "minecraft:chorus_fruit" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 0.0d
 		}
 		{
-			id: "D4674CFBA4F04224"
-			rewards: [{ id: "AEA46B89D0584346", type: "xp", xp: 10 }]
+			id: "63BE2E7609D6CAEB"
+			rewards: [{
+				id: "3D002B450345A387"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "997F03B1124CDFB0", item: { count: 1, id: "minecraft:cod" }, type: "item" }]
+			tasks: [{
+				id: "178B5609F3745151"
+				item: { count: 1, id: "minecraft:cod" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: 1.5d
 		}
 		{
-			id: "990E68C705AF8731"
-			rewards: [{ id: "8444A3BE0D1F392D", type: "xp", xp: 10 }]
+			id: "6555D45BEDAAF191"
+			rewards: [{
+				id: "1FC8CCBCD5CD1F24"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "189FFEB514B40834", item: { count: 1, id: "minecraft:cooked_beef" }, type: "item" }]
+			tasks: [{
+				id: "189FFEB514B40834"
+				item: { count: 1, id: "minecraft:cooked_beef" }
+				type: "item"
+			}]
 			x: 3.5d
 			y: 1.5d
 		}
 		{
-			id: "9D293268F0A74D0E"
-			rewards: [{ id: "4B4296234DA9B31A", type: "xp", xp: 10 }]
+			id: "544DA74237DDF45D"
+			rewards: [{
+				id: "4B4296234DA9B31A"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "1F0548F28BF63237", item: { count: 1, id: "minecraft:cooked_chicken" }, type: "item" }]
+			tasks: [{
+				id: "1F0548F28BF63237"
+				item: { count: 1, id: "minecraft:cooked_chicken" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 1.5d
 		}
 		{
 			id: "24392DC808D6FB17"
-			rewards: [{ id: "9B915D2DB5045429", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "438CB2E628E50869"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "512984D474E8F775", item: { count: 1, id: "minecraft:cooked_cod" }, type: "item" }]
+			tasks: [{
+				id: "512984D474E8F775"
+				item: { count: 1, id: "minecraft:cooked_cod" }
+				type: "item"
+			}]
 			x: 6.5d
 			y: 1.5d
 		}
 		{
-			id: "CF5AF64F483F776E"
-			rewards: [{ id: "996C522A37C8E4B7", type: "xp", xp: 10 }]
+			id: "79EE636614624EB0"
+			rewards: [{
+				id: "3B8B4B5C7036B41F"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "24D0E2E2ADA41E2E", item: { count: 1, id: "minecraft:cooked_mutton" }, type: "item" }]
+			tasks: [{
+				id: "24D0E2E2ADA41E2E"
+				item: { count: 1, id: "minecraft:cooked_mutton" }
+				type: "item"
+			}]
 			x: 8.0d
 			y: 1.5d
 		}
 		{
 			id: "7E1985DA286E843A"
-			rewards: [{ id: "8656227C07918E79", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "4B1E55CE546AA6EE"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "A48BE773BDE68F25", item: { count: 1, id: "minecraft:cooked_porkchop" }, type: "item" }]
+			tasks: [{
+				id: "6D4629B87B6BC04C"
+				item: { count: 1, id: "minecraft:cooked_porkchop" }
+				type: "item"
+			}]
 			x: 9.5d
 			y: 1.5d
 		}
 		{
 			id: "0F67C36DE75B64E5"
-			rewards: [{ id: "763688574E8EFEFF", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "763688574E8EFEFF"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "762DC9E8F361ECFB", item: { count: 1, id: "minecraft:cooked_rabbit" }, type: "item" }]
+			tasks: [{
+				id: "762DC9E8F361ECFB"
+				item: { count: 1, id: "minecraft:cooked_rabbit" }
+				type: "item"
+			}]
 			x: 11.0d
 			y: 1.5d
 		}
 		{
-			id: "D8350415FC0CAC10"
-			rewards: [{ id: "FBE824EBB6ED534D", type: "xp", xp: 10 }]
+			id: "5D35DD9C3634ABCF"
+			rewards: [{
+				id: "662A596FB19FC401"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "3CD02EE8CD8EA2CF", item: { count: 1, id: "minecraft:cooked_salmon" }, type: "item" }]
+			tasks: [{
+				id: "3CD02EE8CD8EA2CF"
+				item: { count: 1, id: "minecraft:cooked_salmon" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 1.5d
 		}
 		{
-			id: "F7377AA7A58F37DC"
-			rewards: [{ id: "C62B91EBE0694074", type: "xp", xp: 10 }]
+			id: "396A40D3AFE9349C"
+			rewards: [{
+				id: "44DB0A9629274301"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "CDE103BF7F19D747", item: { count: 1, id: "minecraft:cookie" }, type: "item" }]
+			tasks: [{
+				id: "1B01AD42BD32E9FA"
+				item: { count: 1, id: "minecraft:cookie" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: 3.0d
 		}
 		{
 			id: "2D21C728FA2CC3B2"
-			rewards: [{ id: "D6744AB0327A73CB", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "62394099012EEB26"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "64566A796A99A34B", item: { count: 1, id: "minecraft:dried_kelp" }, type: "item" }]
+			tasks: [{
+				id: "64566A796A99A34B"
+				item: { count: 1, id: "minecraft:dried_kelp" }
+				type: "item"
+			}]
 			x: 3.5d
 			y: 3.0d
 		}
 		{
-			id: "FEA897C9BB0772F3"
-			rewards: [{ id: "FF926057E0658BB2", type: "xp", xp: 10 }]
+			id: "2DD697707190D856"
+			rewards: [{
+				id: "101DFD1FB73A4969"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "C8275C5D42830BB4", item: { count: 1, id: "minecraft:enchanted_golden_apple" }, type: "item" }]
+			tasks: [{
+				id: "34E2E7D870C754F1"
+				item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 3.0d
 		}
 		{
-			id: "97A47AA8F2A1DCA6"
-			rewards: [{ id: "704578012DD24429", type: "xp", xp: 10 }]
+			id: "7699317C8873BA9C"
+			rewards: [{
+				id: "704578012DD24429"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "B29A1BAAC1D803EE", item: { count: 1, id: "minecraft:glow_berries" }, type: "item" }]
+			tasks: [{
+				id: "2647E682CA9D079E"
+				item: { count: 1, id: "minecraft:glow_berries" }
+				type: "item"
+			}]
 			x: 6.5d
 			y: 3.0d
 		}
 		{
-			id: "80CB8AE7BD8ABBC8"
-			rewards: [{ id: "59D783FA91FEAC29", type: "xp", xp: 10 }]
+			id: "5D0507641368772C"
+			rewards: [{
+				id: "59D783FA91FEAC29"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "D41A922FC9FB683C", item: { count: 1, id: "minecraft:golden_apple" }, type: "item" }]
+			tasks: [{
+				id: "3047224A29C1FF5D"
+				item: { count: 1, id: "minecraft:golden_apple" }
+				type: "item"
+			}]
 			x: 8.0d
 			y: 3.0d
 		}
 		{
-			id: "ECF46061C2429B50"
-			rewards: [{ id: "0FB3E0E6C225C0C8", type: "xp", xp: 10 }]
+			id: "3A45A045DA851AA5"
+			rewards: [{
+				id: "0FB3E0E6C225C0C8"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "47CCF6E112DD381D", item: { count: 1, id: "minecraft:golden_carrot" }, type: "item" }]
+			tasks: [{
+				id: "47CCF6E112DD381D"
+				item: { count: 1, id: "minecraft:golden_carrot" }
+				type: "item"
+			}]
 			x: 9.5d
 			y: 3.0d
 		}
 		{
 			id: "3D3C965E85CB5818"
-			rewards: [{ id: "144EA100D1FE0F33", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "144EA100D1FE0F33"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "0B400AC566AE75CB", item: { count: 1, id: "minecraft:honey_bottle" }, type: "item" }]
+			tasks: [{
+				id: "0B400AC566AE75CB"
+				item: { count: 1, id: "minecraft:honey_bottle" }
+				type: "item"
+			}]
 			x: 11.0d
 			y: 3.0d
 		}
 		{
 			id: "63DE7FE6451BF42D"
-			rewards: [{ id: "F691A8507D41DED3", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "5F278580AD9FF678"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "AE02F25C6C1A28CC", item: { count: 1, id: "minecraft:melon_slice" }, type: "item" }]
+			tasks: [{
+				id: "03D28571C681091C"
+				item: { count: 1, id: "minecraft:melon_slice" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 3.0d
 		}
 		{
 			id: "20627B8D4897B2C3"
-			rewards: [{ id: "0748F3264E53F811", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "0748F3264E53F811"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "43EC8D5C944C3A11", item: { count: 1, id: "minecraft:mushroom_stew" }, type: "item" }]
+			tasks: [{
+				id: "43EC8D5C944C3A11"
+				item: { count: 1, id: "minecraft:mushroom_stew" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: 4.5d
 		}
 		{
-			id: "B8360A43F5B17D23"
-			rewards: [{ id: "24B3BB86602516AC", type: "xp", xp: 10 }]
+			id: "3CA09C38745D67DC"
+			rewards: [{
+				id: "24B3BB86602516AC"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "B79F29F085FAE78E", item: { count: 1, id: "minecraft:mutton" }, type: "item" }]
+			tasks: [{
+				id: "5A604EE0E56682C7"
+				item: { count: 1, id: "minecraft:mutton" }
+				type: "item"
+			}]
 			x: 3.5d
 			y: 4.5d
 		}
 		{
-			id: "DE07B5A8FD48826A"
-			rewards: [{ id: "90EC6C8B900C1A2A", type: "xp", xp: 10 }]
+			id: "5D2C8AEF24509516"
+			rewards: [{
+				id: "57CC080FE5196994"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "7707D3F7D2ECBD2A", item: { count: 1, id: "minecraft:poisonous_potato" }, type: "item" }]
+			tasks: [{
+				id: "7707D3F7D2ECBD2A"
+				item: { count: 1, id: "minecraft:poisonous_potato" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 4.5d
 		}
 		{
-			id: "D2CA4EEAA63E49F4"
-			rewards: [{ id: "AB1D73C6EFCC5D54", type: "xp", xp: 10 }]
+			id: "2EA8F86C3198DA55"
+			rewards: [{
+				id: "540AB4BA4982E081"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "11BC98564023A6CD", item: { count: 1, id: "minecraft:porkchop" }, type: "item" }]
+			tasks: [{
+				id: "11BC98564023A6CD"
+				item: { count: 1, id: "minecraft:porkchop" }
+				type: "item"
+			}]
 			x: 6.5d
 			y: 4.5d
 		}
 		{
 			id: "7D324759481D800F"
-			rewards: [{ id: "54326D6BCEFF3F0D", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "54326D6BCEFF3F0D"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "130128A8E45B6C24", item: { count: 1, id: "minecraft:potato" }, type: "item" }]
+			tasks: [{
+				id: "130128A8E45B6C24"
+				item: { count: 1, id: "minecraft:potato" }
+				type: "item"
+			}]
 			x: 8.0d
 			y: 4.5d
 		}
 		{
 			id: "35E27D1E0E5D4F0D"
-			rewards: [{ id: "5D1D71E4E07540F7", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "5D1D71E4E07540F7"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "50B170C06AEF97AA", item: { count: 1, id: "minecraft:pufferfish" }, type: "item" }]
+			tasks: [{
+				id: "50B170C06AEF97AA"
+				item: { count: 1, id: "minecraft:pufferfish" }
+				type: "item"
+			}]
 			x: 9.5d
 			y: 4.5d
 		}
 		{
 			id: "5E2756BB1D9B2D06"
-			rewards: [{ id: "8121B5AF42E42D6A", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "2089EC4147790789"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "4558D01089776E12", item: { count: 1, id: "minecraft:pumpkin_pie" }, type: "item" }]
+			tasks: [{
+				id: "4558D01089776E12"
+				item: { count: 1, id: "minecraft:pumpkin_pie" }
+				type: "item"
+			}]
 			x: 11.0d
 			y: 4.5d
 		}
 		{
 			id: "0190356EB0C2BECC"
-			rewards: [{ id: "A0F98F5BCAE3F37B", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "07CE25B314CC02B6"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "4AC63EE6D60E08CB", item: { count: 1, id: "minecraft:rabbit" }, type: "item" }]
+			tasks: [{
+				id: "4AC63EE6D60E08CB"
+				item: { count: 1, id: "minecraft:rabbit" }
+				type: "item"
+			}]
 			x: 12.5d
 			y: 4.5d
 		}
 		{
-			id: "B5BF133F6E0DFC64"
-			rewards: [{ id: "60835138B1380470", type: "xp", xp: 10 }]
+			id: "7C8EE589267A021D"
+			rewards: [{
+				id: "60835138B1380470"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "4F729542A2D6759B", item: { count: 1, id: "minecraft:rabbit_stew" }, type: "item" }]
+			tasks: [{
+				id: "4F729542A2D6759B"
+				item: { count: 1, id: "minecraft:rabbit_stew" }
+				type: "item"
+			}]
 			x: 2.0d
 			y: 6.0d
 		}
 		{
-			id: "EEFB90CF737EF75E"
-			rewards: [{ id: "FC277449DCC4C2FE", type: "xp", xp: 10 }]
+			id: "57144B32DB475EA3"
+			rewards: [{
+				id: "3B80C5AD9040F5F9"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "A25468E825E28864", item: { count: 1, id: "minecraft:rotten_flesh" }, type: "item" }]
+			tasks: [{
+				id: "3233F989C56FA888"
+				item: { count: 1, id: "minecraft:rotten_flesh" }
+				type: "item"
+			}]
 			x: 3.5d
 			y: 6.0d
 		}
 		{
-			id: "80292A9F388FBB84"
-			rewards: [{ id: "244579DB99FC72B8", type: "xp", xp: 10 }]
+			id: "601ABB6842AF0172"
+			rewards: [{
+				id: "244579DB99FC72B8"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "7DE4C0D6BA84F048", item: { count: 1, id: "minecraft:salmon" }, type: "item" }]
+			tasks: [{
+				id: "7DE4C0D6BA84F048"
+				item: { count: 1, id: "minecraft:salmon" }
+				type: "item"
+			}]
 			x: 5.0d
 			y: 6.0d
 		}
 		{
 			id: "18FB1B0FE928713B"
-			rewards: [{ id: "C8604342F5D02B1B", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "1B5E108FECD91DDF"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "3976D664BA8D3EB8", item: { count: 1, id: "minecraft:spider_eye" }, type: "item" }]
+			tasks: [{
+				id: "3976D664BA8D3EB8"
+				item: { count: 1, id: "minecraft:spider_eye" }
+				type: "item"
+			}]
 			x: 6.5d
 			y: 6.0d
 		}
 		{
-			id: "AFF98AE46EEFD386"
-			rewards: [{ id: "29371B4CC00526BF", type: "xp", xp: 10 }]
+			id: "5C5019639A4F6235"
+			rewards: [{
+				id: "29371B4CC00526BF"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "BA828908B62C9304", item: { count: 1, id: "minecraft:suspicious_stew" }, type: "item" }]
+			tasks: [{
+				id: "1547B469470CD7DE"
+				item: { count: 1, id: "minecraft:suspicious_stew" }
+				type: "item"
+			}]
 			x: 8.0d
 			y: 6.0d
 		}
 		{
 			id: "01F828E821A69AC3"
-			rewards: [{ id: "6CB28F4142D6DDAC", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "6CB28F4142D6DDAC"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "A5037BA023F8D312", item: { count: 1, id: "minecraft:sweet_berries" }, type: "item" }]
+			tasks: [{
+				id: "3972225235D4D482"
+				item: { count: 1, id: "minecraft:sweet_berries" }
+				type: "item"
+			}]
 			x: 9.5d
 			y: 6.0d
 		}
 		{
 			id: "6CF2CFA3EC88879D"
-			rewards: [{ id: "83EC3F3EB2FD8669", type: "xp", xp: 10 }]
+			rewards: [{
+				id: "678D0737A3184BF7"
+				type: "xp"
+				xp: 10
+			}]
 			shape: "circle"
 			size: 0.8d
-			tasks: [{ count: 1L, id: "B5F4B8E92F009F8F", item: { count: 1, id: "minecraft:tropical_fish" }, type: "item" }]
+			tasks: [{
+				id: "442F29407CCD27CE"
+				item: { count: 1, id: "minecraft:tropical_fish" }
+				type: "item"
+			}]
 			x: 11.0d
 			y: 6.0d
 		}

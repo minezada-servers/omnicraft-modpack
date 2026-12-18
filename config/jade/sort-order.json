@@ -48,6 +48,8 @@
   "jade_access:sign": null,
   "jadebotanypotprogress:botany_pot_data": null,
   "jadebotanypotprogress:botany_pot_tooltip": null,
+  "lightmanscurrency:model_variant": null,
+  "lightmanscurrency:paygate": null,
   "mekanism:data_provider": null,
   "mekanism:entity_data_provider": null,
   "mekanism:remove_builtin": null,

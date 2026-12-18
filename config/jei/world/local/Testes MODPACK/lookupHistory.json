@@ -1,5 +1,6 @@
 [
   {"version":1},
+  {"ingredient":{"id":"scc:gravity_gauntlet","components":"{\"scc:stellar_energy\":250000}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"animusnv:sigil_monk"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"scc:stellar_blade","components":"{\"minecraft:attribute_modifiers\":{modifiers:[{amount:30.0d,id:\"minecraft:base_attack_damage\",operation:\"add_value\",slot:\"mainhand\",type:\"minecraft:generic.attack_damage\"},{amount:-2.4d,id:\"minecraft:base_attack_speed\",operation:\"add_value\",slot:\"mainhand\",type:\"minecraft:generic.attack_speed\"}]},\"scc:stellar_energy\":0,\"scc:stellar_tier\":5}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
   {"ingredient":{"id":"scc:stellar_blade","components":"{\"minecraft:attribute_modifiers\":{modifiers:[{amount:22.0d,id:\"minecraft:base_attack_damage\",operation:\"add_value\",slot:\"mainhand\",type:\"minecraft:generic.attack_damage\"},{amount:-2.4d,id:\"minecraft:base_attack_speed\",operation:\"add_value\",slot:\"mainhand\",type:\"minecraft:generic.attack_speed\"}]},\"minecraft:enchantments\":{levels:{\"minecraft:bane_of_arthropods\":5}},\"minecraft:repair_cost\":1,\"scc:stellar_energy\":4000000,\"scc:stellar_tier\":4}"},"type":"item_stack","bookmarkType":"INGREDIENT"},
