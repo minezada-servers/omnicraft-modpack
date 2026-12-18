@@ -1,0 +1,73 @@
+# Sempre que o modpack mudar na branch main, atualiza o servidor na LuraHost:
+# avisa no chat, desliga, troca só os mods/configs que mudaram e liga de novo.
+# O mundo nunca é tocado. Precisa dos segredos LURA_PAINEL_URL, LURA_API_KEY e
+# LURA_SERVIDOR_ID (Settings > Secrets and variables > Actions); sem eles, não faz nada.
+name: Atualizar servidor (LuraHost)
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'mods/**'
+      - 'config/**'
+      - 'kubejs/**'
+      - 'defaultconfigs/**'
+      - 'servidor/**'
+  workflow_dispatch:
+    inputs:
+      aviso:
+        description: 'Segundos de aviso no chat antes de reiniciar'
+        default: '60'
+      simular:
+        description: 'Só mostrar o que mudaria (não mexe no servidor)'
+        type: boolean
+        default: false
+      forcar:
+        description: 'Reenviar todos os mods e configs'
+        type: boolean
+        default: false
+      ligar:
+        description: 'Ligar o servidor no fim mesmo se estava desligado'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: atualizar-servidor
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      LURA_PAINEL_URL: ${{ secrets.LURA_PAINEL_URL }}
+      LURA_API_KEY: ${{ secrets.LURA_API_KEY }}
+      LURA_SERVIDOR_ID: ${{ secrets.LURA_SERVIDOR_ID }}
+    steps:
+      - name: Conferir segredos
+        id: segredos
+        run: |
+          if [ -z "$LURA_PAINEL_URL" ] || [ -z "$LURA_API_KEY" ] || [ -z "$LURA_SERVIDOR_ID" ]; then
+            echo "::warning::Segredos da LuraHost não configurados; servidor não foi atualizado."
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/checkout@v4
+        if: steps.segredos.outputs.ok == 'true'
+      - name: Atualizar o servidor
+        if: steps.segredos.outputs.ok == 'true'
+        env:
+          AVISO: ${{ inputs.aviso || '60' }}
+          SIMULAR: ${{ inputs.simular }}
+          FORCAR: ${{ inputs.forcar }}
+          LIGAR: ${{ inputs.ligar }}
+        run: |
+          case "$AVISO" in ''|*[!0-9]*) AVISO=60;; esac
+          ARGS="--aviso $AVISO"
+          [ "$SIMULAR" = "true" ] && ARGS="$ARGS --simular"
+          [ "$FORCAR" = "true" ] && ARGS="$ARGS --forcar"
+          [ "$LIGAR" = "true" ] && ARGS="$ARGS --ligar"
+          python3 servidor/sincronizar.py --pack . $ARGS
