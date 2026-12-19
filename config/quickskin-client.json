@@ -40,19 +40,21 @@
   "enablePlayerOwnSkinSystem": true,
   "activeSkinHash": "sha256-143b7f60455c40c3eb31e44618a21caa09ef2804722bfe3cb328b60437c0ebdf",
   "activeCpmModelHash": "",
-  "pendingCpmSkinModeReset": false,
+  "pendingCpmSkinModeReset": true,
   "activeModelType": "auto",
-  "activeCapeHash": "",
+  "activeCapeHash": "known:__NONE__",
   "activeElytraId": "",
   "playerOwnSkinHash": "sha256-143b7f60455c40c3eb31e44618a21caa09ef2804722bfe3cb328b60437c0ebdf",
   "playerOwnSkinHidden": false,
-  "capesFollowSkins": false,
+  "capesFollowSkins": true,
   "sharedLibraryPreferencesMerged": true,
   "playerOwnSkinTexture": "https://textures.minecraft.net/texture/143b7f60455c40c3eb31e44618a21caa09ef2804722bfe3cb328b60437c0ebdf",
   "playerOwnSkinAccount": "d0b4e506-aca0-4c04-b4c3-76cb460e427f:itz_Stallum",
   "accountSkins": {
-    "skins": {},
-    "migrated": false
+    "skins": {
+      "d0b4e506-aca0-4c04-b4c3-76cb460e427f:itz_Stallum": "sha256-143b7f60455c40c3eb31e44618a21caa09ef2804722bfe3cb328b60437c0ebdf"
+    },
+    "migrated": true
   },
   "accountNicknames": {
     "nicknames": {}

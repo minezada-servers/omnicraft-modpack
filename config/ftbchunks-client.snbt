@@ -138,51 +138,51 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:zombie": true
-			"ars_nouveau:drygmy": true
-			"minecraft:sheep": true
-			"minecraft:cave_spider": true
+			"ars_nouveau:whirlisprig": true
+			"minecraft:armadillo": true
+			"minecraft:bat": true
 			"iceandfire:hippogryph": true
-			"minecraft:zombie_villager": true
+			"minecraft:spider": true
+			"crittersandcompanions:koi_fish": true
+			"minecraft:donkey": true
+			"minecraft:horse": true
 			"minecraft:drowned": true
 			"minecraft:creeper": true
-			"irons_spellbooks:necromancer": true
-			"minecraft:donkey": true
-			"minecraft:villager": true
-			"minecraft:skeleton": true
-			"minecraft:axolotl": true
-			"mekanismadditions:baby_creeper": true
-			"minecraft:pig": true
-			"minecraft:spider": true
-			"minecraft:chicken": true
-			"minecraft:horse": true
-			"minecraft:salmon": false
-			"crittersandcompanions:koi_fish": true
-			"crittersandcompanions:ferret": true
-			"minecraft:cat": true
-			"ars_nouveau:gift_starby": true
-			"minecraft:bee": true
 			"minecraft:squid": true
-			"minecraft:slime": true
-			"minecraft:tropical_fish": false
-			"minecraft:witch": true
-			"minecraft:armadillo": true
-			"ars_nouveau:starbuncle": true
 			"minecraft:iron_golem": true
-			"ars_nouveau:whirlisprig": true
-			"crittersandcompanions:snail": true
+			"ars_nouveau:gift_starby": true
+			"minecraft:axolotl": true
+			"ars_nouveau:starbuncle": true
+			"minecraft:parrot": true
+			"minecraft:tropical_fish": false
+			"minecraft:zombie": true
+			"minecraft:slime": true
+			"ars_nouveau:drygmy": true
+			"minecraft:cat": true
 			"iceandfire:lightning_dragon": true
+			"irons_spellbooks:necromancer": true
+			"minecraft:rabbit": true
+			"minecraft:skeleton": true
 			"minecraft:glow_squid": true
-			"minecraft:cow": true
+			"minecraft:cave_spider": true
+			"minecraft:witch": true
+			"crittersandcompanions:dragonfly": true
+			"iceandfire:fire_dragon": true
+			"minecraft:pig": true
 			"minecraft:wolf": true
 			"tconstruct:terracube": true
-			"minecraft:bat": true
-			"iceandfire:fire_dragon": true
-			"crittersandcompanions:dragonfly": true
 			"mekanismadditions:baby_skeleton": true
+			"crittersandcompanions:ferret": true
+			"minecraft:zombie_villager": true
+			"minecraft:salmon": false
+			"minecraft:bee": true
+			"crittersandcompanions:snail": true
+			"minecraft:sheep": true
+			"minecraft:chicken": true
+			"minecraft:villager": true
 			"minecraft:enderman": true
-			"minecraft:parrot": true
-			"minecraft:rabbit": true
+			"minecraft:cow": true
+			"mekanismadditions:baby_creeper": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)
