@@ -1,0 +1,4 @@
+{
+  // If set to false, particles will be disabled. [default: true]
+  "enableParticles": true
+}

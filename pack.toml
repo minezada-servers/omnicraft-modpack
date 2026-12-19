@@ -1,0 +1,12 @@
+name = "OmniCraft"
+version = "2026.12.19-1425"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "58f3d1cd1c38771636b59ad44a375d4fb5ccb126699acede73771dff83c3f4d6"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

@@ -1,0 +1,17 @@
+#Bônus de boas-vindas (em reais) depositado uma única vez para cada jogador novo. 0 = desligado (padrão: no OmniCraft o dinheiro só vem das quests de Economia).
+# Default: 0.0
+# Range: 0.0 ~ 1000000.0
+saldo_inicial = 100.0
+#Valor máximo (em reais) de um único PIX.
+# Default: 100000.0
+# Range: 0.05 ~ 1.0E9
+pix_maximo = 100000.0
+#Preço (em reais) para emitir um cartão pelo app do banco. 0 = grátis.
+# Default: 0.0
+# Range: 0.0 ~ 1000000.0
+taxa_cartao = 0.0
+#Se true, ter o cartão no inventário paga automaticamente nas máquinas do Lightman's Currency
+#quando o dinheiro vivo não for suficiente (primeiro usa o dinheiro vivo, depois o cartão).
+pagamento_por_aproximacao = true
+#Se true, PIX e o app do banco só funcionam com o celular (MinePhone) no inventário ou no slot.
+exigir_celular = true

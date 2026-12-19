@@ -1,0 +1,101 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "classicos"
+	group: ""
+	icon: {
+		id: "minecraft:dragon_head"
+	}
+	id: "07879FEA878CFC4F"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			id: "0524956340E653C0"
+			shape: "gear"
+			tasks: [{
+				id: "242EC0C8600F05A3"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0524956340E653C0"]
+			id: "5125C93ADA88BEDD"
+			rewards: [{
+				id: "4C0551B346BA9077"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "minecraft:elder_guardian"
+				id: "2099952FAFFE8C47"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0524956340E653C0"]
+			id: "0311C10BFE90683B"
+			rewards: [{
+				id: "67B5B4834FA2AA22"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "07940838FD835921"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0524956340E653C0"]
+			id: "30C26B3EEDD6F3BE"
+			rewards: [{
+				id: "261B2503F995DEBD"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "133E388EA7A65A79"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0524956340E653C0"]
+			id: "77CAAEAE891B76C7"
+			rewards: [{
+				id: "2448678371A1A4F5"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "2ABDF48BB779BBED"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

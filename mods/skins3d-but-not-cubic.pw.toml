@@ -1,0 +1,13 @@
+name = "Skins3D but not cubic"
+filename = "skins3d-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/AKaIjIT0/versions/5OiXSkKE/skins3d-1.0.1.jar"
+hash-format = "sha512"
+hash = "fde73afbadb406389406baa828bf0cc4c0ac22409bdaf34a9bdfd6153e6f21a64abddc26109c6a574a0f7cc8bb383149404aaeb5c432059d6f50ce2e6de6af99"
+
+[update]
+[update.modrinth]
+mod-id = "AKaIjIT0"
+version = "5OiXSkKE"

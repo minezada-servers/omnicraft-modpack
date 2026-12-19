@@ -1,0 +1,706 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cardapio_magia"
+	group: ""
+	icon: {
+		id: "minecraft:golden_apple"
+	}
+	id: "5FA15D5C3CC83BE5"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["44FBE6DD65F3EF1D"]
+			id: "756A684D1A2838F8"
+			shape: "gear"
+			tasks: [{
+				id: "1407C28B820468AF"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "16DB72337042DF44"
+			rewards: [{
+				id: "60F4D5D214DD47E8"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "4A5476CF21EF83D1"
+				item: { count: 1, id: "animusnv:blood_apple" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "64278227DAF9DA85"
+			rewards: [{
+				id: "0441A3ADA11E491E"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "072890EA3CF33BAB"
+				item: { count: 1, id: "ars_elemental:flashpine_pod" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			id: "7833CB45AC7BC8F4"
+			rewards: [{
+				id: "2C5E47F75919DC20"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "6365E1181CFD9AC8"
+				item: { count: 1, id: "ars_nouveau:bastion_pod" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			id: "7EE8B24B5BF00AC6"
+			rewards: [{
+				id: "0C865EA2B75B7F5B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "70A51D6ADB9FD8E9"
+				item: { count: 1, id: "ars_nouveau:bombegranate_pod" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			id: "174BB069886D8D36"
+			rewards: [{
+				id: "76DD61E235B719EB"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "7592809299E49F4C"
+				item: { count: 1, id: "ars_nouveau:frostaya_pod" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "528FBC50FADD2B60"
+			rewards: [{
+				id: "6EFB0ACB5BACB310"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "6C14F08BC22B8FB3"
+				item: { count: 1, id: "ars_nouveau:mendosteen_pod" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			id: "301E94FE8FE9E153"
+			rewards: [{
+				id: "1E774393C3C569AD"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "710C42D5027B7512"
+				item: { count: 1, id: "ars_nouveau:source_berry_pie" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			id: "3C837D275C8E8536"
+			rewards: [{
+				id: "52C1F8BBB1C4745F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "2432C9C8BF8B1F62"
+				item: { count: 1, id: "ars_nouveau:source_berry_roll" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			id: "7DC4EBD42BC93096"
+			rewards: [{
+				id: "2E2E3A28F15F5B67"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "1E610E285636E0EA"
+				item: { count: 1, id: "ars_nouveau:sourceberry_bush" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			id: "40FF21E9BA9FB1CE"
+			rewards: [{
+				id: "33B12533ED634631"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "69CCD480570F3CAD"
+				item: { count: 1, id: "excessive_utilities:magical_apple" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			id: "767B5A006BBB92BB"
+			rewards: [{
+				id: "500DB2DE0DB69383"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "381370253587CBFF"
+				item: { count: 1, id: "hexerei:belladonna_berries" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			id: "1F1298EAB82A2D16"
+			rewards: [{
+				id: "64E559BEAD5AD557"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "3C4E79DFAC62C26B"
+				item: { count: 1, id: "hexerei:blood_bottle" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			id: "057F9A25367A7DA3"
+			rewards: [{
+				id: "62421E8D2848A918"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "66CF89E282A76077"
+				item: { count: 1, id: "hexerei:lava_bottle" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			id: "4A2FB4D39C489CB7"
+			rewards: [{
+				id: "510536EE19ECEFEB"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "6532FAC1E93B39EB"
+				item: { count: 1, id: "hexerei:milk_bottle" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.5d
+		}
+		{
+			id: "4008E46CF5189D17"
+			rewards: [{
+				id: "3267B0A21A59A8C5"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "7CF7023D4CC77A8D"
+				item: { count: 1, id: "hexerei:packing_peanut" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			id: "28846AD737D339D2"
+			rewards: [{
+				id: "2B4AC6E3784F5AE6"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "43B1A901231D62F9"
+				item: { count: 1, id: "hexerei:quicksilver_bottle" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 1.5d
+		}
+		{
+			id: "7C90687AC00841E6"
+			rewards: [{
+				id: "19DA0D6F332A557B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "76FDE8A8AAF4DB42"
+				item: { count: 1, id: "hexerei:seed_mixture" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			id: "5A4690B59CCD561B"
+			rewards: [{
+				id: "656FC19C185DDA0D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "60DF86E8B127157B"
+				item: { count: 1, id: "hexerei:tallow_bottle" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			id: "7058F1377CD73ED0"
+			rewards: [{
+				id: "646730089915B2B0"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "0168F395F3F699BC"
+				item: { count: 1, id: "hexerei:tallow_impurity" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			id: "0E791FF025EE82C7"
+			rewards: [{
+				id: "381421441AAF3A7B"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "3B523AF9111DA3B3"
+				item: { count: 1, id: "malum:concentrated_gluttony" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			id: "2F7E25C1F7350B42"
+			rewards: [{
+				id: "3DEDCDFF243D4845"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "0E8A1DF8C3C51F18"
+				item: { count: 1, id: "malum:cursed_sap" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			id: "778DC089C7E56EF3"
+			rewards: [{
+				id: "47B02F7F56A7B92A"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "789F0B3C094FFC16"
+				item: { count: 1, id: "malum:refined_brilliance" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 3.0d
+		}
+		{
+			id: "22BCDE4B1CF401F6"
+			rewards: [{
+				id: "626F2AE291D9372D"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "2F4086F899E90208"
+				item: { count: 1, id: "malum:rotting_essence" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 3.0d
+		}
+		{
+			id: "59D5D31722389B33"
+			rewards: [{
+				id: "13622328FD75A6EF"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "46258908E37F113E"
+				item: { count: 1, id: "malum:runic_sap" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 3.0d
+		}
+		{
+			id: "4D015CEB4657B567"
+			rewards: [{
+				id: "6F6C0070AE336527"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "719EAC148B212D7C"
+				item: { count: 1, id: "mysticalagradditions:imperium_apple" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			id: "600CD495FEB5FAC4"
+			rewards: [{
+				id: "282654DBEF974091"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "2CF322300C3BEA86"
+				item: { count: 1, id: "mysticalagradditions:inferium_apple" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			id: "45D8B58F5431C88C"
+			rewards: [{
+				id: "55D23800F7E6CB99"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "3BB57A352A2CF4D6"
+				item: { count: 1, id: "mysticalagradditions:insanium_apple" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			id: "2C42038A1272201A"
+			rewards: [{
+				id: "7494E3E994A4DF9E"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "7F4BF2B9B7F0F303"
+				item: { count: 1, id: "mysticalagradditions:prudentium_apple" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			id: "020A8783DE0A1B1D"
+			rewards: [{
+				id: "52D0F213E0E3D956"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "7720EC1C9C97F06F"
+				item: { count: 1, id: "mysticalagradditions:supremium_apple" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			id: "4A50750496399D33"
+			rewards: [{
+				id: "5A5B57A5A8DAA260"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "42B3CF76AB4C7D78"
+				item: { count: 1, id: "mysticalagradditions:tertium_apple" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			id: "0F78F29D2CAC91D6"
+			rewards: [{
+				id: "273725537278163E"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "2D735AC6BF86336D"
+				item: { count: 1, id: "neovitae:bottled_spite" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 4.5d
+		}
+		{
+			id: "0F3AE19A5AD0F4CF"
+			rewards: [{
+				id: "76D14CDEF3E1C543"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "5FD47E740AFB5023"
+				item: { count: 1, id: "neovitae:tainted_flesh" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 4.5d
+		}
+		{
+			id: "18BFEFEB21E2F11B"
+			rewards: [{
+				id: "19035FCA42D56972"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "5723C8111AD9684B"
+				item: { count: 1, id: "neovitae:vitae_morsel" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 6.0d
+		}
+		{
+			id: "0A858393A91E8179"
+			rewards: [{
+				id: "26499AC64AC4EE8C"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "4266E131F5BD0535"
+				item: { count: 1, id: "occultism:beaver_nugget" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			id: "18D62FCFAC2F37B4"
+			rewards: [{
+				id: "5D1EBEC2F11EE07F"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "39B1CFD9138A18E0"
+				item: { count: 1, id: "occultism:cursed_honey" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 6.0d
+		}
+		{
+			id: "58FA25DAA2541793"
+			rewards: [{
+				id: "1306DB576BA37991"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "6A704D29BE4DC03C"
+				item: { count: 1, id: "occultism:datura" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 6.0d
+		}
+		{
+			id: "2DB7BAFBE68419AD"
+			rewards: [{
+				id: "0440D332BE31E982"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "4A6A86C611DC8CA7"
+				item: { count: 1, id: "occultism:demonic_meat" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			id: "5EC42EE3923A54A7"
+			rewards: [{
+				id: "18FFCEA17827535A"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "185729A5F37E837F"
+				item: { count: 1, id: "occultism:demons_dream_essence" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 6.0d
+		}
+		{
+			id: "0B87A04148C48451"
+			rewards: [{
+				id: "603EA07501BBABEC"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "0E113630BE96447E"
+				item: { count: 1, id: "occultism:otherworld_essence" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 6.0d
+		}
+		{
+			id: "3E668FA49FF91D07"
+			rewards: [{
+				id: "368A6A97354D0C75"
+				type: "xp"
+				xp: 10
+			}]
+			shape: "circle"
+			size: 0.8d
+			tasks: [{
+				id: "60D88F6034671C0B"
+				item: { count: 1, id: "occultism:sweet_honey_heart" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 6.0d
+		}
+	]
+}
