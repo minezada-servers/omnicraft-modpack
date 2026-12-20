@@ -1,18 +1,18 @@
-filename = 'collective-1.21.1-8.88.jar'
+filename = 'collective-1.21.1-9.5.jar'
 name = 'Collective'
 side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
 x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.21.1-8.88-fabric+forge+neo'
+x-prismlauncher-version-number = '1.21.1-9.5-fabric+forge+neo'
 
 [download]
-hash = '8be9df9717972973dbb1e70701b747067ca028094050f756c749d86f6da2f4befbb0dbdd8d3cfc6699d7f4a35f4018fcc03e9f7b571cb9e6196baf4d6f88fefa'
+hash = '9a0f20b4fe7b6f6987a305e3affdd0869c164a70b347149c7d67f33aae399359d6a13a1ff450f9d43a469780143f1c88007e8d277e9d1a3b2f4ec7ee5cbf4552'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/e0M1UDsY/versions/MOZ0Ulou/collective-1.21.1-8.88.jar'
+url = 'https://cdn.modrinth.com/data/e0M1UDsY/versions/mxarh29p/collective-1.21.1-9.5.jar'
 
 [update.modrinth]
 mod-id = 'e0M1UDsY'
-version = 'MOZ0Ulou'
+version = 'mxarh29p'
