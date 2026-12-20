@@ -138,51 +138,51 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
-			"minecraft:cow": true
-			"minecraft:bat": true
-			"crittersandcompanions:koi_fish": true
-			"minecraft:horse": true
-			"minecraft:squid": true
-			"minecraft:witch": true
-			"irons_spellbooks:necromancer": true
-			"minecraft:villager": true
-			"minecraft:tropical_fish": false
-			"iceandfire:lightning_dragon": true
-			"minecraft:cave_spider": true
-			"crittersandcompanions:ferret": true
-			"minecraft:armadillo": true
-			"minecraft:creeper": true
-			"minecraft:spider": true
-			"minecraft:cat": true
-			"ars_nouveau:gift_starby": true
-			"minecraft:glow_squid": true
-			"minecraft:parrot": true
-			"minecraft:enderman": true
 			"tconstruct:terracube": true
-			"crittersandcompanions:snail": true
-			"minecraft:salmon": false
-			"minecraft:chicken": true
-			"minecraft:skeleton": true
-			"minecraft:slime": true
-			"minecraft:iron_golem": true
-			"minecraft:zombie_villager": true
-			"ars_nouveau:starbuncle": true
-			"minecraft:donkey": true
-			"minecraft:drowned": true
-			"ars_nouveau:whirlisprig": true
-			"minecraft:zombie": true
-			"iceandfire:hippogryph": true
 			"iceandfire:fire_dragon": true
-			"minecraft:bee": true
-			"minecraft:axolotl": true
-			"minecraft:wolf": true
-			"mekanismadditions:baby_creeper": true
-			"crittersandcompanions:dragonfly": true
-			"mekanismadditions:baby_skeleton": true
+			"minecraft:drowned": true
+			"minecraft:chicken": true
+			"minecraft:glow_squid": true
 			"minecraft:pig": true
-			"minecraft:rabbit": true
-			"minecraft:sheep": true
+			"minecraft:witch": true
 			"ars_nouveau:drygmy": true
+			"minecraft:spider": true
+			"minecraft:skeleton": true
+			"mekanismadditions:baby_creeper": true
+			"minecraft:enderman": true
+			"crittersandcompanions:ferret": true
+			"minecraft:bee": true
+			"minecraft:creeper": true
+			"minecraft:rabbit": true
+			"iceandfire:hippogryph": true
+			"minecraft:zombie": true
+			"minecraft:donkey": true
+			"minecraft:villager": true
+			"ars_nouveau:gift_starby": true
+			"minecraft:horse": true
+			"irons_spellbooks:necromancer": true
+			"minecraft:wolf": true
+			"minecraft:squid": true
+			"crittersandcompanions:dragonfly": true
+			"minecraft:parrot": true
+			"minecraft:iron_golem": true
+			"mekanismadditions:baby_skeleton": true
+			"minecraft:cat": true
+			"ars_nouveau:starbuncle": true
+			"minecraft:armadillo": true
+			"minecraft:tropical_fish": false
+			"minecraft:zombie_villager": true
+			"minecraft:cow": true
+			"minecraft:cave_spider": true
+			"crittersandcompanions:koi_fish": true
+			"crittersandcompanions:snail": true
+			"minecraft:slime": true
+			"minecraft:bat": true
+			"minecraft:salmon": false
+			"iceandfire:lightning_dragon": true
+			"ars_nouveau:whirlisprig": true
+			"minecraft:axolotl": true
+			"minecraft:sheep": true
 		}
 		
 		# Minimap font scaling (values not a multiple of 0.5 may look bad)
