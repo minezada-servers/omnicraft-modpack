@@ -12,6 +12,7 @@ entity_model_features-*
 entity_texture_features-*
 fullbrightnesstoggle-*
 justzoom*
+defaultoptions-*
 skinmanager-*
 skins3d-*
 AmbientSounds*
