@@ -150,11 +150,11 @@ ServerEvents.tick(event => {
 
   // Quem estiver dentro de uma dimensão fechada volta para o spawn
   for (let player of server.players) {
-    let ondeEsta = bloqueada(player.level.dimension.location())
+    let ondeEsta = bloqueada(player.level.dimension)
     if (!ondeEsta || ehAdmin(player)) continue
     let mundo = server.overworld()
     let spawn = mundo.sharedSpawnPos
-    player.teleportTo(mundo, spawn.x + 0.5, spawn.y, spawn.z + 0.5, player.yRot, player.xRot)
+    player.teleportToLevel(mundo, spawn.x + 0.5, spawn.y, spawn.z + 0.5, 0, 0)
     avisar(player, ondeEsta)
   }
 
