@@ -1,5 +1,10 @@
 {
   "searchHistory": [
+    "book",
+    "mend",
+    "infu",
+    "ame",
+    "diamon",
     "infusio",
     "stick",
     "emer",
@@ -14,12 +19,7 @@
     "basic",
     "vil",
     "@sophi bas",
-    "@sophi",
-    "vila",
-    "cab",
-    "stora",
-    "@sophistica con",
-    "@sophistica"
+    "@sophi"
   ],
   "forcedBaseItems": [],
   "preferredIngredients": [
@@ -66,17 +66,17 @@
   "terminalSort": "amount",
   "jeiSearchSync": true,
   "rememberSearch": true,
-  "lastSearch": "infusio",
+  "lastSearch": "",
   "focusSearchOnOpen": false,
   "recentOrders": [
+    "minecraft:amethyst_block",
+    "mekanismtools:diamond_paxel",
     "mysticalagriculture:infusion_pedestal",
     "mysticalagriculture:infusion_altar",
     "scc:processing_calculator",
     "sophisticatedstorage:basic_to_iron_tier_upgrade",
     "sophisticatedstorage:controller",
-    "sophisticatedstorage:chest~Cgp7InNvcGhpc3RpY2F0ZWRzdG9yYWdlOndvb2RfdHlwZSI6Im9hayJ9",
-    "minecraft:comparator",
-    "scc:requester"
+    "sophisticatedstorage:chest~Cgp7InNvcGhpc3RpY2F0ZWRzdG9yYWdlOndvb2RfdHlwZSI6Im9hayJ9"
   ],
   "terminalBar": [
     "sort",
@@ -120,7 +120,7 @@
   "lightPackMigrated": true,
   "blockDesigns": [],
   "preloadDesigns": true,
-  "designAtlasBase": 27192544,
+  "designAtlasBase": 27193056,
   "font": "minecraft",
   "largeText": false,
   "networkHum": false,
