@@ -1,0 +1,13 @@
+name = "Mystical Agriculture"
+filename = "MysticalAgriculture-1.21.1-8.0.30.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/C95ReXie/versions/5ujEK1jL/MysticalAgriculture-1.21.1-8.0.30.jar"
+hash-format = "sha512"
+hash = "eb5e8c16c5367b709ca2d4465e70242b928b821b69a948f2337e281b626e6624711a73b62491549fd0cdfe823fc4bf0daf21f6eae4b71be4139b8b7bef29ad98"
+
+[update]
+[update.modrinth]
+mod-id = "C95ReXie"
+version = "5ujEK1jL"

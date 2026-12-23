@@ -1,0 +1,82 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aether"
+	group: ""
+	icon: {
+		id: "minecraft:glowstone"
+	}
+	id: "2AD59F5DF4AAAD95"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3709299082C0FD6F"
+			shape: "gear"
+			tasks: [{
+				id: "25C7535446BD8A94"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3709299082C0FD6F"]
+			id: "5197747BE89F18E9"
+			rewards: [{
+				id: "48DF835C4ADEE9D4"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "aether:slider"
+				id: "4769559D78ADE1C3"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5197747BE89F18E9"]
+			id: "796A3622383C34A4"
+			rewards: [{
+				id: "6703A6CBD3F531CC"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "aether:valkyrie_queen"
+				id: "0D18FCBDFECD62AC"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["796A3622383C34A4"]
+			id: "1361BEAAC7103A0E"
+			rewards: [{
+				id: "66E2472E164396C8"
+				type: "xp"
+				xp: 750
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "aether:sun_spirit"
+				id: "2299CAAC72813D6A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

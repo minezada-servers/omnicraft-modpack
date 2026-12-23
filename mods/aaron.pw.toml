@@ -1,0 +1,13 @@
+name = "Aaron"
+filename = "aaron-1.21.1-1.24.1-build.54.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/usfxOp9L/versions/N6LMneA4/aaron-1.21.1-1.24.1-build.54.jar"
+hash-format = "sha512"
+hash = "edbabe2b08f77fb45f4193b096362098851f03f7eb39004d57b82a52ca42603528133b2c5587d437a077c3b4bfb6f16a714215db2d8d5d99953c14f9a2a2805e"
+
+[update]
+[update.modrinth]
+mod-id = "usfxOp9L"
+version = "N6LMneA4"

@@ -1,0 +1,13 @@
+name = "Animus"
+filename = "animusnv-1.21.1-5.2.26.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/tL9SPLdV/versions/bocZKvcF/animusnv-1.21.1-5.2.26.jar"
+hash-format = "sha512"
+hash = "68a54a0a9834531a5234fa083689dac0c0bd05974215c7dad1326700e1801685a8fa3c3e082a52de12fe2b691aa18d1d71bcc64d587c6e5daff43e808501030b"
+
+[update]
+[update.modrinth]
+mod-id = "tL9SPLdV"
+version = "bocZKvcF"

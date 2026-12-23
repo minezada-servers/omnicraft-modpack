@@ -1,0 +1,13 @@
+name = "Carry On"
+filename = "carryon-neoforge-1.21.1-2.2.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/joEfVgkn/versions/K72useqg/carryon-neoforge-1.21.1-2.2.7.jar"
+hash-format = "sha512"
+hash = "e8678d7793bb5fea30adbd4c55da3779734826852848a1277cd9d87cd3d2894047571e61a6975229da63008e361d2e73aa51ea96dd14266e2cb8c4cfc8cd5cc4"
+
+[update]
+[update.modrinth]
+mod-id = "joEfVgkn"
+version = "K72useqg"

@@ -1,0 +1,13 @@
+name = "Create: Hammer \u0026 Bid"
+filename = "create_hammer_bid-1.2.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/J2rOoKtu/versions/LLJEy1QO/create_hammer_bid-1.2.0%2Bmc1.21.1.jar"
+hash-format = "sha512"
+hash = "544a55fe7cadb0264062727a3f1b770e5597afb960a07919f040e687e1edccde92ec63d1dcb6a556751d0c8268ee0b5cd07c1c503f626ca030c2d7677f2361b4"
+
+[update]
+[update.modrinth]
+mod-id = "J2rOoKtu"
+version = "LLJEy1QO"

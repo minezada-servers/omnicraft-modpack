@@ -1,0 +1,120 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "magia_mares"
+	group: ""
+	icon: {
+		id: "minecraft:enchanted_book"
+	}
+	id: "0D07208B916D5007"
+	images: [ ]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3FCADDFD38864C3A"
+			shape: "gear"
+			tasks: [{
+				id: "03B13DD35198A58A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3FCADDFD38864C3A"]
+			id: "50B210E786A39EE6"
+			rewards: [{
+				id: "39BFC28AF9E65763"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "irons_spellbooks:dead_king"
+				id: "34B9DB24D0A51907"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3FCADDFD38864C3A"]
+			id: "45456093933FC589"
+			rewards: [{
+				id: "0B21819AD73C0245"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "irons_spellbooks:citadel_keeper"
+				id: "25B60D9410A5DF56"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3FCADDFD38864C3A"]
+			id: "7B1DB0918F2D88B2"
+			rewards: [{
+				id: "2BE0ECA2B62BED6E"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "irons_spellbooks:fire_boss"
+				id: "61463DE147C9CBB5"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3FCADDFD38864C3A"]
+			id: "4BBD7B1B79B8F578"
+			rewards: [{
+				id: "24BE112F766B7588"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "aquamirae:captain_cornelia"
+				id: "0D83415E144ACEF6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3FCADDFD38864C3A"]
+			id: "3B9BF6B38A29BAF2"
+			rewards: [{
+				id: "32F683CEAE5DAFC3"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "aquamirae:maze_mother"
+				id: "2CBF31BAC0C02CC0"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+	]
+}

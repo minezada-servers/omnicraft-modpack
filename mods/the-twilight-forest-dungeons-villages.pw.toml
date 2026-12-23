@@ -1,0 +1,13 @@
+name = "Twilight Forest - Dungeons \u0026 Villages"
+filename = "tf_dnv-neoforge-2.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eDeSn4Ds/versions/VkpANa50/tf_dnv-neoforge-2.0.3.jar"
+hash-format = "sha512"
+hash = "6ca1adb0de96c3e2ccea2baf2c2bfbf63539d17d38431bc250fb08c0f209e74701fddf86e1573434c455fb6d00a1d663f3bd8fc766a2e7fb7b54abc8d1b97816"
+
+[update]
+[update.modrinth]
+mod-id = "eDeSn4Ds"
+version = "VkpANa50"

@@ -1,0 +1,13 @@
+name = "Mystical Agradditions"
+filename = "MysticalAgradditions-1.21.1-8.0.16.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pl0jGXIx/versions/T2RK9Rzl/MysticalAgradditions-1.21.1-8.0.16.jar"
+hash-format = "sha512"
+hash = "115ae2795f7f21a1f28e0fbd905a4f3ec21382810a2e17e1ab36cb61ed0df4f598ce57bbefb3e3e97c475742b2dc3a66aeb1afb303b4c366f20bf82c89ec995b"
+
+[update]
+[update.modrinth]
+mod-id = "pl0jGXIx"
+version = "T2RK9Rzl"

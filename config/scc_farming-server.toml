@@ -1,0 +1,73 @@
+#Growth Calculator, one value per tier: basic, red_dwarf, yellow_star, blue_giant, neutron_star, singularity
+[calculator]
+	#Plots (plant + soil) that grow at the same time
+	plots = [1, 2, 3, 4, 6, 8]
+	#Ticks for one harvest of an ordinary crop (20 ticks = 1 second); trees, stems and bees take longer
+	cycleTicks = [600, 480, 360, 240, 160, 80]
+	#Highest Fortune level Harvest Moon Lenses can reach in this tier
+	maxYield = [0, 1, 2, 3, 3, 4]
+	#Highest number of parallel harvests per plot (Twin Sun Splitters)
+	maxParallel = [1, 1, 2, 2, 3, 4]
+
+#Costs
+[costs]
+	#FE per harvest of an ordinary crop
+	# Default: 480
+	# Range: > 0
+	baseEnergy = 480
+	#Multiplier for the water a harvest needs (1.0 = crop 250 mB, tree 1000 mB; 0 = no water at all)
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	waterFactor = 1.0
+	#Each Solar Flare Accelerator multiplies the growth time by this
+	# Default: 0.8
+	# Range: 0.05 ~ 1.0
+	speedUpgradeTime = 0.8
+	#Each Solar Flare Accelerator multiplies the energy per harvest by this
+	# Default: 1.3
+	# Range: 1.0 ~ 100.0
+	speedUpgradeEnergy = 1.3
+	#Each active yield level multiplies the energy per harvest by this
+	# Default: 1.25
+	# Range: 1.0 ~ 100.0
+	yieldUpgradeEnergy = 1.25
+	#One fertilizer (bone meal, tag scc_farming:fertilizers) per harvest multiplies the growth time by this
+	# Default: 0.6
+	# Range: 0.05 ~ 1.0
+	fertilizerTime = 0.6
+	#The harvest gives one seed (sapling, potato ...) back to the plot, like replanting on a real field
+	replant = true
+
+#Mystical Agriculture (only if installed)
+[mystical]
+	#Essence tier N needs a calculator of tier N-1 (inferium = basic ... supremium = neutron star), its crux (if any) in the soil slot, and speed upgrades only count up to the calculator tier above that
+	tierRule = true
+	#Growth time grows by this share per essence tier above 1
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	timePerTier = 0.5
+	#Energy grows by this share per essence tier above 1
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	energyPerTier = 1.0
+
+#Plant catalog (scan of all plant blocks at server start and after /reload)
+[catalog]
+	#Loot rolls per plant when the catalog is built
+	# Default: 64
+	# Range: 8 ~ 4096
+	scanRolls = 64
+	#Seed/plant items that cannot be grown, e.g. "minecraft:torchflower_seeds" or "somemod:*" (also tag scc_farming:no_growth)
+	plantBlacklist = []
+	#Items that never come out of a harvest (also tag scc_farming:no_harvest)
+	itemBlacklist = []
+	#Saplings and fungi can be grown
+	trees = true
+	#Beehives and bee nests with bees can be kept
+	bees = true
+	#Offer 'Calculated Farming' recipes to JEI and the SCC recipe analysis (autocrafting)
+	exportRecipes = true
+	#Harvest items rarer than this per harvest get no autocrafting recipe (they still drop)
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	recipeMinChance = 0.05

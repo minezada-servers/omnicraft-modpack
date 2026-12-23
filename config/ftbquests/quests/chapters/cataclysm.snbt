@@ -1,0 +1,177 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cataclysm"
+	group: ""
+	icon: {
+		id: "minecraft:nether_star"
+	}
+	id: "1D5F90115CD356E0"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1932ADBF1B254963"
+			shape: "gear"
+			tasks: [{
+				id: "19B7FB3631B3FF3C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1932ADBF1B254963"]
+			id: "4AEAE8D2C5C8234F"
+			rewards: [{
+				id: "0BFFF49313D2A3D5"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "6E546B2B6CC06E85"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1932ADBF1B254963"]
+			id: "1A1DE0ADECAA0714"
+			rewards: [{
+				id: "5378C366748464BA"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:ignis"
+				id: "16B30E0EA3B58D38"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1932ADBF1B254963"]
+			id: "34F522E5D533E8F8"
+			rewards: [{
+				id: "44C2EEF30EE033E9"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				id: "223E76269FE818A5"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1932ADBF1B254963"]
+			id: "4E20B214CEE740B4"
+			rewards: [{
+				id: "78C13128EFCD7F4C"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				id: "0D02A4F6B23A76C0"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1932ADBF1B254963"]
+			id: "38BC24A71437F1FE"
+			rewards: [{
+				id: "36D31427BF389361"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				id: "3DB79006C40ED18B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1932ADBF1B254963"]
+			id: "588A3A46EF8B5EBE"
+			rewards: [{
+				id: "205ED43D0BE4B07E"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				id: "209DE7D42558105F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1932ADBF1B254963"]
+			id: "4BD7509391E3A855"
+			rewards: [{
+				id: "2E282DB56E9CC7BD"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				id: "42B4266825B2F8B6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1932ADBF1B254963"]
+			id: "5D778B769E7078D1"
+			rewards: [{
+				id: "0DF525BAD802982D"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "cataclysm:scylla"
+				id: "7B6178523847F64D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+	]
+}
