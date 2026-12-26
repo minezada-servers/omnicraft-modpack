@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "#waystones:waystones", "required": false },
+    { "id": "#waystones:sharestones", "required": false }
+  ]
+}
