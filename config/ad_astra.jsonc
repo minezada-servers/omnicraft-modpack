@@ -84,7 +84,7 @@
          * The maximum number of blocks that an oxygen distributor and gravity normalizer can distribute to.
          * Type: Integer
          */
-        "maxDistributionBlocks": 6000,
+        "maxDistributionBlocks": 8000,
         /*
          * The tick rate (20 ticks = 1 second) at which the oxygen distributor and gravity normalizer will recalculate the distribution area.
          * Type: Integer
