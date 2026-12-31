@@ -1,0 +1,114 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bem_vindo"
+	group: ""
+	icon: {
+		id: "minephone:phone"
+	}
+	id: "0C16270373D592B2"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "16FAC56B362B5177"
+			rewards: [{
+				id: "3D03F0A0E24F658B"
+				type: "xp"
+				xp: 20
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "59F76BEA8C2B5706"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16FAC56B362B5177"]
+			id: "6CB12ECE4495D07A"
+			rewards: [{
+				id: "4B2C1F31A95F2364"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "7520D56D7A559E50"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "waystones:waystone"
+				type: "observation"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6CB12ECE4495D07A"]
+			id: "4BDC1AB744FA0D5C"
+			rewards: [{
+				id: "71D35DABA8C90F54"
+				item: {
+					count: 1
+					id: "minephone:phone"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "05CDADA10B584C21"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4BDC1AB744FA0D5C"]
+			id: "5B71379281A32AF1"
+			rewards: [{
+				id: "260FD4EA51FC0A39"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "4DFF4E06ABBA5697"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5B71379281A32AF1"]
+			id: "258B56187A869EE4"
+			rewards: [{
+				id: "73550477DDF2A6EF"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "1CD560BB37586524"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4BDC1AB744FA0D5C"]
+			id: "0BD520DD87F9F0E4"
+			rewards: [{
+				id: "5B5FCDD491695AF6"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "1777EF2D0C63E149"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+	]
+}

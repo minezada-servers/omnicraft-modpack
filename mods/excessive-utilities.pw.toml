@@ -1,0 +1,13 @@
+name = "Excessive Utilities"
+filename = "excessive-utilities-1.21.1-1.13.0-build.88.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zI2FlF4Q/versions/IdOSJHAD/excessive-utilities-1.21.1-1.13.0-build.88.jar"
+hash-format = "sha512"
+hash = "e4f4556b0a4510f401b5e4bccbfa7c05e98c392d978eb3b1dca2ed0cd45559cd36f954756efb2c34f4e4c0ee61bc9279ad0aad7cea1e69a7be80e2d53b0f42d1"
+
+[update]
+[update.modrinth]
+mod-id = "zI2FlF4Q"
+version = "IdOSJHAD"

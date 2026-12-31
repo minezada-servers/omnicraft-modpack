@@ -1,0 +1,27 @@
+{
+  "type": "malum:spirit_repair",
+  "regex": {
+    "itemIdRegex": "golden_.+"
+  },
+  "repairMaterial": {
+    "count": 2,
+    "tag": "c:ingots/gold"
+  },
+  "spirits": [
+    {
+      "type": "malum:arcane",
+      "count": 8
+    }
+  ],
+  "validItems": [
+    "minecraft:golden_sword",
+    "minecraft:golden_shovel",
+    "minecraft:golden_pickaxe",
+    "minecraft:golden_axe",
+    "minecraft:golden_hoe",
+    "minecraft:golden_helmet",
+    "minecraft:golden_chestplate",
+    "minecraft:golden_leggings",
+    "minecraft:golden_boots"
+  ]
+}

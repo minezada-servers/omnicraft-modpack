@@ -1,0 +1,19 @@
+{
+  "type": "malum:spirit_repair",
+  "regex": {
+    "itemIdRegex": "flint_.+"
+  },
+  "repairMaterial": {
+    "count": 2,
+    "item": "minecraft:flint"
+  },
+  "spirits": [
+    {
+      "type": "malum:earthen",
+      "count": 4
+    }
+  ],
+  "validItems": [
+    "minecraft:flint_and_steel"
+  ]
+}

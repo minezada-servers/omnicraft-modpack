@@ -1,0 +1,177 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "iceandfire"
+	group: ""
+	icon: {
+		id: "minecraft:dragon_egg"
+	}
+	id: "02675C52B64ED48B"
+	images: [ ]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			id: "20A92BE87FFAA4E9"
+			shape: "gear"
+			tasks: [{
+				id: "01ACC71D1DF84487"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "3F8DC972AE8C0816"
+			rewards: [{
+				id: "4197569B6671CC3C"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:fire_dragon"
+				id: "74950BBA4AEDB6A9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "7560AE47E3E5C85E"
+			rewards: [{
+				id: "43D9B43FE341E502"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:ice_dragon"
+				id: "0803239AA82FA4CD"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "7B5AB43263E6B5CA"
+			rewards: [{
+				id: "1707C356295E89A2"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:lightning_dragon"
+				id: "1CAF4AF4608EC316"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "456508474BB7E4E6"
+			rewards: [{
+				id: "1CB341A03993E276"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:cyclops"
+				id: "5791E81EBEABB5AB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "4D5CA554ADCEBCDB"
+			rewards: [{
+				id: "135A811DD3253660"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:gorgon"
+				id: "77666393EC5D02E7"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "10677297DA6617A1"
+			rewards: [{
+				id: "25D53922625D6DDA"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:hydra"
+				id: "2442A8379B9B1A80"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "3330239599C41AA5"
+			rewards: [{
+				id: "6A7B2D58719F4AD5"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:sea_serpent"
+				id: "0F34327598D93790"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["20A92BE87FFAA4E9"]
+			id: "292413C2049A8731"
+			rewards: [{
+				id: "77D3DD187E4EBDC9"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "iceandfire:dread_lich"
+				id: "3D6C589DB3EAFFD2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+	]
+}

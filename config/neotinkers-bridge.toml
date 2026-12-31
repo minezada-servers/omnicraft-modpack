@@ -1,0 +1,29 @@
+# Neo Tinkers' addon bridge
+# Loads Minecraft 1.20.1 Tinkers Construct and Mantle addons next to Neo Tinkers'.
+# Experimental build: addons with code are translated too; see code_addons below.
+# The launch flag -Dneotinkers.bridge=false turns the bridge off for one launch without editing this file.
+
+# false: the bridge does nothing and legacy addon jars get the normal NeoForge warning.
+enabled = true
+
+# Addons to switch off, by jar file name or mod id, for example ["Tinker-Wood-1.20.1-1.0.0.jar", "tinkers_wood"].
+disabled = []
+
+# Addons that contain code (experimental):
+# "strict": load one only when every reference in it could be translated to NeoForge 1.21.1.
+# "lenient": also load ones with references that could not be translated; parts of them may crash. At your own risk.
+# "off": switch every addon with code off.
+code_addons = "strict"
+
+# true: an addon that crashed the game is switched off on the next start, so Neo Tinkers' and your other addons
+# keep working. It is tried again when the addon, Neo Tinkers' or NeoForge is updated. false: it stays on.
+crash_guard = true
+
+# true: a world that has blocks or items of a bridged addon that is not loaded now is backed up first,
+# to backups/neotinkers-bridge/, because opening it without the addon removes them.
+backup_worlds = true
+
+# true: when Slime Knights' Mantle is installed for a mod that needs it (such as Ceramics), it loads next to
+# Neo Mantle under the mod ID mantle_official, together with the mods that use it. Neo Tinkers' keeps using Neo Mantle.
+# This works even when enabled above is false. false: NeoForge keeps only one of the two Mantles, as before.
+official_mantle = true

@@ -1,0 +1,13 @@
+name = "Neo Vitae"
+filename = "neovitae-1.21.1-1.1.55.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rvaW4C93/versions/BbmpgYXw/neovitae-1.21.1-1.1.55.jar"
+hash-format = "sha512"
+hash = "6384cacfcc0d4a57eefe3e02972dc5642ff7a3ad6ad43554fa0407e573c5ee87d49da2207bdedc02424eba15d058fca4cb22e6f68c7d4ae4be08faafb3097d88"
+
+[update]
+[update.modrinth]
+mod-id = "rvaW4C93"
+version = "BbmpgYXw"

@@ -1,0 +1,13 @@
+name = "Healing Campfire"
+filename = "healingcampfire-1.21.1-7.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kOuPUitF/versions/G45nphok/healingcampfire-1.21.1-7.2.jar"
+hash-format = "sha512"
+hash = "98cd473d3a3de374ad713cad8868708ff05653a54cee7adc714cc55f5a6d0fbe5eb6c68fdaec4d55ffb97f139294182e02eb4a67ba565dc75c6ca48070f40379"
+
+[update]
+[update.modrinth]
+mod-id = "kOuPUitF"
+version = "G45nphok"

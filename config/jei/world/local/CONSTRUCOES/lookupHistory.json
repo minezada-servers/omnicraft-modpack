@@ -1,0 +1,9 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"handcrafted:stackable_book"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"minecraft:grindstone"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:ignitium_upgrade_smithing_template"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"amendments:dragon_charge"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"cataclysm:monstrous_helm"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"torchmaster:feral_flare_lantern"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

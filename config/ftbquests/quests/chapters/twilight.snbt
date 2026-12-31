@@ -1,0 +1,177 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "twilight"
+	group: ""
+	icon: {
+		id: "minecraft:oak_sapling"
+	}
+	id: "5776151EC5C9AA91"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4BEF510833889AB8"
+			shape: "gear"
+			tasks: [{
+				id: "2619D4199C20CC86"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4BEF510833889AB8"]
+			id: "3E8D5C8567940E85"
+			rewards: [{
+				id: "6112EA06906BCB7B"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:naga"
+				id: "7F9663CF5F75CDF4"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3E8D5C8567940E85"]
+			id: "4401BE4D254F6748"
+			rewards: [{
+				id: "4FD7A652EFD31450"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:lich"
+				id: "6FEECF72D5AA1773"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4401BE4D254F6748"]
+			id: "3A6F2906AC5606AF"
+			rewards: [{
+				id: "50621B92ACAFD063"
+				type: "xp"
+				xp: 250
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:minoshroom"
+				id: "7785C58CDE896351"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A6F2906AC5606AF"]
+			id: "6A66C132CB04E52A"
+			rewards: [{
+				id: "7E6490B6264DFF89"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:hydra"
+				id: "3DA5044C6C3B5D0B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A66C132CB04E52A"]
+			id: "5950C1CF65B3D864"
+			rewards: [{
+				id: "2EDA6829E15E4C31"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:knight_phantom"
+				id: "238DB6BC9DBAF95E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5950C1CF65B3D864"]
+			id: "21C76E451416FE66"
+			rewards: [{
+				id: "22E602A77D8E8E09"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:ur_ghast"
+				id: "14B21126736C9A79"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["21C76E451416FE66"]
+			id: "5C3B917903CAE859"
+			rewards: [{
+				id: "0F3C57ED637DA95A"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:alpha_yeti"
+				id: "2B5920F77365D5F1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C3B917903CAE859"]
+			id: "2A88CEA677FB8F71"
+			rewards: [{
+				id: "2C745543D8F9F4E2"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				entity: "twilightforest:snow_queen"
+				id: "7FB1BA3C44A67632"
+				type: "kill"
+				value: 1L
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+	]
+}

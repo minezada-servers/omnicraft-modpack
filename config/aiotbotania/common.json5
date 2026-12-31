@@ -1,0 +1,4 @@
+{
+  // If set to false, the recipes for the Terrasteel AIOT will be disabled. [default: true]
+  "enableTerraTier": true
+}

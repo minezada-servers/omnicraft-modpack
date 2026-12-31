@@ -1,0 +1,13 @@
+name = "Full Brightness Toggle"
+filename = "fullbrightnesstoggle-1.21.1-4.9.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/aEK1KhsC/versions/AkppfeC1/fullbrightnesstoggle-1.21.1-4.9.jar"
+hash-format = "sha512"
+hash = "f5b553c03d0637328e54cf74377a7710a2d01279cc6f13232dd7499e5a5dc89cafc06ff85c91195d59bef876bc06ca0735f26395b9b9e2ac51ac64c2d7422ee1"
+
+[update]
+[update.modrinth]
+mod-id = "aEK1KhsC"
+version = "AkppfeC1"
